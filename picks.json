@@ -1,13 +1,7 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
-    {
-      "id": "tt0156887",
-      "name": "Perfect Blue",
-      "year": "1998",
-      "why": "Satoshi Kon's animated psychological thriller follows a pop idol turned actress who is stalked by a doppelgänger of her old self, as the role she plays seeps into her real life. It is tightly controlled, frightening, and leaves a puzzle to piece together afterward."
-    },
     {
       "id": "tt0482571",
       "name": "The Prestige",
@@ -19,12 +13,6 @@
       "name": "The Game",
       "year": "1997",
       "why": "Fincher's paranoid thriller about a rich man pulled into a staged 'game' that may be a con, a murder plot or both. Everyone around him might be an actor, and the screws tighten all the way to the end."
-    },
-    {
-      "id": "tt0137363",
-      "name": "Arlington Road",
-      "year": "1999",
-      "why": "A widower comes to suspect that his friendly new neighbors are not who they seem. A tight paranoid thriller with one of the most merciless endings of its decade."
     },
     {
       "id": "tt27403986",
@@ -61,15 +49,21 @@
       "name": "Gentle Monster",
       "year": "2026",
       "why": "Marie Kreutzer's thriller about a renowned pianist who moves her family to the countryside and uncovers a shattering truth. It's a tense study of deception inside a marriage."
+    },
+    {
+      "id": "tt1242460",
+      "name": "We Need to Talk About Kevin",
+      "year": "2011",
+      "why": "A mother picks through her memories of the son who committed an atrocity, wondering whether she saw it coming. Cold and precise, built toward a reckoning that hits hard."
+    },
+    {
+      "id": "tt7557108",
+      "name": "Saint Maud",
+      "year": "2021",
+      "why": "A pious hospice nurse decides she must save her dying patient's soul, and her devotion curdles into something monstrous. Tight, unnerving, with a final shot that lands like a slap."
     }
   ],
   "new": [
-    {
-      "id": "tt38213251",
-      "name": "Heartland",
-      "year": "2026",
-      "why": "A reclusive former country star comes out of hiding to look for her missing niece in Nashville and uncovers dark secrets tied to her own past. A missing-person mystery where every lead points back to the family."
-    },
     {
       "id": "tt50389959",
       "name": "A Story of Derry",
@@ -123,6 +117,12 @@
       "name": "Fjord",
       "year": "2026",
       "why": "Cristian Mungiu sets a Romanian immigrant family in Norway against a child-welfare investigation. The precise, slow-tightening drama turns the scrutiny of decent institutions into something quietly menacing."
+    },
+    {
+      "id": "tt29611136",
+      "name": "Wicker",
+      "year": "2026",
+      "why": "An outcast fisherwoman has the local basketmaker weave her a husband, and the village's jealousy turns ugly. A dark folk fable about ordinary people turning cruel."
     }
   ],
   "dread": [

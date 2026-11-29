@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0156887",
-      "type": "movie",
-      "name": "Perfect Blue",
-      "releaseInfo": "1998",
-      "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
-      "description": "Satoshi Kon's animated psychological thriller follows a pop idol turned actress who is stalked by a doppelgänger of her old self, as the role she plays seeps into her real life. It is tightly controlled, frightening, and leaves a puzzle to piece together afterward."
-    },
-    {
       "id": "tt0482571",
       "type": "movie",
       "name": "The Prestige",
@@ -23,14 +15,6 @@
       "releaseInfo": "1997",
       "poster": "https://images.metahub.space/poster/medium/tt0119174/img",
       "description": "Fincher's paranoid thriller about a rich man pulled into a staged 'game' that may be a con, a murder plot or both. Everyone around him might be an actor, and the screws tighten all the way to the end."
-    },
-    {
-      "id": "tt0137363",
-      "type": "movie",
-      "name": "Arlington Road",
-      "releaseInfo": "1999",
-      "poster": "https://images.metahub.space/poster/medium/tt0137363/img",
-      "description": "A widower comes to suspect that his friendly new neighbors are not who they seem. A tight paranoid thriller with one of the most merciless endings of its decade."
     },
     {
       "id": "tt27403986",
@@ -79,6 +63,22 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt37020296/img",
       "description": "Marie Kreutzer's thriller about a renowned pianist who moves her family to the countryside and uncovers a shattering truth. It's a tense study of deception inside a marriage."
+    },
+    {
+      "id": "tt1242460",
+      "type": "movie",
+      "name": "We Need to Talk About Kevin",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1242460/img",
+      "description": "A mother picks through her memories of the son who committed an atrocity, wondering whether she saw it coming. Cold and precise, built toward a reckoning that hits hard."
+    },
+    {
+      "id": "tt7557108",
+      "type": "movie",
+      "name": "Saint Maud",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/medium/tt7557108/img",
+      "description": "A pious hospice nurse decides she must save her dying patient's soul, and her devotion curdles into something monstrous. Tight, unnerving, with a final shot that lands like a slap."
     }
   ]
 }
