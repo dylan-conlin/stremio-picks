@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt2400463",
-      "type": "movie",
-      "name": "The Invitation",
-      "releaseInfo": "2016",
-      "poster": "https://images.metahub.space/poster/medium/tt2400463/img",
-      "description": "At a dinner party in his ex-wife's house, a man grows sure that the hosts are planning something. The dread builds slowly to a terrific final shot."
-    },
-    {
-      "id": "tt1179933",
-      "type": "movie",
-      "name": "10 Cloverfield Lane",
-      "releaseInfo": "2016",
-      "poster": "https://images.metahub.space/poster/medium/tt1179933/img",
-      "description": "A woman wakes up in a survivalist's bunker and is told that the world outside is gone. A tense captivity thriller with a captor who is calm, polite and frightening."
-    },
-    {
-      "id": "tt0074811",
-      "type": "movie",
-      "name": "The Tenant",
-      "releaseInfo": "1976",
-      "poster": "https://images.metahub.space/poster/medium/tt0074811/img",
-      "description": "Polanski's man moves into a flat where the last tenant tried to kill herself, and slowly turns into her. A creeping study of identity loss."
-    },
-    {
-      "id": "tt1441326",
-      "type": "movie",
-      "name": "Martha Marcy May Marlene",
-      "releaseInfo": "2011",
-      "poster": "https://images.metahub.space/poster/medium/tt1441326/img",
-      "description": "A young woman who has escaped a cult can't tell her old life from the one she ran from. Quietly devastating, with a final scene that leaves the threat open."
-    },
-    {
-      "id": "tt0235198",
-      "type": "movie",
-      "name": "Audition",
-      "releaseInfo": "2000",
-      "poster": "https://images.metahub.space/poster/medium/tt0235198/img",
-      "description": "A widower stages a fake film audition to find a new wife and picks the wrong woman. A slow, calm romance that turns into pure horror."
-    },
-    {
-      "id": "tt4857264",
-      "type": "movie",
-      "name": "The Invisible Guest",
-      "releaseInfo": "2017",
-      "poster": "https://images.metahub.space/poster/medium/tt4857264/img",
-      "description": "A businessman accused of his lover's murder has one night to build his defense with a top lawyer. A Spanish thriller full of twists, and every one is earned."
-    },
-    {
-      "id": "tt1305806",
-      "type": "movie",
-      "name": "The Secret in Their Eyes",
-      "releaseInfo": "2010",
-      "poster": "https://images.metahub.space/poster/medium/tt1305806/img",
-      "description": "A retired investigator reopens a brutal murder case that never left him. The Argentine thriller's final revelation hits hard."
-    },
-    {
-      "id": "tt0070917",
-      "type": "movie",
-      "name": "The Wicker Man",
-      "releaseInfo": "1974",
-      "poster": "https://images.metahub.space/poster/medium/tt0070917/img",
-      "description": "A devout policeman searches a pagan island for a missing girl while the islanders politely play along. One of the great endings in horror."
-    },
-    {
-      "id": "tt0082085",
-      "type": "movie",
-      "name": "Blow Out",
-      "releaseInfo": "1981",
-      "poster": "https://images.metahub.space/poster/medium/tt0082085/img",
-      "description": "A movie sound man records evidence of a political murder and can't make anyone listen. De Palma at his most controlled, with a gut-punch finale."
-    },
-    {
       "id": "tt0237572",
       "type": "movie",
       "name": "The Pledge",
       "releaseInfo": "2001",
       "poster": "https://images.metahub.space/poster/medium/tt0237572/img",
       "description": "A retiring detective swears to a grieving mother that he'll catch her child's killer, and the vow consumes him. Sean Penn directs a slow, tightening obsession with a bitterly ironic ending."
+    },
+    {
+      "id": "tt0101540",
+      "type": "movie",
+      "name": "Cape Fear",
+      "releaseInfo": "1991",
+      "poster": "https://images.metahub.space/poster/medium/tt0101540/img",
+      "description": "A rapist the lawyer buried at trial gets out of prison and methodically picks the lawyer's family apart. Scorsese pushes the stakes higher scene by scene."
+    },
+    {
+      "id": "tt0327056",
+      "type": "movie",
+      "name": "Mystic River",
+      "releaseInfo": "2003",
+      "poster": "https://images.metahub.space/poster/medium/tt0327056/img",
+      "description": "A girl's murder pulls three childhood friends back together, all marked by an old abduction. Eastwood's grim, controlled drama, with an ending that guts you."
+    },
+    {
+      "id": "tt0100157",
+      "type": "movie",
+      "name": "Misery",
+      "releaseInfo": "1990",
+      "poster": "https://images.metahub.space/poster/medium/tt0100157/img",
+      "description": "An injured novelist is 'rescued' by his number one fan, who calmly decides he will write what she wants. Tightly made captivity suspense."
+    },
+    {
+      "id": "tt0091474",
+      "type": "movie",
+      "name": "Manhunter",
+      "releaseInfo": "1986",
+      "poster": "https://images.metahub.space/poster/medium/tt0091474/img",
+      "description": "Michael Mann's first Hannibal Lecter film: a profiler gets inside a family-killer's head to catch him. Cool, hypnotic and frightening."
+    },
+    {
+      "id": "tt0063522",
+      "type": "movie",
+      "name": "Rosemary's Baby",
+      "releaseInfo": "1968",
+      "poster": "https://images.metahub.space/poster/medium/tt0063522/img",
+      "description": "A young wife suspects her husband and their friendly elderly neighbors want something from her pregnancy. Polanski's masterclass in slowly tightening paranoia."
+    },
+    {
+      "id": "tt9731534",
+      "type": "movie",
+      "name": "The Night House",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/medium/tt9731534/img",
+      "description": "A widow finds plans for a mirror-image house among her late husband's things, along with signs of a hidden second life. Real scares and a grief puzzle that pays off."
+    },
+    {
+      "id": "tt1379177",
+      "type": "movie",
+      "name": "The Disappearance of Alice Creed",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/medium/tt1379177/img",
+      "description": "Two ex-cons carry out a meticulous kidnapping, and the power balance keeps flipping. A lean British three-hander full of reversals."
+    },
+    {
+      "id": "tt0069995",
+      "type": "movie",
+      "name": "Don't Look Now",
+      "releaseInfo": "1973",
+      "poster": "https://images.metahub.space/poster/medium/tt0069995/img",
+      "description": "Grieving parents in wintry Venice chase signs of their drowned daughter. Roeg's eerie, fractured thriller ends in an unforgettable shock."
+    },
+    {
+      "id": "tt15791034",
+      "type": "movie",
+      "name": "Barbarian",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/medium/tt15791034/img",
+      "description": "A woman finds her Airbnb double-booked, then finds what is under the house. Structured to keep pulling the floor out, with real scares."
     }
   ]
 }

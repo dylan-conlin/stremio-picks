@@ -1,68 +1,68 @@
 {
   "metas": [
     {
-      "id": "tt11280740",
-      "type": "series",
-      "name": "Severance",
-      "releaseInfo": "2022–",
-      "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
-      "description": "Office workers surgically split their work selves from their home selves, and the doubles start to rebel. Precise, eerie, and every episode ends on a hook."
-    },
-    {
-      "id": "tt5348176",
-      "type": "series",
-      "name": "Barry",
-      "releaseInfo": "2018–2023",
-      "poster": "https://images.metahub.space/poster/medium/tt5348176/img",
-      "description": "A hitman takes up acting, and his roles and his murders start to bleed together. Pitch-black comedy that grows darker every season."
-    },
-    {
-      "id": "tt36996011",
-      "type": "series",
-      "name": "Mousetrap",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36996011/img",
-      "description": "A reclusive writer wakes up to find a man called The Rat living his life, and allies with a loan shark to get it back. An identity-theft thriller."
-    },
-    {
-      "id": "tt8550800",
-      "type": "series",
-      "name": "The Outsider",
-      "releaseInfo": "2020",
-      "poster": "https://images.metahub.space/poster/medium/tt8550800/img",
-      "description": "A beloved coach is arrested for a child's murder despite proof that he was elsewhere, and a double is at work. Grim, slow-burn horror procedural."
-    },
-    {
-      "id": "tt2674806",
-      "type": "series",
-      "name": "Inside No. 9",
-      "releaseInfo": "2014–2024",
-      "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
-      "description": "A British anthology of half-hour dark tales, each with a vicious final twist. Deadpan, cruel and very bingeable."
-    },
-    {
-      "id": "tt19231492",
-      "type": "series",
-      "name": "Dark Matter",
-      "releaseInfo": "2024–",
-      "poster": "https://images.metahub.space/poster/medium/tt19231492/img",
-      "description": "A physicist is abducted into an alternate version of his life while his double takes over his family. A doppelgänger thriller with momentum."
-    },
-    {
-      "id": "tt2243973",
-      "type": "series",
-      "name": "Hannibal",
-      "releaseInfo": "2013–2015",
-      "poster": "https://images.metahub.space/poster/medium/tt2243973/img",
-      "description": "An FBI profiler and his psychiatrist, secretly a cannibal, are locked in an elegant battle of minds. Stylish, cruel and precise."
-    },
-    {
       "id": "tt2149175",
       "type": "series",
       "name": "The Americans",
       "releaseInfo": "2013–2018",
       "poster": "https://images.metahub.space/poster/medium/tt2149175/img",
       "description": "Two Soviet spies live as an ordinary suburban couple in 1980s Washington, playing their roles so well that the false life and the real one become impossible to separate. Every season raises the stakes, and the series finale is one of television's most devastating."
+    },
+    {
+      "id": "tt11218290",
+      "type": "series",
+      "name": "Sweetpea",
+      "releaseInfo": "2024–",
+      "poster": "https://images.metahub.space/poster/medium/tt11218290/img",
+      "description": "An overlooked office assistant discovers a talent for murder and a taste for it. Pitch-black British comedy-thriller with escalating stakes."
+    },
+    {
+      "id": "tt4158110",
+      "type": "series",
+      "name": "Mr. Robot",
+      "releaseInfo": "2015–2019",
+      "poster": "https://images.metahub.space/poster/medium/tt4158110/img",
+      "description": "A paranoid hacker joins a revolutionary group to take down a megacorp, but his own mind may be the unreliable part. Built on identity games and twists."
+    },
+    {
+      "id": "tt2303687",
+      "type": "series",
+      "name": "Line of Duty",
+      "releaseInfo": "2012–",
+      "poster": "https://images.metahub.space/poster/medium/tt2303687/img",
+      "description": "Anti-corruption detectives hunt bent cops, with interrogation scenes that play like action sequences. Momentum that builds season after season."
+    },
+    {
+      "id": "tt2294189",
+      "type": "series",
+      "name": "The Fall",
+      "releaseInfo": "2013–2016",
+      "poster": "https://images.metahub.space/poster/medium/tt2294189/img",
+      "description": "A cool detective hunts a Belfast serial killer who lives as a loving family man. Two calm, controlled people circling each other."
+    },
+    {
+      "id": "tt5071412",
+      "type": "series",
+      "name": "Ozark",
+      "releaseInfo": "2017–2022",
+      "poster": "https://images.metahub.space/poster/medium/tt5071412/img",
+      "description": "A financial planner launders cartel money in the Missouri Ozarks, and his family turns ruthless alongside him. Ordinary people doing monstrous things, coolly."
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "releaseInfo": "2017–2020",
+      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
+      "description": "A missing boy exposes time loops binding four families in a German town across generations. Doubles and an intricate puzzle that rewards attention."
+    },
+    {
+      "id": "tt3032476",
+      "type": "series",
+      "name": "Better Call Saul",
+      "releaseInfo": "2015–2022",
+      "poster": "https://images.metahub.space/poster/medium/tt3032476/img",
+      "description": "A small-time lawyer's slow transformation into a criminal's mouthpiece. Precise, controlled, and devastating as it goes."
     }
   ]
 }

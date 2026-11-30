@@ -1,30 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "The Prestige",
-      "releaseInfo": "2006",
-      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
-      "description": "Two rival stage magicians wreck each other's lives chasing the perfect illusion. It's a film about doubles and performers who live their act for real, and its final reveal changes everything before it."
-    },
-    {
-      "id": "tt0119174",
-      "type": "movie",
-      "name": "The Game",
-      "releaseInfo": "1997",
-      "poster": "https://images.metahub.space/poster/medium/tt0119174/img",
-      "description": "Fincher's paranoid thriller about a rich man pulled into a staged 'game' that may be a con, a murder plot or both. Everyone around him might be an actor, and the screws tighten all the way to the end."
-    },
-    {
-      "id": "tt27403986",
-      "type": "movie",
-      "name": "Juror #2",
-      "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/medium/tt27403986/img",
-      "description": "An ordinary man on a murder jury realizes he may be responsible for the death being tried and calmly weighs whether to let someone else pay. A taut moral thriller with a cold, precise finish."
-    },
-    {
       "id": "tt14129116",
       "type": "movie",
       "name": "A Talent for Murder",
@@ -79,6 +55,30 @@
       "releaseInfo": "2021",
       "poster": "https://images.metahub.space/poster/medium/tt7557108/img",
       "description": "A pious hospice nurse decides she must save her dying patient's soul, and her devotion curdles into something monstrous. Tight, unnerving, with a final shot that lands like a slap."
+    },
+    {
+      "id": "tt0099703",
+      "type": "movie",
+      "name": "The Grifters",
+      "releaseInfo": "1991",
+      "poster": "https://images.metahub.space/poster/medium/tt0099703/img",
+      "description": "Three con artists, one of them a mother, circle each other in sun-bleached Los Angeles. Cold and precise noir that keeps tightening and ends with a famously brutal final scene."
+    },
+    {
+      "id": "tt0110308",
+      "type": "movie",
+      "name": "The Last Seduction",
+      "releaseInfo": "1994",
+      "poster": "https://images.metahub.space/poster/medium/tt0110308/img",
+      "description": "A woman steals her husband's drug money and coolly turns a small-town dupe into her weapon. Pitch-black, deadpan neo-noir whose final move really bites."
+    },
+    {
+      "id": "tt0465551",
+      "type": "movie",
+      "name": "Notes on a Scandal",
+      "releaseInfo": "2007",
+      "poster": "https://images.metahub.space/poster/medium/tt0465551/img",
+      "description": "A lonely teacher finds out a colleague's affair with a student and quietly turns it into leverage. Judi Dench's diary narration makes the manipulation chilling and darkly funny."
     }
   ]
 }

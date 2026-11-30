@@ -1,70 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0243133",
-      "type": "movie",
-      "name": "The Man Who Wasn't There",
-      "releaseInfo": "2001",
-      "poster": "https://images.metahub.space/poster/medium/tt0243133/img",
-      "description": "A taciturn barber's blackmail scheme leads to murder and he barely blinks. The Coens' deadpan noir in black and white."
-    },
-    {
-      "id": "tt8206668",
-      "type": "movie",
-      "name": "Bad Education",
-      "releaseInfo": "2020",
-      "poster": "https://images.metahub.space/poster/medium/tt8206668/img",
-      "description": "A beloved school superintendent is quietly at the center of a massive embezzlement scandal. True-life fraud played with a straight face, and Hugh Jackman never drops the act."
-    },
-    {
-      "id": "tt1726669",
-      "type": "movie",
-      "name": "Killer Joe",
-      "releaseInfo": "2012",
-      "poster": "https://images.metahub.space/poster/medium/tt1726669/img",
-      "description": "A broke family hires a cop who moonlights as a hitman, and offers their daughter as his retainer. A vicious Southern noir comedy with a notorious finale."
-    },
-    {
-      "id": "tt0114594",
-      "type": "movie",
-      "name": "Swimming with Sharks",
-      "releaseInfo": "1995",
-      "poster": "https://images.metahub.space/poster/medium/tt0114594/img",
-      "description": "A Hollywood assistant takes his abusive studio boss hostage. A bitter satire that ends with a cold twist."
-    },
-    {
-      "id": "tt0144084",
-      "type": "movie",
-      "name": "American Psycho",
-      "releaseInfo": "2000",
-      "poster": "https://images.metahub.space/poster/medium/tt0144084/img",
-      "description": "A Wall Street yuppie confesses his murders to people who can't tell him apart from anyone else. A satire of masks and conformity played completely straight."
-    },
-    {
-      "id": "tt2234003",
-      "type": "movie",
-      "name": "Calvary",
-      "releaseInfo": "2014",
-      "poster": "https://images.metahub.space/poster/medium/tt2234003/img",
-      "description": "In confession, a priest is told he will be killed in a week for another man's sins. Bleak Irish gallows humor building to a reckoning."
-    },
-    {
-      "id": "tt11655202",
-      "type": "movie",
-      "name": "Riders of Justice",
-      "releaseInfo": "2021",
-      "poster": "https://images.metahub.space/poster/medium/tt11655202/img",
-      "description": "A grieving soldier and a trio of statistics nerds calmly set out to avenge a train crash. A Danish revenge comedy, darker and stranger than it sounds."
-    },
-    {
-      "id": "tt2675914",
-      "type": "movie",
-      "name": "In Order of Disappearance",
-      "releaseInfo": "2014",
-      "poster": "https://images.metahub.space/poster/medium/tt2675914/img",
-      "description": "A stoic snowplow driver works through a drug gang to avenge his son. Norwegian deadpan, with the body count kept like a ledger."
-    },
-    {
       "id": "tt11813216",
       "type": "movie",
       "name": "The Banshees of Inisherin",
@@ -79,6 +15,70 @@
       "releaseInfo": "1992",
       "poster": "https://images.metahub.space/poster/medium/tt0105151/img",
       "description": "A studio executive kills a writer he wrongly thinks has been threatening him, and Hollywood barely notices. Altman's satire plays it completely straight, and the ending is perfectly cynical."
+    },
+    {
+      "id": "tt1341167",
+      "type": "movie",
+      "name": "Four Lions",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/medium/tt1341167/img",
+      "description": "Bumbling would-be jihadists in Sheffield plan a suicide attack with total sincerity. Chris Morris's deadpan satire turns horrifying by the end."
+    },
+    {
+      "id": "tt0780536",
+      "type": "movie",
+      "name": "In Bruges",
+      "releaseInfo": "2008",
+      "poster": "https://images.metahub.space/poster/medium/tt0780536/img",
+      "description": "Two hitmen hide out in a fairy-tale Belgian town after a job goes horribly wrong. Melancholy, deadpan and violent, with a reckoning at the end."
+    },
+    {
+      "id": "tt0126886",
+      "type": "movie",
+      "name": "Election",
+      "releaseInfo": "1999",
+      "poster": "https://images.metahub.space/poster/medium/tt0126886/img",
+      "description": "A teacher tries to sabotage an overachiever's student council campaign and wrecks his own life doing it. Dry, merciless suburban satire."
+    },
+    {
+      "id": "tt0098621",
+      "type": "movie",
+      "name": "The War of the Roses",
+      "releaseInfo": "1989",
+      "poster": "https://images.metahub.space/poster/medium/tt0098621/img",
+      "description": "A perfect couple's divorce turns into total war over their house. Black comedy that escalates to the very end and doesn't flinch."
+    },
+    {
+      "id": "tt0887883",
+      "type": "movie",
+      "name": "Burn After Reading",
+      "releaseInfo": "2008",
+      "poster": "https://images.metahub.space/poster/medium/tt0887883/img",
+      "description": "Gym employees find a CIA analyst's memoir and try to sell it, with fatal results. The Coens' bleak farce of idiots, played completely straight."
+    },
+    {
+      "id": "tt0074958",
+      "type": "movie",
+      "name": "Network",
+      "releaseInfo": "1976",
+      "poster": "https://images.metahub.space/poster/medium/tt0074958/img",
+      "description": "A TV network discovers that an anchor's on-air breakdown is great for ratings and decides to exploit it. Savage satire about media and calm corporate monstrosity."
+    },
+    {
+      "id": "tt0051036",
+      "type": "movie",
+      "name": "Sweet Smell of Success",
+      "releaseInfo": "1957",
+      "poster": "https://images.metahub.space/poster/medium/tt0051036/img",
+      "description": "A venomous columnist and a desperate press agent ruin lives over cigarettes and cocktails. Pitch-black and razor-sharp."
+    },
+    {
+      "id": "tt0203119",
+      "type": "movie",
+      "name": "Sexy Beast",
+      "releaseInfo": "2001",
+      "poster": "https://images.metahub.space/poster/medium/tt0203119/img",
+      "description": "A retired safecracker's Spanish idyll is shattered by a terrifying recruiter who won't take no. Ben Kingsley's coiled menace with bone-dry wit."
     }
   ]
 }

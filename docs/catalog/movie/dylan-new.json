@@ -1,70 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt50389959",
-      "type": "movie",
-      "name": "A Story of Derry",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt50389959/img",
-      "description": "Three youngsters enter the Western Wood centuries before Pennywise and meet an ancient evil. Folk horror built on fear rather than spectacle."
-    },
-    {
-      "id": "tt34508974",
-      "type": "movie",
-      "name": "Silent Night, Deadly Night",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt34508974/img",
-      "description": "A man who watched his parents murdered by someone in a Santa suit puts one on to take revenge. A grim, pulpy holiday slasher with a revenge spine."
-    },
-    {
-      "id": "tt27165187",
-      "type": "movie",
-      "name": "The End of Oak Street",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
-      "description": "A cosmic event drops a suburban street somewhere unknown, and the neighbors' civility starts to fray. A mystery about ordinary people under pressure."
-    },
-    {
-      "id": "tt21272942",
-      "type": "movie",
-      "name": "I Was a Stranger",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt21272942/img",
-      "description": "Five strangers' lives collide on one night when survival is uncertain. A tense, interlocking drama."
-    },
-    {
-      "id": "tt32547691",
-      "type": "movie",
-      "name": "Pressure",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
-      "description": "Eisenhower and his meteorologist face an impossible go or no-go call in the 72 hours before D-Day. A controlled pressure-cooker thriller."
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "The Dog Stars",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt21285562/img",
-      "description": "A pilot who survived a pandemic guards his small patch of land against scavengers. A spare post-apocalyptic thriller about what survivors become."
-    },
-    {
-      "id": "tt33311069",
-      "type": "movie",
-      "name": "The Furious",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33311069/img",
-      "description": "A father goes to war with the ruthless kidnappers who took his daughter. A hard-edged action thriller."
-    },
-    {
-      "id": "tt13611778",
-      "type": "movie",
-      "name": "The Mongoose",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt13611778/img",
-      "description": "A decorated combat veteran is fleeing a murder scene at 130 miles an hour. Pure propulsive pulp."
-    },
-    {
       "id": "tt35410859",
       "type": "movie",
       "name": "Fjord",
@@ -79,6 +15,70 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
       "description": "An outcast fisherwoman has the local basketmaker weave her a husband, and the village's jealousy turns ugly. A dark folk fable about ordinary people turning cruel."
+    },
+    {
+      "id": "tt28535715",
+      "type": "movie",
+      "name": "Whalefall",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
+      "description": "A diver searching for his father's remains is swallowed by a sperm whale and has an hour of oxygen to get out. A pure ticking-clock survival nightmare."
+    },
+    {
+      "id": "tt39049795",
+      "type": "movie",
+      "name": "Evil Influencer: The Jodi Hildebrandt Story",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt39049795/img",
+      "description": "Documentary about the therapist behind the Ruby Franke child abuse case and the control she built over a family. Ordinary-looking people doing monstrous things, in plain sight."
+    },
+    {
+      "id": "tt38984577",
+      "type": "movie",
+      "name": "Murder in Monaco",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt38984577/img",
+      "description": "Documentary on the 1999 death of billionaire banker Edmond Safra in his locked penthouse, and a nurse's strange role in it. A true-crime puzzle with a dark twist."
+    },
+    {
+      "id": "tt36591419",
+      "type": "movie",
+      "name": "Man Finds Tape",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt36591419/img",
+      "description": "Siblings in a Texas town trace a series of strange recordings back to a disturbing local secret. Lo-fi found-footage horror with a mystery at its center."
+    },
+    {
+      "id": "tt32332915",
+      "type": "movie",
+      "name": "I Want Your Sex",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt32332915/img",
+      "description": "Gregg Araki's erotic dark comedy about a young man hired as a powerful artist's 'sexual muse', and the power games that follow. Provocative and sly."
+    },
+    {
+      "id": "tt32537226",
+      "type": "movie",
+      "name": "Hunting Season",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt32537226/img",
+      "description": "A survivalist and his daughter pull a wounded woman from a river and are dragged into a brutal criminal's revenge. Lean backwoods thriller."
+    },
+    {
+      "id": "tt37961727",
+      "type": "movie",
+      "name": "A Time for Bravery",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt37961727/img",
+      "description": "A psychoanalyst sentenced to community service has to counsel a shattered cop, and the two end up in real danger. Dark crime comedy played fairly straight."
+    },
+    {
+      "id": "tt38672588",
+      "type": "movie",
+      "name": "Masterplan",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38672588/img",
+      "description": "A master thief recruits two strangers to steal the Mona Lisa, then reveals they're his children. A heist built on deception and family secrets."
     }
   ]
 }

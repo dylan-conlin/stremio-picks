@@ -1,25 +1,7 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
-    {
-      "id": "tt0482571",
-      "name": "The Prestige",
-      "year": "2006",
-      "why": "Two rival stage magicians wreck each other's lives chasing the perfect illusion. It's a film about doubles and performers who live their act for real, and its final reveal changes everything before it."
-    },
-    {
-      "id": "tt0119174",
-      "name": "The Game",
-      "year": "1997",
-      "why": "Fincher's paranoid thriller about a rich man pulled into a staged 'game' that may be a con, a murder plot or both. Everyone around him might be an actor, and the screws tighten all the way to the end."
-    },
-    {
-      "id": "tt27403986",
-      "name": "Juror #2",
-      "year": "2024",
-      "why": "An ordinary man on a murder jury realizes he may be responsible for the death being tried and calmly weighs whether to let someone else pay. A taut moral thriller with a cold, precise finish."
-    },
     {
       "id": "tt14129116",
       "name": "A Talent for Murder",
@@ -61,57 +43,27 @@
       "name": "Saint Maud",
       "year": "2021",
       "why": "A pious hospice nurse decides she must save her dying patient's soul, and her devotion curdles into something monstrous. Tight, unnerving, with a final shot that lands like a slap."
+    },
+    {
+      "id": "tt0099703",
+      "name": "The Grifters",
+      "year": "1991",
+      "why": "Three con artists, one of them a mother, circle each other in sun-bleached Los Angeles. Cold and precise noir that keeps tightening and ends with a famously brutal final scene."
+    },
+    {
+      "id": "tt0110308",
+      "name": "The Last Seduction",
+      "year": "1994",
+      "why": "A woman steals her husband's drug money and coolly turns a small-town dupe into her weapon. Pitch-black, deadpan neo-noir whose final move really bites."
+    },
+    {
+      "id": "tt0465551",
+      "name": "Notes on a Scandal",
+      "year": "2007",
+      "why": "A lonely teacher finds out a colleague's affair with a student and quietly turns it into leverage. Judi Dench's diary narration makes the manipulation chilling and darkly funny."
     }
   ],
   "new": [
-    {
-      "id": "tt50389959",
-      "name": "A Story of Derry",
-      "year": "2026",
-      "why": "Three youngsters enter the Western Wood centuries before Pennywise and meet an ancient evil. Folk horror built on fear rather than spectacle."
-    },
-    {
-      "id": "tt34508974",
-      "name": "Silent Night, Deadly Night",
-      "year": "2025",
-      "why": "A man who watched his parents murdered by someone in a Santa suit puts one on to take revenge. A grim, pulpy holiday slasher with a revenge spine."
-    },
-    {
-      "id": "tt27165187",
-      "name": "The End of Oak Street",
-      "year": "2026",
-      "why": "A cosmic event drops a suburban street somewhere unknown, and the neighbors' civility starts to fray. A mystery about ordinary people under pressure."
-    },
-    {
-      "id": "tt21272942",
-      "name": "I Was a Stranger",
-      "year": "2026",
-      "why": "Five strangers' lives collide on one night when survival is uncertain. A tense, interlocking drama."
-    },
-    {
-      "id": "tt32547691",
-      "name": "Pressure",
-      "year": "2026",
-      "why": "Eisenhower and his meteorologist face an impossible go or no-go call in the 72 hours before D-Day. A controlled pressure-cooker thriller."
-    },
-    {
-      "id": "tt21285562",
-      "name": "The Dog Stars",
-      "year": "2026",
-      "why": "A pilot who survived a pandemic guards his small patch of land against scavengers. A spare post-apocalyptic thriller about what survivors become."
-    },
-    {
-      "id": "tt33311069",
-      "name": "The Furious",
-      "year": "2026",
-      "why": "A father goes to war with the ruthless kidnappers who took his daughter. A hard-edged action thriller."
-    },
-    {
-      "id": "tt13611778",
-      "name": "The Mongoose",
-      "year": "2026",
-      "why": "A decorated combat veteran is fleeing a murder scene at 130 miles an hour. Pure propulsive pulp."
-    },
     {
       "id": "tt35410859",
       "name": "Fjord",
@@ -123,119 +75,119 @@
       "name": "Wicker",
       "year": "2026",
       "why": "An outcast fisherwoman has the local basketmaker weave her a husband, and the village's jealousy turns ugly. A dark folk fable about ordinary people turning cruel."
+    },
+    {
+      "id": "tt28535715",
+      "name": "Whalefall",
+      "year": "2026",
+      "why": "A diver searching for his father's remains is swallowed by a sperm whale and has an hour of oxygen to get out. A pure ticking-clock survival nightmare."
+    },
+    {
+      "id": "tt39049795",
+      "name": "Evil Influencer: The Jodi Hildebrandt Story",
+      "year": "2025",
+      "why": "Documentary about the therapist behind the Ruby Franke child abuse case and the control she built over a family. Ordinary-looking people doing monstrous things, in plain sight."
+    },
+    {
+      "id": "tt38984577",
+      "name": "Murder in Monaco",
+      "year": "2025",
+      "why": "Documentary on the 1999 death of billionaire banker Edmond Safra in his locked penthouse, and a nurse's strange role in it. A true-crime puzzle with a dark twist."
+    },
+    {
+      "id": "tt36591419",
+      "name": "Man Finds Tape",
+      "year": "2025",
+      "why": "Siblings in a Texas town trace a series of strange recordings back to a disturbing local secret. Lo-fi found-footage horror with a mystery at its center."
+    },
+    {
+      "id": "tt32332915",
+      "name": "I Want Your Sex",
+      "year": "2026",
+      "why": "Gregg Araki's erotic dark comedy about a young man hired as a powerful artist's 'sexual muse', and the power games that follow. Provocative and sly."
+    },
+    {
+      "id": "tt32537226",
+      "name": "Hunting Season",
+      "year": "2025",
+      "why": "A survivalist and his daughter pull a wounded woman from a river and are dragged into a brutal criminal's revenge. Lean backwoods thriller."
+    },
+    {
+      "id": "tt37961727",
+      "name": "A Time for Bravery",
+      "year": "2025",
+      "why": "A psychoanalyst sentenced to community service has to counsel a shattered cop, and the two end up in real danger. Dark crime comedy played fairly straight."
+    },
+    {
+      "id": "tt38672588",
+      "name": "Masterplan",
+      "year": "2026",
+      "why": "A master thief recruits two strangers to steal the Mona Lisa, then reveals they're his children. A heist built on deception and family secrets."
     }
   ],
   "dread": [
-    {
-      "id": "tt2400463",
-      "name": "The Invitation",
-      "year": "2016",
-      "why": "At a dinner party in his ex-wife's house, a man grows sure that the hosts are planning something. The dread builds slowly to a terrific final shot."
-    },
-    {
-      "id": "tt1179933",
-      "name": "10 Cloverfield Lane",
-      "year": "2016",
-      "why": "A woman wakes up in a survivalist's bunker and is told that the world outside is gone. A tense captivity thriller with a captor who is calm, polite and frightening."
-    },
-    {
-      "id": "tt0074811",
-      "name": "The Tenant",
-      "year": "1976",
-      "why": "Polanski's man moves into a flat where the last tenant tried to kill herself, and slowly turns into her. A creeping study of identity loss."
-    },
-    {
-      "id": "tt1441326",
-      "name": "Martha Marcy May Marlene",
-      "year": "2011",
-      "why": "A young woman who has escaped a cult can't tell her old life from the one she ran from. Quietly devastating, with a final scene that leaves the threat open."
-    },
-    {
-      "id": "tt0235198",
-      "name": "Audition",
-      "year": "2000",
-      "why": "A widower stages a fake film audition to find a new wife and picks the wrong woman. A slow, calm romance that turns into pure horror."
-    },
-    {
-      "id": "tt4857264",
-      "name": "The Invisible Guest",
-      "year": "2017",
-      "why": "A businessman accused of his lover's murder has one night to build his defense with a top lawyer. A Spanish thriller full of twists, and every one is earned."
-    },
-    {
-      "id": "tt1305806",
-      "name": "The Secret in Their Eyes",
-      "year": "2010",
-      "why": "A retired investigator reopens a brutal murder case that never left him. The Argentine thriller's final revelation hits hard."
-    },
-    {
-      "id": "tt0070917",
-      "name": "The Wicker Man",
-      "year": "1974",
-      "why": "A devout policeman searches a pagan island for a missing girl while the islanders politely play along. One of the great endings in horror."
-    },
-    {
-      "id": "tt0082085",
-      "name": "Blow Out",
-      "year": "1981",
-      "why": "A movie sound man records evidence of a political murder and can't make anyone listen. De Palma at his most controlled, with a gut-punch finale."
-    },
     {
       "id": "tt0237572",
       "name": "The Pledge",
       "year": "2001",
       "why": "A retiring detective swears to a grieving mother that he'll catch her child's killer, and the vow consumes him. Sean Penn directs a slow, tightening obsession with a bitterly ironic ending."
+    },
+    {
+      "id": "tt0101540",
+      "name": "Cape Fear",
+      "year": "1991",
+      "why": "A rapist the lawyer buried at trial gets out of prison and methodically picks the lawyer's family apart. Scorsese pushes the stakes higher scene by scene."
+    },
+    {
+      "id": "tt0327056",
+      "name": "Mystic River",
+      "year": "2003",
+      "why": "A girl's murder pulls three childhood friends back together, all marked by an old abduction. Eastwood's grim, controlled drama, with an ending that guts you."
+    },
+    {
+      "id": "tt0100157",
+      "name": "Misery",
+      "year": "1990",
+      "why": "An injured novelist is 'rescued' by his number one fan, who calmly decides he will write what she wants. Tightly made captivity suspense."
+    },
+    {
+      "id": "tt0091474",
+      "name": "Manhunter",
+      "year": "1986",
+      "why": "Michael Mann's first Hannibal Lecter film: a profiler gets inside a family-killer's head to catch him. Cool, hypnotic and frightening."
+    },
+    {
+      "id": "tt0063522",
+      "name": "Rosemary's Baby",
+      "year": "1968",
+      "why": "A young wife suspects her husband and their friendly elderly neighbors want something from her pregnancy. Polanski's masterclass in slowly tightening paranoia."
+    },
+    {
+      "id": "tt9731534",
+      "name": "The Night House",
+      "year": "2021",
+      "why": "A widow finds plans for a mirror-image house among her late husband's things, along with signs of a hidden second life. Real scares and a grief puzzle that pays off."
+    },
+    {
+      "id": "tt1379177",
+      "name": "The Disappearance of Alice Creed",
+      "year": "2010",
+      "why": "Two ex-cons carry out a meticulous kidnapping, and the power balance keeps flipping. A lean British three-hander full of reversals."
+    },
+    {
+      "id": "tt0069995",
+      "name": "Don't Look Now",
+      "year": "1973",
+      "why": "Grieving parents in wintry Venice chase signs of their drowned daughter. Roeg's eerie, fractured thriller ends in an unforgettable shock."
+    },
+    {
+      "id": "tt15791034",
+      "name": "Barbarian",
+      "year": "2022",
+      "why": "A woman finds her Airbnb double-booked, then finds what is under the house. Structured to keep pulling the floor out, with real scares."
     }
   ],
   "deadpan": [
-    {
-      "id": "tt0243133",
-      "name": "The Man Who Wasn't There",
-      "year": "2001",
-      "why": "A taciturn barber's blackmail scheme leads to murder and he barely blinks. The Coens' deadpan noir in black and white."
-    },
-    {
-      "id": "tt8206668",
-      "name": "Bad Education",
-      "year": "2020",
-      "why": "A beloved school superintendent is quietly at the center of a massive embezzlement scandal. True-life fraud played with a straight face, and Hugh Jackman never drops the act."
-    },
-    {
-      "id": "tt1726669",
-      "name": "Killer Joe",
-      "year": "2012",
-      "why": "A broke family hires a cop who moonlights as a hitman, and offers their daughter as his retainer. A vicious Southern noir comedy with a notorious finale."
-    },
-    {
-      "id": "tt0114594",
-      "name": "Swimming with Sharks",
-      "year": "1995",
-      "why": "A Hollywood assistant takes his abusive studio boss hostage. A bitter satire that ends with a cold twist."
-    },
-    {
-      "id": "tt0144084",
-      "name": "American Psycho",
-      "year": "2000",
-      "why": "A Wall Street yuppie confesses his murders to people who can't tell him apart from anyone else. A satire of masks and conformity played completely straight."
-    },
-    {
-      "id": "tt2234003",
-      "name": "Calvary",
-      "year": "2014",
-      "why": "In confession, a priest is told he will be killed in a week for another man's sins. Bleak Irish gallows humor building to a reckoning."
-    },
-    {
-      "id": "tt11655202",
-      "name": "Riders of Justice",
-      "year": "2021",
-      "why": "A grieving soldier and a trio of statistics nerds calmly set out to avenge a train crash. A Danish revenge comedy, darker and stranger than it sounds."
-    },
-    {
-      "id": "tt2675914",
-      "name": "In Order of Disappearance",
-      "year": "2014",
-      "why": "A stoic snowplow driver works through a drug gang to avenge his son. Norwegian deadpan, with the body count kept like a ledger."
-    },
     {
       "id": "tt11813216",
       "name": "The Banshees of Inisherin",
@@ -247,68 +199,116 @@
       "name": "The Player",
       "year": "1992",
       "why": "A studio executive kills a writer he wrongly thinks has been threatening him, and Hollywood barely notices. Altman's satire plays it completely straight, and the ending is perfectly cynical."
+    },
+    {
+      "id": "tt1341167",
+      "name": "Four Lions",
+      "year": "2010",
+      "why": "Bumbling would-be jihadists in Sheffield plan a suicide attack with total sincerity. Chris Morris's deadpan satire turns horrifying by the end."
+    },
+    {
+      "id": "tt0780536",
+      "name": "In Bruges",
+      "year": "2008",
+      "why": "Two hitmen hide out in a fairy-tale Belgian town after a job goes horribly wrong. Melancholy, deadpan and violent, with a reckoning at the end."
+    },
+    {
+      "id": "tt0126886",
+      "name": "Election",
+      "year": "1999",
+      "why": "A teacher tries to sabotage an overachiever's student council campaign and wrecks his own life doing it. Dry, merciless suburban satire."
+    },
+    {
+      "id": "tt0098621",
+      "name": "The War of the Roses",
+      "year": "1989",
+      "why": "A perfect couple's divorce turns into total war over their house. Black comedy that escalates to the very end and doesn't flinch."
+    },
+    {
+      "id": "tt0887883",
+      "name": "Burn After Reading",
+      "year": "2008",
+      "why": "Gym employees find a CIA analyst's memoir and try to sell it, with fatal results. The Coens' bleak farce of idiots, played completely straight."
+    },
+    {
+      "id": "tt0074958",
+      "name": "Network",
+      "year": "1976",
+      "why": "A TV network discovers that an anchor's on-air breakdown is great for ratings and decides to exploit it. Savage satire about media and calm corporate monstrosity."
+    },
+    {
+      "id": "tt0051036",
+      "name": "Sweet Smell of Success",
+      "year": "1957",
+      "why": "A venomous columnist and a desperate press agent ruin lives over cigarettes and cocktails. Pitch-black and razor-sharp."
+    },
+    {
+      "id": "tt0203119",
+      "name": "Sexy Beast",
+      "year": "2001",
+      "why": "A retired safecracker's Spanish idyll is shattered by a terrifying recruiter who won't take no. Ben Kingsley's coiled menace with bone-dry wit."
     }
   ],
   "deepcuts": [
     {
-      "id": "tt0216800",
-      "name": "With a Friend Like Harry...",
-      "year": "2001",
-      "why": "A vacationing family man meets an old schoolmate who decides to 'help' his life by any means necessary. A French thriller with a calm, smiling menace."
-    },
-    {
-      "id": "tt1925421",
-      "name": "Elena",
+      "id": "tt1063669",
+      "name": "The Wave",
       "year": "2011",
-      "why": "A quiet former nurse married to a wealthy man makes a calm, terrible decision for her own family. Zvyagintsev's precise moral thriller."
+      "why": "A teacher runs a week-long classroom lesson on autocracy, and the students take it far too seriously. A German thriller about role play turning real."
     },
     {
-      "id": "tt0816556",
-      "name": "Lake Mungo",
-      "year": "2010",
-      "why": "An Australian mock-documentary about a drowned girl whose grieving family keep finding her double in photos. A quiet, deeply unsettling puzzle."
+      "id": "tt0154506",
+      "name": "Following",
+      "year": "1999",
+      "why": "A broke writer starts tailing strangers and meets a burglar who pulls him in. Nolan's no-budget debut is a tight noir con with a nasty ending."
     },
     {
-      "id": "tt0067541",
-      "name": "Wake in Fright",
-      "year": "1971",
-      "why": "A schoolteacher stranded in an outback mining town is swallowed by its friendly, drunken brutality. Ordinary men at their worst."
+      "id": "tt2756032",
+      "name": "The One I Love",
+      "year": "2014",
+      "why": "A troubled couple on a therapy weekend find nearly perfect copies of themselves in the guesthouse. A doppelgänger puzzle that turns sinister."
     },
     {
-      "id": "tt12519030",
-      "name": "Hatching",
-      "year": "2022",
-      "why": "A Finnish girl pressured by her perfectionist mother hatches a creature that becomes her monstrous double. Doppelgänger body horror."
+      "id": "tt0105226",
+      "name": "Red Rock West",
+      "year": "1993",
+      "why": "A broke drifter is mistaken for a hitman and pockets the fee, which only makes things worse. A twisty, sun-bleached desert noir."
     },
     {
-      "id": "tt4028464",
-      "name": "The Innocents",
-      "year": "2021",
-      "why": "Children on a Norwegian housing estate discover powers, and one uses them with escalating cruelty. A quiet film of real terror."
+      "id": "tt0324133",
+      "name": "Swimming Pool",
+      "year": "2003",
+      "why": "A blocked crime writer at a French villa is disturbed by her publisher's wild daughter, and then there's a body. Ozon's puzzle with an ending that rewrites everything."
     },
     {
-      "id": "tt8108198",
-      "name": "Andhadhun",
-      "year": "2018",
-      "why": "A pianist who fakes blindness witnesses a murder he supposedly can't see. A darkly comic Indian thriller about a performance with deadly consequences."
+      "id": "tt1821593",
+      "name": "Bullhead",
+      "year": "2011",
+      "why": "A Flemish cattle farmer on hormones is drawn into a mafia deal while an old trauma comes due. Brooding, brutal and tragic."
     },
     {
-      "id": "tt0247586",
-      "name": "Nine Queens",
-      "year": "2000",
-      "why": "Two Buenos Aires con men chase one big score with a sheet of forged stamps. A slippery puzzle in which everyone is playing a role."
+      "id": "tt0480669",
+      "name": "Timecrimes",
+      "year": "2008",
+      "why": "A man chasing a bandaged stranger stumbles into a time machine and starts meeting himself. A tight Spanish doubles puzzle where every piece clicks."
     },
     {
-      "id": "tt0057490",
-      "name": "The Servant",
-      "year": "1964",
-      "why": "A wealthy young Londoner's manservant slowly reverses their roles and takes control. A cold, insidious power-game drama."
+      "id": "tt6304046",
+      "name": "Thelma",
+      "year": "2017",
+      "why": "A sheltered Norwegian student's new desire seems to trigger frightening events around her. Joachim Trier's cool, controlled supernatural thriller."
     },
     {
-      "id": "tt0056291",
-      "name": "Knife in the Water",
-      "year": "1963",
-      "why": "A couple picks up a hitchhiker for a sailing weekend, and male rivalry turns dangerous. Polanski's tight three-hander debut."
+      "id": "tt0084589",
+      "name": "The Return of Martin Guerre",
+      "year": "1982",
+      "why": "Years after vanishing, a man returns to his 16th-century village, and he may be an impostor. A true story of identity and a trial that decides it."
+    },
+    {
+      "id": "tt0115736",
+      "name": "Bound",
+      "year": "1996",
+      "why": "A mobster's girlfriend and an ex-con lover plot to steal two million dollars of mob money from the next room. The Wachowskis' tightly wound, stylish debut."
     }
   ],
   "doubles": [
@@ -375,52 +375,52 @@
   ],
   "series": [
     {
-      "id": "tt11280740",
-      "name": "Severance",
-      "year": "2022–",
-      "why": "Office workers surgically split their work selves from their home selves, and the doubles start to rebel. Precise, eerie, and every episode ends on a hook."
-    },
-    {
-      "id": "tt5348176",
-      "name": "Barry",
-      "year": "2018–2023",
-      "why": "A hitman takes up acting, and his roles and his murders start to bleed together. Pitch-black comedy that grows darker every season."
-    },
-    {
-      "id": "tt36996011",
-      "name": "Mousetrap",
-      "year": "2026",
-      "why": "A reclusive writer wakes up to find a man called The Rat living his life, and allies with a loan shark to get it back. An identity-theft thriller."
-    },
-    {
-      "id": "tt8550800",
-      "name": "The Outsider",
-      "year": "2020",
-      "why": "A beloved coach is arrested for a child's murder despite proof that he was elsewhere, and a double is at work. Grim, slow-burn horror procedural."
-    },
-    {
-      "id": "tt2674806",
-      "name": "Inside No. 9",
-      "year": "2014–2024",
-      "why": "A British anthology of half-hour dark tales, each with a vicious final twist. Deadpan, cruel and very bingeable."
-    },
-    {
-      "id": "tt19231492",
-      "name": "Dark Matter",
-      "year": "2024–",
-      "why": "A physicist is abducted into an alternate version of his life while his double takes over his family. A doppelgänger thriller with momentum."
-    },
-    {
-      "id": "tt2243973",
-      "name": "Hannibal",
-      "year": "2013–2015",
-      "why": "An FBI profiler and his psychiatrist, secretly a cannibal, are locked in an elegant battle of minds. Stylish, cruel and precise."
-    },
-    {
       "id": "tt2149175",
       "name": "The Americans",
       "year": "2013–2018",
       "why": "Two Soviet spies live as an ordinary suburban couple in 1980s Washington, playing their roles so well that the false life and the real one become impossible to separate. Every season raises the stakes, and the series finale is one of television's most devastating."
+    },
+    {
+      "id": "tt11218290",
+      "name": "Sweetpea",
+      "year": "2024–",
+      "why": "An overlooked office assistant discovers a talent for murder and a taste for it. Pitch-black British comedy-thriller with escalating stakes."
+    },
+    {
+      "id": "tt4158110",
+      "name": "Mr. Robot",
+      "year": "2015–2019",
+      "why": "A paranoid hacker joins a revolutionary group to take down a megacorp, but his own mind may be the unreliable part. Built on identity games and twists."
+    },
+    {
+      "id": "tt2303687",
+      "name": "Line of Duty",
+      "year": "2012–",
+      "why": "Anti-corruption detectives hunt bent cops, with interrogation scenes that play like action sequences. Momentum that builds season after season."
+    },
+    {
+      "id": "tt2294189",
+      "name": "The Fall",
+      "year": "2013–2016",
+      "why": "A cool detective hunts a Belfast serial killer who lives as a loving family man. Two calm, controlled people circling each other."
+    },
+    {
+      "id": "tt5071412",
+      "name": "Ozark",
+      "year": "2017–2022",
+      "why": "A financial planner launders cartel money in the Missouri Ozarks, and his family turns ruthless alongside him. Ordinary people doing monstrous things, coolly."
+    },
+    {
+      "id": "tt5753856",
+      "name": "Dark",
+      "year": "2017–2020",
+      "why": "A missing boy exposes time loops binding four families in a German town across generations. Doubles and an intricate puzzle that rewards attention."
+    },
+    {
+      "id": "tt3032476",
+      "name": "Better Call Saul",
+      "year": "2015–2022",
+      "why": "A small-time lawyer's slow transformation into a criminal's mouthpiece. Precise, controlled, and devastating as it goes."
     }
   ]
 }
