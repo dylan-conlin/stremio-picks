@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -65,12 +65,6 @@
   ],
   "new": [
     {
-      "id": "tt35410859",
-      "name": "Fjord",
-      "year": "2026",
-      "why": "Cristian Mungiu sets a Romanian immigrant family in Norway against a child-welfare investigation. The precise, slow-tightening drama turns the scrutiny of decent institutions into something quietly menacing."
-    },
-    {
       "id": "tt29611136",
       "name": "Wicker",
       "year": "2026",
@@ -123,6 +117,12 @@
       "name": "Masterplan",
       "year": "2026",
       "why": "A master thief recruits two strangers to steal the Mona Lisa, then reveals they're his children. A heist built on deception and family secrets."
+    },
+    {
+      "id": "tt36408401",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "year": "2026",
+      "why": "David Fincher directs Brad Pitt's laconic stuntman, now working as a Hollywood fixer who cleans up other people's messes. Expect dry, violent crime with Fincher's precision."
     }
   ],
   "dread": [
@@ -189,12 +189,6 @@
   ],
   "deadpan": [
     {
-      "id": "tt11813216",
-      "name": "The Banshees of Inisherin",
-      "year": "2022",
-      "why": "On a remote Irish island, one man abruptly ends a friendship and backs it up with a horrifying threat that he fully means. The comedy is bleak and deadpan, and the pettiness escalates into self-mutilation and arson."
-    },
-    {
       "id": "tt0105151",
       "name": "The Player",
       "year": "1992",
@@ -247,6 +241,12 @@
       "name": "Sexy Beast",
       "year": "2001",
       "why": "A retired safecracker's Spanish idyll is shattered by a terrifying recruiter who won't take no. Ben Kingsley's coiled menace with bone-dry wit."
+    },
+    {
+      "id": "tt0057012",
+      "name": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+      "year": "1964",
+      "why": "Generals and politicians discuss nuclear annihilation as calmly as a budget meeting. Kubrick's satire plays the end of the world completely straight, and that is why it's still funny."
     }
   ],
   "deepcuts": [
@@ -313,64 +313,64 @@
   ],
   "doubles": [
     {
-      "id": "tt6857112",
-      "name": "Us",
-      "year": "2019",
-      "why": "A family on a beach vacation is attacked by their own doppelgängers, and the horror grows into a twisted allegory about who gets to live which life. The final reveal changes everything that came before."
+      "id": "tt0077745",
+      "name": "Invasion of the Body Snatchers",
+      "year": "1978",
+      "why": "In San Francisco, people are quietly replaced by emotionless copies, and nobody can say who is still human. Paranoid and frightening, with a final shot that's hard to forget."
     },
     {
-      "id": "tt0166924",
-      "name": "Mulholland Drive",
-      "year": "2001",
-      "why": "An aspiring actress and an amnesiac woman try to work out the amnesiac's identity in Los Angeles, until their roles invert and the dream sours. It's David Lynch's ultimate puzzle film about performance and stolen identity."
+      "id": "tt0084787",
+      "name": "The Thing",
+      "year": "1982",
+      "why": "At an Antarctic station, something that perfectly imitates any living thing is hiding among the men. John Carpenter's paranoid masterpiece of impostor dread, with an ending that refuses to reassure."
     },
     {
-      "id": "tt0116922",
-      "name": "Lost Highway",
+      "id": "tt0119008",
+      "name": "Donnie Brasco",
       "year": "1997",
-      "why": "A jazz saxophonist accused of murdering his wife inexplicably turns into another man entirely. Lynch's noir about split identities runs on dread, and its loop structure begs to be decoded."
+      "why": "An FBI agent plays a jewel fence inside the mob so convincingly that the role starts to replace the man. Johnny Depp and Al Pacino in a true story about how dangerous it is to play a part too well."
     },
     {
-      "id": "tt1187064",
-      "name": "Triangle",
-      "year": "2009",
-      "why": "Yachting friends board a deserted ocean liner, and one woman begins running into versions of herself. It's a tightly plotted loop thriller where each double reveals something worse."
+      "id": "tt0338564",
+      "name": "Infernal Affairs",
+      "year": "2002",
+      "why": "A cop is undercover in a triad while a triad mole rises inside the police, and each tries to expose the other. A tight Hong Kong thriller about two men living each other's lies."
     },
     {
-      "id": "tt0082933",
-      "name": "Possession",
-      "year": "1983",
-      "why": "A Berlin marriage disintegrates, and the husband finds a calm, angelic double of his wife while she spirals into something monstrous. Andrzej Żuławski's ferocious film is unlike anything else."
-    },
-    {
-      "id": "tt0323944",
-      "name": "Shattered Glass",
-      "year": "2003",
-      "why": "A charming young journalist at The New Republic turns out to have invented dozens of his stories. The film is a gripping true account of a compulsive impostor whose performance collapses one fact-check at a time."
-    },
-    {
-      "id": "tt0947798",
-      "name": "Black Swan",
+      "id": "tt1139328",
+      "name": "The Ghost Writer",
       "year": "2010",
-      "why": "A ballerina cast as both the White and the Black Swan is consumed by the role and by a rival who seems to be her dark double. Darren Aronofsky's psychological horror is about performance swallowing a person."
+      "why": "A ghostwriter takes over a former British prime minister's memoir after the last writer drowned, then starts finding things he wasn't meant to see. Polanski's precise, chilly thriller, with a sly final sting."
     },
     {
-      "id": "tt1182345",
-      "name": "Moon",
-      "year": "2009",
-      "why": "Near the end of a three-year solo contract on a lunar mining base, a worker meets a man who is exactly him. It's a quiet, tense sci-fi mystery about identity and corporate cruelty."
+      "id": "tt0073747",
+      "name": "The Stepford Wives",
+      "year": "1976",
+      "why": "A photographer moves to a perfect Connecticut suburb where the wives are all eerily docile, and the husbands seem very pleased about it. Played straight and calm, building to a chilling payoff."
     },
     {
-      "id": "tt0824747",
-      "name": "Changeling",
-      "year": "2008",
-      "why": "In 1928 Los Angeles, police return a mother's missing son, and she insists the boy is not him. Clint Eastwood's true-story thriller is an impostor case wrapped in institutional cruelty."
+      "id": "tt7664504",
+      "name": "Three Identical Strangers",
+      "year": "2018",
+      "why": "A documentary about identical triplets who find each other by chance at 19. A joyful reunion story turns into something much darker about who separated them, and why."
     },
     {
-      "id": "tt0120176",
-      "name": "The Spanish Prisoner",
-      "year": "1998",
-      "why": "An inventor with a valuable secret is lured into an elaborate con in which everyone around him may be playing a part. David Mamet's precise puzzle-box thriller keeps pulling the rug away."
+      "id": "tt0325805",
+      "name": "Matchstick Men",
+      "year": "2003",
+      "why": "Nicolas Cage plays an obsessive-compulsive con artist whose long-lost teenage daughter turns up just as he plans one big score. Ridley Scott's con movie with a twist that rewards a second thought."
+    },
+    {
+      "id": "tt0044079",
+      "name": "Strangers on a Train",
+      "year": "1951",
+      "why": "A charming stranger proposes that he and a tennis player swap murders, then does his half and expects the other. Hitchcock's ultimate story of a dark double who won't go away."
+    },
+    {
+      "id": "tt0104389",
+      "name": "The Hand That Rocks the Cradle",
+      "year": "1992",
+      "why": "A widow blames a family for her ruin and takes a job as their nanny under a false identity, then takes the household apart from inside. A sleek, nasty domestic-impostor thriller."
     }
   ],
   "series": [

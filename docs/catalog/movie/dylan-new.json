@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt35410859",
-      "type": "movie",
-      "name": "Fjord",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35410859/img",
-      "description": "Cristian Mungiu sets a Romanian immigrant family in Norway against a child-welfare investigation. The precise, slow-tightening drama turns the scrutiny of decent institutions into something quietly menacing."
-    },
-    {
       "id": "tt29611136",
       "type": "movie",
       "name": "Wicker",
@@ -79,6 +71,14 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt38672588/img",
       "description": "A master thief recruits two strangers to steal the Mona Lisa, then reveals they're his children. A heist built on deception and family secrets."
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+      "description": "David Fincher directs Brad Pitt's laconic stuntman, now working as a Hollywood fixer who cleans up other people's messes. Expect dry, violent crime with Fincher's precision."
     }
   ]
 }
