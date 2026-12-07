@@ -1,68 +1,68 @@
 {
   "metas": [
     {
-      "id": "tt2149175",
+      "id": "tt10802170",
       "type": "series",
-      "name": "The Americans",
-      "releaseInfo": "2013–2018",
-      "poster": "https://images.metahub.space/poster/medium/tt2149175/img",
-      "description": "Two Soviet spies live as an ordinary suburban couple in 1980s Washington, playing their roles so well that the false life and the real one become impossible to separate. Every season raises the stakes, and the series finale is one of television's most devastating."
+      "name": "The Rehearsal",
+      "releaseInfo": "2022–",
+      "poster": "https://images.metahub.space/poster/medium/tt10802170/img",
+      "description": "Nathan Fielder builds elaborate replicas of real life so people can rehearse hard moments, until the rehearsals take over. Deadpan, uncomfortable, and impossible to stop watching."
     },
     {
-      "id": "tt11218290",
+      "id": "tt7660850",
       "type": "series",
-      "name": "Sweetpea",
-      "releaseInfo": "2024–",
-      "poster": "https://images.metahub.space/poster/medium/tt11218290/img",
-      "description": "An overlooked office assistant discovers a talent for murder and a taste for it. Pitch-black British comedy-thriller with escalating stakes."
+      "name": "Succession",
+      "releaseInfo": "2018–2023",
+      "poster": "https://images.metahub.space/poster/medium/tt7660850/img",
+      "description": "A media dynasty's children fight to inherit the empire. People at their worst in vicious deadpan comedy."
     },
     {
-      "id": "tt4158110",
+      "id": "tt31806037",
       "type": "series",
-      "name": "Mr. Robot",
-      "releaseInfo": "2015–2019",
-      "poster": "https://images.metahub.space/poster/medium/tt4158110/img",
-      "description": "A paranoid hacker joins a revolutionary group to take down a megacorp, but his own mind may be the unreliable part. Built on identity games and twists."
+      "name": "Adolescence",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+      "description": "A 13-year-old is arrested for murdering a classmate, and each episode is a single take. Tight, harrowing and controlled."
     },
     {
-      "id": "tt2303687",
+      "id": "tt36786185",
       "type": "series",
-      "name": "Line of Duty",
-      "releaseInfo": "2012–",
-      "poster": "https://images.metahub.space/poster/medium/tt2303687/img",
-      "description": "Anti-corruption detectives hunt bent cops, with interrogation scenes that play like action sequences. Momentum that builds season after season."
+      "name": "The Altruists",
+      "releaseInfo": "2026–",
+      "poster": "https://images.metahub.space/poster/medium/tt36786185/img",
+      "description": "The romance between Sam Bankman-Fried and Caroline Ellison, and the $36 billion fraud they ran in the name of doing good."
     },
     {
-      "id": "tt2294189",
+      "id": "tt0388644",
       "type": "series",
-      "name": "The Fall",
-      "releaseInfo": "2013–2016",
-      "poster": "https://images.metahub.space/poster/medium/tt2294189/img",
-      "description": "A cool detective hunts a Belfast serial killer who lives as a loving family man. Two calm, controlled people circling each other."
+      "name": "The Staircase",
+      "releaseInfo": "2004–2018",
+      "poster": "https://images.metahub.space/poster/medium/tt0388644/img",
+      "description": "A novelist's wife is found dead at the foot of the stairs, and the documentary follows the defense for years. A puzzle that keeps reversing itself."
     },
     {
-      "id": "tt5071412",
+      "id": "tt2384811",
       "type": "series",
-      "name": "Ozark",
-      "releaseInfo": "2017–2022",
-      "poster": "https://images.metahub.space/poster/medium/tt5071412/img",
-      "description": "A financial planner launders cartel money in the Missouri Ozarks, and his family turns ruthless alongside him. Ordinary people doing monstrous things, coolly."
+      "name": "Utopia",
+      "releaseInfo": "2013–2014",
+      "poster": "https://images.metahub.space/poster/medium/tt2384811/img",
+      "description": "Fans of a cult graphic novel are hunted by calm, terrifying killers. A cruel, stylized British conspiracy thriller."
     },
     {
-      "id": "tt5753856",
+      "id": "tt7909970",
       "type": "series",
-      "name": "Dark",
-      "releaseInfo": "2017–2020",
-      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
-      "description": "A missing boy exposes time loops binding four families in a German town across generations. Doubles and an intricate puzzle that rewards attention."
+      "name": "Unbelievable",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/medium/tt7909970/img",
+      "description": "A teenager is pressured into recanting her rape report while two detectives track a serial rapist. Gripping and controlled."
     },
     {
-      "id": "tt3032476",
+      "id": "tt0098936",
       "type": "series",
-      "name": "Better Call Saul",
-      "releaseInfo": "2015–2022",
-      "poster": "https://images.metahub.space/poster/medium/tt3032476/img",
-      "description": "A small-time lawyer's slow transformation into a criminal's mouthpiece. Precise, controlled, and devastating as it goes."
+      "name": "Twin Peaks",
+      "releaseInfo": "1990–1991",
+      "poster": "https://images.metahub.space/poster/medium/tt0098936/img",
+      "description": "The murder of a homecoming queen exposes a town full of secrets and doubles. Lynch's dreamlike mystery."
     }
   ]
 }

@@ -1,84 +1,68 @@
 {
   "metas": [
     {
-      "id": "tt29611136",
-      "type": "movie",
-      "name": "Wicker",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-      "description": "An outcast fisherwoman has the local basketmaker weave her a husband, and the village's jealousy turns ugly. A dark folk fable about ordinary people turning cruel."
-    },
-    {
-      "id": "tt28535715",
-      "type": "movie",
-      "name": "Whalefall",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
-      "description": "A diver searching for his father's remains is swallowed by a sperm whale and has an hour of oxygen to get out. A pure ticking-clock survival nightmare."
-    },
-    {
-      "id": "tt39049795",
-      "type": "movie",
-      "name": "Evil Influencer: The Jodi Hildebrandt Story",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt39049795/img",
-      "description": "Documentary about the therapist behind the Ruby Franke child abuse case and the control she built over a family. Ordinary-looking people doing monstrous things, in plain sight."
-    },
-    {
-      "id": "tt38984577",
-      "type": "movie",
-      "name": "Murder in Monaco",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt38984577/img",
-      "description": "Documentary on the 1999 death of billionaire banker Edmond Safra in his locked penthouse, and a nurse's strange role in it. A true-crime puzzle with a dark twist."
-    },
-    {
-      "id": "tt36591419",
-      "type": "movie",
-      "name": "Man Finds Tape",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt36591419/img",
-      "description": "Siblings in a Texas town trace a series of strange recordings back to a disturbing local secret. Lo-fi found-footage horror with a mystery at its center."
-    },
-    {
-      "id": "tt32332915",
-      "type": "movie",
-      "name": "I Want Your Sex",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32332915/img",
-      "description": "Gregg Araki's erotic dark comedy about a young man hired as a powerful artist's 'sexual muse', and the power games that follow. Provocative and sly."
-    },
-    {
-      "id": "tt32537226",
-      "type": "movie",
-      "name": "Hunting Season",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt32537226/img",
-      "description": "A survivalist and his daughter pull a wounded woman from a river and are dragged into a brutal criminal's revenge. Lean backwoods thriller."
-    },
-    {
-      "id": "tt37961727",
-      "type": "movie",
-      "name": "A Time for Bravery",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt37961727/img",
-      "description": "A psychoanalyst sentenced to community service has to counsel a shattered cop, and the two end up in real danger. Dark crime comedy played fairly straight."
-    },
-    {
-      "id": "tt38672588",
-      "type": "movie",
-      "name": "Masterplan",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38672588/img",
-      "description": "A master thief recruits two strangers to steal the Mona Lisa, then reveals they're his children. A heist built on deception and family secrets."
-    },
-    {
       "id": "tt36408401",
       "type": "movie",
       "name": "The Further Mis-Adventures of Cliff Booth",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
       "description": "David Fincher directs Brad Pitt's laconic stuntman, now working as a Hollywood fixer who cleans up other people's messes. Expect dry, violent crime with Fincher's precision."
+    },
+    {
+      "id": "tt9213874",
+      "type": "movie",
+      "name": "Breeder",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt9213874/img",
+      "description": "An eccentric poodle breeder lures a broke student to her remote ranch with research money, and the catch slowly comes into view. A small, nasty horror thriller."
+    },
+    {
+      "id": "tt37510326",
+      "type": "movie",
+      "name": "The Social Reckoning",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
+      "description": "Aaron Sorkin's account of the Facebook engineer who leaked the company's secrets to the Wall Street Journal. A true story of corporate deceit told as a thriller."
+    },
+    {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer: A Christmas Carol",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+      "description": "Ti West directs Dickens as a real ghost story, with a cold man forced to face what he has done. A darker take on the classic for December."
+    },
+    {
+      "id": "tt37660887",
+      "type": "movie",
+      "name": "Cover-Up",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt37660887/img",
+      "description": "A documentary portrait of Seymour Hersh and the massacres and cover-ups he exposed. An investigation into institutions protecting their own."
+    },
+    {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt32558705/img",
+      "description": "The brutal Second Quarter Quell, with twice the tributes and a Capitol that rigs the game. The darkest and most cynical film in the series."
+    },
+    {
+      "id": "tt33095251",
+      "type": "movie",
+      "name": "Tony",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt33095251/img",
+      "description": "A 19-year-old Anthony Bourdain spends a chaotic summer in a Provincetown kitchen. A sharp, unsentimental coming-of-age story."
+    },
+    {
+      "id": "tt29943172",
+      "type": "movie",
+      "name": "Amsterdamned II",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt29943172/img",
+      "description": "Thirty-seven years later, Amsterdam's canals run red again, and a young detective brings in the retired cop who caught the original killer. A Dutch serial-killer thriller."
     }
   ]
 }

@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt0237572",
+      "id": "tt4972582",
       "type": "movie",
-      "name": "The Pledge",
-      "releaseInfo": "2001",
-      "poster": "https://images.metahub.space/poster/medium/tt0237572/img",
-      "description": "A retiring detective swears to a grieving mother that he'll catch her child's killer, and the vow consumes him. Sean Penn directs a slow, tightening obsession with a bitterly ironic ending."
+      "name": "Split",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/medium/tt4972582/img",
+      "description": "A man with 23 personalities kidnaps three girls, and James McAvoy's role-switching is the threat. A controlled captivity thriller with a sting at the end."
     },
     {
-      "id": "tt0101540",
+      "id": "tt3567288",
       "type": "movie",
-      "name": "Cape Fear",
-      "releaseInfo": "1991",
-      "poster": "https://images.metahub.space/poster/medium/tt0101540/img",
-      "description": "A rapist the lawyer buried at trial gets out of prison and methodically picks the lawyer's family apart. Scorsese pushes the stakes higher scene by scene."
+      "name": "The Visit",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/medium/tt3567288/img",
+      "description": "Two kids spend a week with grandparents they have never met, and the old couple's behavior gets more and more wrong. A tense, darkly funny impostor horror."
     },
     {
-      "id": "tt0327056",
+      "id": "tt0059646",
       "type": "movie",
-      "name": "Mystic River",
-      "releaseInfo": "2003",
-      "poster": "https://images.metahub.space/poster/medium/tt0327056/img",
-      "description": "A girl's murder pulls three childhood friends back together, all marked by an old abduction. Eastwood's grim, controlled drama, with an ending that guts you."
+      "name": "Repulsion",
+      "releaseInfo": "1965",
+      "poster": "https://images.metahub.space/poster/medium/tt0059646/img",
+      "description": "Polanski traps a young woman alone in a London flat as her mind falls apart. A tightly controlled descent that still unsettles."
     },
     {
-      "id": "tt0100157",
+      "id": "tt1130884",
       "type": "movie",
-      "name": "Misery",
-      "releaseInfo": "1990",
-      "poster": "https://images.metahub.space/poster/medium/tt0100157/img",
-      "description": "An injured novelist is 'rescued' by his number one fan, who calmly decides he will write what she wants. Tightly made captivity suspense."
-    },
-    {
-      "id": "tt0091474",
-      "type": "movie",
-      "name": "Manhunter",
-      "releaseInfo": "1986",
-      "poster": "https://images.metahub.space/poster/medium/tt0091474/img",
-      "description": "Michael Mann's first Hannibal Lecter film: a profiler gets inside a family-killer's head to catch him. Cool, hypnotic and frightening."
-    },
-    {
-      "id": "tt0063522",
-      "type": "movie",
-      "name": "Rosemary's Baby",
-      "releaseInfo": "1968",
-      "poster": "https://images.metahub.space/poster/medium/tt0063522/img",
-      "description": "A young wife suspects her husband and their friendly elderly neighbors want something from her pregnancy. Polanski's masterclass in slowly tightening paranoia."
-    },
-    {
-      "id": "tt9731534",
-      "type": "movie",
-      "name": "The Night House",
-      "releaseInfo": "2021",
-      "poster": "https://images.metahub.space/poster/medium/tt9731534/img",
-      "description": "A widow finds plans for a mirror-image house among her late husband's things, along with signs of a hidden second life. Real scares and a grief puzzle that pays off."
-    },
-    {
-      "id": "tt1379177",
-      "type": "movie",
-      "name": "The Disappearance of Alice Creed",
+      "name": "Shutter Island",
       "releaseInfo": "2010",
-      "poster": "https://images.metahub.space/poster/medium/tt1379177/img",
-      "description": "Two ex-cons carry out a meticulous kidnapping, and the power balance keeps flipping. A lean British three-hander full of reversals."
+      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
+      "description": "A US marshal investigates a missing patient at an island asylum, and the case starts to turn on him. A tense, controlled mystery whose ending reframes the whole film."
     },
     {
-      "id": "tt0069995",
+      "id": "tt0054167",
       "type": "movie",
-      "name": "Don't Look Now",
-      "releaseInfo": "1973",
-      "poster": "https://images.metahub.space/poster/medium/tt0069995/img",
-      "description": "Grieving parents in wintry Venice chase signs of their drowned daughter. Roeg's eerie, fractured thriller ends in an unforgettable shock."
+      "name": "Peeping Tom",
+      "releaseInfo": "1960",
+      "poster": "https://images.metahub.space/poster/medium/tt0054167/img",
+      "description": "A shy cameraman films women as he kills them, so they can watch their own deaths. A cold, precise thriller about watching and performance."
     },
     {
-      "id": "tt15791034",
+      "id": "tt0048424",
       "type": "movie",
-      "name": "Barbarian",
-      "releaseInfo": "2022",
-      "poster": "https://images.metahub.space/poster/medium/tt15791034/img",
-      "description": "A woman finds her Airbnb double-booked, then finds what is under the house. Structured to keep pulling the floor out, with real scares."
+      "name": "The Night of the Hunter",
+      "releaseInfo": "1955",
+      "poster": "https://images.metahub.space/poster/medium/tt0048424/img",
+      "description": "A charming preacher marries a widow to get his hands on her children's hidden money. A fairy-tale nightmare with one of film's great villains."
+    },
+    {
+      "id": "tt0068611",
+      "type": "movie",
+      "name": "Frenzy",
+      "releaseInfo": "1972",
+      "poster": "https://images.metahub.space/poster/medium/tt0068611/img",
+      "description": "Late Hitchcock: a London strangler lets an innocent man take the fall. It is nastier than his classics and full of dry black humor."
+    },
+    {
+      "id": "tt0097162",
+      "type": "movie",
+      "name": "Dead Calm",
+      "releaseInfo": "1989",
+      "poster": "https://images.metahub.space/poster/medium/tt0097162/img",
+      "description": "A grieving couple at sea rescue a stranger from a sinking boat, and he takes the wife's yacht with her aboard. Lean, escalating survival suspense."
+    },
+    {
+      "id": "tt0071360",
+      "type": "movie",
+      "name": "The Conversation",
+      "releaseInfo": "1974",
+      "poster": "https://images.metahub.space/poster/medium/tt0071360/img",
+      "description": "A surveillance expert thinks a tape he made will get a couple killed. A paranoid puzzle about guilt whose final turn cuts deep."
+    },
+    {
+      "id": "tt4160708",
+      "type": "movie",
+      "name": "Don't Breathe",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/medium/tt4160708/img",
+      "description": "Three young burglars break into a blind veteran's house and find out he is far worse than they are. A tight, escalating home-invasion thriller."
     }
   ]
 }

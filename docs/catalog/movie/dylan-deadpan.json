@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt0105151",
-      "type": "movie",
-      "name": "The Player",
-      "releaseInfo": "1992",
-      "poster": "https://images.metahub.space/poster/medium/tt0105151/img",
-      "description": "A studio executive kills a writer he wrongly thinks has been threatening him, and Hollywood barely notices. Altman's satire plays it completely straight, and the ending is perfectly cynical."
-    },
-    {
-      "id": "tt1341167",
-      "type": "movie",
-      "name": "Four Lions",
-      "releaseInfo": "2010",
-      "poster": "https://images.metahub.space/poster/medium/tt1341167/img",
-      "description": "Bumbling would-be jihadists in Sheffield plan a suicide attack with total sincerity. Chris Morris's deadpan satire turns horrifying by the end."
-    },
-    {
-      "id": "tt0780536",
-      "type": "movie",
-      "name": "In Bruges",
-      "releaseInfo": "2008",
-      "poster": "https://images.metahub.space/poster/medium/tt0780536/img",
-      "description": "Two hitmen hide out in a fairy-tale Belgian town after a job goes horribly wrong. Melancholy, deadpan and violent, with a reckoning at the end."
-    },
-    {
-      "id": "tt0126886",
-      "type": "movie",
-      "name": "Election",
-      "releaseInfo": "1999",
-      "poster": "https://images.metahub.space/poster/medium/tt0126886/img",
-      "description": "A teacher tries to sabotage an overachiever's student council campaign and wrecks his own life doing it. Dry, merciless suburban satire."
-    },
-    {
-      "id": "tt0098621",
-      "type": "movie",
-      "name": "The War of the Roses",
-      "releaseInfo": "1989",
-      "poster": "https://images.metahub.space/poster/medium/tt0098621/img",
-      "description": "A perfect couple's divorce turns into total war over their house. Black comedy that escalates to the very end and doesn't flinch."
-    },
-    {
-      "id": "tt0887883",
-      "type": "movie",
-      "name": "Burn After Reading",
-      "releaseInfo": "2008",
-      "poster": "https://images.metahub.space/poster/medium/tt0887883/img",
-      "description": "Gym employees find a CIA analyst's memoir and try to sell it, with fatal results. The Coens' bleak farce of idiots, played completely straight."
-    },
-    {
-      "id": "tt0074958",
-      "type": "movie",
-      "name": "Network",
-      "releaseInfo": "1976",
-      "poster": "https://images.metahub.space/poster/medium/tt0074958/img",
-      "description": "A TV network discovers that an anchor's on-air breakdown is great for ratings and decides to exploit it. Savage satire about media and calm corporate monstrosity."
-    },
-    {
-      "id": "tt0051036",
-      "type": "movie",
-      "name": "Sweet Smell of Success",
-      "releaseInfo": "1957",
-      "poster": "https://images.metahub.space/poster/medium/tt0051036/img",
-      "description": "A venomous columnist and a desperate press agent ruin lives over cigarettes and cocktails. Pitch-black and razor-sharp."
-    },
-    {
-      "id": "tt0203119",
-      "type": "movie",
-      "name": "Sexy Beast",
-      "releaseInfo": "2001",
-      "poster": "https://images.metahub.space/poster/medium/tt0203119/img",
-      "description": "A retired safecracker's Spanish idyll is shattered by a terrifying recruiter who won't take no. Ben Kingsley's coiled menace with bone-dry wit."
-    },
-    {
       "id": "tt0057012",
       "type": "movie",
       "name": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
       "releaseInfo": "1964",
       "poster": "https://images.metahub.space/poster/medium/tt0057012/img",
       "description": "Generals and politicians discuss nuclear annihilation as calmly as a budget meeting. Kubrick's satire plays the end of the world completely straight, and that is why it's still funny."
+    },
+    {
+      "id": "tt0342492",
+      "type": "movie",
+      "name": "The Green Butchers",
+      "releaseInfo": "2003",
+      "poster": "https://images.metahub.space/poster/medium/tt0342492/img",
+      "description": "Two failing butchers accidentally sell human meat, and it becomes the town's favorite. Danish black comedy delivered with a straight face."
+    },
+    {
+      "id": "tt0040746",
+      "type": "movie",
+      "name": "Rope",
+      "releaseInfo": "1948",
+      "poster": "https://images.metahub.space/poster/medium/tt0040746/img",
+      "description": "Two young men strangle a classmate for the intellectual thrill and then host a dinner party with the body in the chest. Hitchcock's real-time exercise in calm, smug evil."
+    },
+    {
+      "id": "tt1980209",
+      "type": "movie",
+      "name": "Pain & Gain",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/medium/tt1980209/img",
+      "description": "The true story of Miami bodybuilders who kidnap and torture a rich man to get rich themselves. A satire of idiots doing horrible things with complete confidence."
+    },
+    {
+      "id": "tt0120885",
+      "type": "movie",
+      "name": "Wag the Dog",
+      "releaseInfo": "1998",
+      "poster": "https://images.metahub.space/poster/medium/tt0120885/img",
+      "description": "A spin doctor and a Hollywood producer stage a fake war to bury a presidential scandal. A satire of performance swallowing reality."
+    },
+    {
+      "id": "tt5580036",
+      "type": "movie",
+      "name": "I, Tonya",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/medium/tt5580036/img",
+      "description": "The Tonya Harding story told as a deadpan mockumentary in which everyone's version of the attack contradicts the others. Grim and funny."
+    },
+    {
+      "id": "tt1226774",
+      "type": "movie",
+      "name": "In the Loop",
+      "releaseInfo": "2009",
+      "poster": "https://images.metahub.space/poster/medium/tt1226774/img",
+      "description": "British and American officials stumble into a war through careerism and cowardice. Brutal satire played with a straight face."
+    },
+    {
+      "id": "tt0250081",
+      "type": "movie",
+      "name": "Storytelling",
+      "releaseInfo": "2001",
+      "poster": "https://images.metahub.space/poster/medium/tt0250081/img",
+      "description": "Todd Solondz's two-part satire of a writing workshop and a suburban family documentary that crosses lines nobody admits to."
+    },
+    {
+      "id": "tt0418455",
+      "type": "movie",
+      "name": "Adam's Apples",
+      "releaseInfo": "2005",
+      "poster": "https://images.metahub.space/poster/medium/tt0418455/img",
+      "description": "A neo-Nazi paroled to a country church meets a priest whose optimism no amount of suffering can dent. Pitch-black Danish deadpan."
+    },
+    {
+      "id": "tt3726704",
+      "type": "movie",
+      "name": "Experimenter",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/medium/tt3726704/img",
+      "description": "Stanley Milgram's obedience experiments, in which ordinary volunteers calmly deliver 'lethal' shocks because they were told to. Dry and unsettling."
     }
   ]
 }
