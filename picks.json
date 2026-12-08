@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -111,6 +111,18 @@
       "name": "Amsterdamned II",
       "year": "2025",
       "why": "Thirty-seven years later, Amsterdam's canals run red again, and a young detective brings in the retired cop who caught the original killer. A Dutch serial-killer thriller."
+    },
+    {
+      "id": "tt34382912",
+      "name": "The Gallerist",
+      "year": "2026",
+      "why": "A desperate Miami gallerist tries to pass off a dead body as a sellable artwork at Art Basel. Pitch-black satire where people stay calm while doing something monstrous, and the lie keeps getting harder to hold together."
+    },
+    {
+      "id": "tt34379051",
+      "name": "By Any Means",
+      "year": "2026",
+      "why": "In 1966 Mississippi, a mafia hitman and a young Black FBI agent team up to hunt whoever is killing civil rights leaders. A period crime thriller about an uneasy alliance, with stakes that keep rising."
     }
   ],
   "dread": [

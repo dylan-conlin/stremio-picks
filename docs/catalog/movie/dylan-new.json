@@ -63,6 +63,22 @@
       "releaseInfo": "2025",
       "poster": "https://images.metahub.space/poster/medium/tt29943172/img",
       "description": "Thirty-seven years later, Amsterdam's canals run red again, and a young detective brings in the retired cop who caught the original killer. A Dutch serial-killer thriller."
+    },
+    {
+      "id": "tt34382912",
+      "type": "movie",
+      "name": "The Gallerist",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34382912/img",
+      "description": "A desperate Miami gallerist tries to pass off a dead body as a sellable artwork at Art Basel. Pitch-black satire where people stay calm while doing something monstrous, and the lie keeps getting harder to hold together."
+    },
+    {
+      "id": "tt34379051",
+      "type": "movie",
+      "name": "By Any Means",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
+      "description": "In 1966 Mississippi, a mafia hitman and a young Black FBI agent team up to hunt whoever is killing civil rights leaders. A period crime thriller about an uneasy alliance, with stakes that keep rising."
     }
   ]
 }
