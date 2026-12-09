@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt0077745",
+      "id": "tt2764784",
       "type": "movie",
-      "name": "Invasion of the Body Snatchers",
-      "releaseInfo": "1978",
-      "poster": "https://images.metahub.space/poster/medium/tt0077745/img",
-      "description": "In San Francisco, people are quietly replaced by emotionless copies, and nobody can say who is still human. Paranoid and frightening, with a final shot that's hard to forget."
+      "name": "Phoenix",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/medium/tt2764784/img",
+      "description": "A camp survivor with a reconstructed face finds her husband, who doesn't recognize her and coaches her to impersonate his 'dead' wife for money. A slow build to one of the great final scenes, and it is worth staying for."
     },
     {
-      "id": "tt0084787",
+      "id": "tt0389557",
       "type": "movie",
-      "name": "The Thing",
+      "name": "Black Book",
+      "releaseInfo": "2007",
+      "poster": "https://images.metahub.space/poster/medium/tt0389557/img",
+      "description": "A Jewish singer goes undercover in the Dutch resistance, seducing a Nazi officer and living a false identity at every moment. Verhoeven's tense, twisting thriller where no one is who they claim."
+    },
+    {
+      "id": "tt2406252",
+      "type": "movie",
+      "name": "Venus in Fur",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/medium/tt2406252/img",
+      "description": "An actress shows up late to an audition, and the play she is reading starts to take over the director. Polanski's two-hander keeps shifting who is playing whom until the roles turn real."
+    },
+    {
+      "id": "tt0083806",
+      "type": "movie",
+      "name": "Deathtrap",
       "releaseInfo": "1982",
-      "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
-      "description": "At an Antarctic station, something that perfectly imitates any living thing is hiding among the men. John Carpenter's paranoid masterpiece of impostor dread, with an ending that refuses to reassure."
+      "poster": "https://images.metahub.space/poster/medium/tt0083806/img",
+      "description": "A washed-up playwright plots to steal a student's brilliant murder play, and the script starts playing out in his house. Lumet's game of double-crosses keeps turning stage tricks into real ones."
     },
     {
-      "id": "tt0119008",
+      "id": "tt1352824",
       "type": "movie",
-      "name": "Donnie Brasco",
-      "releaseInfo": "1997",
-      "poster": "https://images.metahub.space/poster/medium/tt0119008/img",
-      "description": "An FBI agent plays a jewel fence inside the mob so convincingly that the role starts to replace the man. Johnny Depp and Al Pacino in a true story about how dangerous it is to play a part too well."
+      "name": "Chloe",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt1352824/img",
+      "description": "A suspicious wife hires an escort to seduce her husband and report back, and the act gets out of control. Atom Egoyan's erotic thriller about someone paid to play a role who refuses to stop."
     },
     {
-      "id": "tt0338564",
+      "id": "tt0074991",
       "type": "movie",
-      "name": "Infernal Affairs",
-      "releaseInfo": "2002",
-      "poster": "https://images.metahub.space/poster/medium/tt0338564/img",
-      "description": "A cop is undercover in a triad while a triad mole rises inside the police, and each tries to expose the other. A tight Hong Kong thriller about two men living each other's lies."
-    },
-    {
-      "id": "tt1139328",
-      "type": "movie",
-      "name": "The Ghost Writer",
-      "releaseInfo": "2010",
-      "poster": "https://images.metahub.space/poster/medium/tt1139328/img",
-      "description": "A ghostwriter takes over a former British prime minister's memoir after the last writer drowned, then starts finding things he wasn't meant to see. Polanski's precise, chilly thriller, with a sly final sting."
-    },
-    {
-      "id": "tt0073747",
-      "type": "movie",
-      "name": "The Stepford Wives",
+      "name": "Obsession",
       "releaseInfo": "1976",
-      "poster": "https://images.metahub.space/poster/medium/tt0073747/img",
-      "description": "A photographer moves to a perfect Connecticut suburb where the wives are all eerily docile, and the husbands seem very pleased about it. Played straight and calm, building to a chilling payoff."
+      "poster": "https://images.metahub.space/poster/medium/tt0074991/img",
+      "description": "Years after his wife and daughter die in a botched kidnapping, a businessman meets a woman who looks exactly like his wife. De Palma's lush, unsettling doppelgänger mystery."
     },
     {
-      "id": "tt7664504",
+      "id": "tt0280665",
       "type": "movie",
-      "name": "Three Identical Strangers",
-      "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/medium/tt7664504/img",
-      "description": "A documentary about identical triplets who find each other by chance at 19. A joyful reunion story turns into something much darker about who separated them, and why."
+      "name": "Femme Fatale",
+      "releaseInfo": "2002",
+      "poster": "https://images.metahub.space/poster/medium/tt0280665/img",
+      "description": "A jewel thief steps into the life of a woman who looks exactly like her, and years later the past catches up. De Palma at his most playful, built around a double and a dreamlike trick."
     },
     {
-      "id": "tt0325805",
+      "id": "tt0100234",
       "type": "movie",
-      "name": "Matchstick Men",
-      "releaseInfo": "2003",
-      "poster": "https://images.metahub.space/poster/medium/tt0325805/img",
-      "description": "Nicolas Cage plays an obsessive-compulsive con artist whose long-lost teenage daughter turns up just as he plans one big score. Ridley Scott's con movie with a twist that rewards a second thought."
+      "name": "Close-Up",
+      "releaseInfo": "1991",
+      "poster": "https://images.metahub.space/poster/medium/tt0100234/img",
+      "description": "A poor man posed as a famous filmmaker to a Tehran family, and the real people reenact the con for the camera. Real life and performance fold into each other."
     },
     {
-      "id": "tt0044079",
+      "id": "tt1584016",
       "type": "movie",
-      "name": "Strangers on a Train",
-      "releaseInfo": "1951",
-      "poster": "https://images.metahub.space/poster/medium/tt0044079/img",
-      "description": "A charming stranger proposes that he and a tennis player swap murders, then does his half and expects the other. Hitchcock's ultimate story of a dark double who won't go away."
+      "name": "Catfish",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/medium/tt1584016/img",
+      "description": "A young photographer's online romance leads him to a rural house and a person who is not who they claimed. The documentary that named a whole kind of deception."
     },
     {
-      "id": "tt0104389",
+      "id": "tt0361862",
       "type": "movie",
-      "name": "The Hand That Rocks the Cradle",
-      "releaseInfo": "1992",
-      "poster": "https://images.metahub.space/poster/medium/tt0104389/img",
-      "description": "A widow blames a family for her ruin and takes a job as their nanny under a false identity, then takes the household apart from inside. A sleek, nasty domestic-impostor thriller."
+      "name": "The Machinist",
+      "releaseInfo": "2004",
+      "poster": "https://images.metahub.space/poster/medium/tt0361862/img",
+      "description": "An emaciated, sleepless factory worker is shadowed by a coworker no one else admits exists. A paranoid puzzle with a payoff that recasts everything before it."
     }
   ]
 }

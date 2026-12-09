@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0057012",
-      "type": "movie",
-      "name": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
-      "releaseInfo": "1964",
-      "poster": "https://images.metahub.space/poster/medium/tt0057012/img",
-      "description": "Generals and politicians discuss nuclear annihilation as calmly as a budget meeting. Kubrick's satire plays the end of the world completely straight, and that is why it's still funny."
-    },
-    {
       "id": "tt0342492",
       "type": "movie",
       "name": "The Green Butchers",
@@ -79,6 +71,14 @@
       "releaseInfo": "2015",
       "poster": "https://images.metahub.space/poster/medium/tt3726704/img",
       "description": "Stanley Milgram's obedience experiments, in which ordinary volunteers calmly deliver 'lethal' shocks because they were told to. Dry and unsettling."
+    },
+    {
+      "id": "tt1019452",
+      "type": "movie",
+      "name": "A Serious Man",
+      "releaseInfo": "2009",
+      "poster": "https://images.metahub.space/poster/medium/tt1019452/img",
+      "description": "The Coens heap one bleak calamity after another on a mild physics professor, and everyone around him shrugs. A bone-dry, merciless comedy with a famously ominous last shot."
     }
   ]
 }

@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "The Further Mis-Adventures of Cliff Booth",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-      "description": "David Fincher directs Brad Pitt's laconic stuntman, now working as a Hollywood fixer who cleans up other people's messes. Expect dry, violent crime with Fincher's precision."
-    },
-    {
       "id": "tt9213874",
       "type": "movie",
       "name": "Breeder",
@@ -79,6 +71,14 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
       "description": "In 1966 Mississippi, a mafia hitman and a young Black FBI agent team up to hunt whoever is killing civil rights leaders. A period crime thriller about an uneasy alliance, with stakes that keep rising."
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+      "description": "A crew of bank robbers posts its heists on social media while the police try to catch up. A slick, nasty crime caper about performing crime for an audience."
     }
   ]
 }
