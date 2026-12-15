@@ -1,68 +1,68 @@
 {
   "metas": [
     {
-      "id": "tt10802170",
+      "id": "tt4299972",
       "type": "series",
-      "name": "The Rehearsal",
+      "name": "The Jinx: The Life and Deaths of Robert Durst",
+      "releaseInfo": "2015–2024",
+      "poster": "https://images.metahub.space/poster/medium/tt4299972/img",
+      "description": "A real heir suspected of three killings agrees to be interviewed, then keeps talking. A true-crime series that ends on one of TV's great reveals."
+    },
+    {
+      "id": "tt5875444",
+      "type": "series",
+      "name": "Slow Horses",
       "releaseInfo": "2022–",
-      "poster": "https://images.metahub.space/poster/medium/tt10802170/img",
-      "description": "Nathan Fielder builds elaborate replicas of real life so people can rehearse hard moments, until the rehearsals take over. Deadpan, uncomfortable, and impossible to stop watching."
+      "poster": "https://images.metahub.space/poster/medium/tt5875444/img",
+      "description": "Disgraced MI5 agents sent to a dead-end office keep getting caught up in real conspiracies. Dry, darkly funny, and each season tightens like a thriller."
     },
     {
-      "id": "tt7660850",
+      "id": "tt29457135",
       "type": "series",
-      "name": "Succession",
-      "releaseInfo": "2018–2023",
-      "poster": "https://images.metahub.space/poster/medium/tt7660850/img",
-      "description": "A media dynasty's children fight to inherit the empire. People at their worst in vicious deadpan comedy."
-    },
-    {
-      "id": "tt31806037",
-      "type": "series",
-      "name": "Adolescence",
+      "name": "The Monster of Florence",
       "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
-      "description": "A 13-year-old is arrested for murdering a classmate, and each episode is a single take. Tight, harrowing and controlled."
+      "poster": "https://images.metahub.space/poster/medium/tt29457135/img",
+      "description": "Stefano Sollima retraces Italy's unsolved lovers'-lane killings, starting from a 1968 murder. A grim, controlled true-crime drama."
     },
     {
-      "id": "tt36786185",
+      "id": "tt26598805",
       "type": "series",
-      "name": "The Altruists",
+      "name": "Nocturne",
       "releaseInfo": "2026–",
-      "poster": "https://images.metahub.space/poster/medium/tt36786185/img",
-      "description": "The romance between Sam Bankman-Fried and Caroline Ellison, and the $36 billion fraud they ran in the name of doing good."
+      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+      "description": "A caged serial killer reaches out to threaten the family of the ex-soldier who caught him. Built on Lars Kepler's cat-and-mouse novels."
     },
     {
-      "id": "tt0388644",
+      "id": "tt33550045",
       "type": "series",
-      "name": "The Staircase",
-      "releaseInfo": "2004–2018",
-      "poster": "https://images.metahub.space/poster/medium/tt0388644/img",
-      "description": "A novelist's wife is found dead at the foot of the stairs, and the documentary follows the defense for years. A puzzle that keeps reversing itself."
+      "name": "As You Stood By",
+      "releaseInfo": "2025–",
+      "poster": "https://images.metahub.space/poster/medium/tt33550045/img",
+      "description": "Two women pushed to the edge decide murder is the only way out. A tense Korean thriller about ordinary people doing something terrible."
     },
     {
-      "id": "tt2384811",
+      "id": "tt36832679",
       "type": "series",
-      "name": "Utopia",
-      "releaseInfo": "2013–2014",
-      "poster": "https://images.metahub.space/poster/medium/tt2384811/img",
-      "description": "Fans of a cult graphic novel are hunted by calm, terrifying killers. A cruel, stylized British conspiracy thriller."
+      "name": "The Final Problem",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36832679/img",
+      "description": "When a tourist dies in a storm-bound Mallorca hotel, a retired actor who once played Sherlock Holmes starts investigating for real. A whodunit where the role bleeds into life."
     },
     {
-      "id": "tt7909970",
+      "id": "tt30051064",
       "type": "series",
-      "name": "Unbelievable",
-      "releaseInfo": "2019",
-      "poster": "https://images.metahub.space/poster/medium/tt7909970/img",
-      "description": "A teenager is pressured into recanting her rape report while two detectives track a serial rapist. Gripping and controlled."
+      "name": "American Hostage",
+      "releaseInfo": "2026–",
+      "poster": "https://images.metahub.space/poster/medium/tt30051064/img",
+      "description": "A man holds a shotgun to a mortgage banker's head and demands to go live on the radio. True-story suspense from the 1977 Indianapolis hostage crisis."
     },
     {
-      "id": "tt0098936",
+      "id": "tt33004920",
       "type": "series",
-      "name": "Twin Peaks",
-      "releaseInfo": "1990–1991",
-      "poster": "https://images.metahub.space/poster/medium/tt0098936/img",
-      "description": "The murder of a homecoming queen exposes a town full of secrets and doubles. Lynch's dreamlike mystery."
+      "name": "The Trials of Karen Read",
+      "releaseInfo": "2026–2026",
+      "poster": "https://images.metahub.space/poster/medium/tt33004920/img",
+      "description": "Accident, fight or police cover-up? A true-crime series on the trials that set off viral conspiracy theories."
     }
   ]
 }

@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt9213874",
-      "type": "movie",
-      "name": "Breeder",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt9213874/img",
-      "description": "An eccentric poodle breeder lures a broke student to her remote ranch with research money, and the catch slowly comes into view. A small, nasty horror thriller."
-    },
-    {
-      "id": "tt37510326",
-      "type": "movie",
-      "name": "The Social Reckoning",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
-      "description": "Aaron Sorkin's account of the Facebook engineer who leaked the company's secrets to the Wall Street Journal. A true story of corporate deceit told as a thriller."
-    },
-    {
-      "id": "tt38773219",
-      "type": "movie",
-      "name": "Ebenezer: A Christmas Carol",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
-      "description": "Ti West directs Dickens as a real ghost story, with a cold man forced to face what he has done. A darker take on the classic for December."
-    },
-    {
-      "id": "tt37660887",
-      "type": "movie",
-      "name": "Cover-Up",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt37660887/img",
-      "description": "A documentary portrait of Seymour Hersh and the massacres and cover-ups he exposed. An investigation into institutions protecting their own."
-    },
-    {
-      "id": "tt32558705",
-      "type": "movie",
-      "name": "The Hunger Games: Sunrise on the Reaping",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32558705/img",
-      "description": "The brutal Second Quarter Quell, with twice the tributes and a Capitol that rigs the game. The darkest and most cynical film in the series."
-    },
-    {
-      "id": "tt33095251",
-      "type": "movie",
-      "name": "Tony",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33095251/img",
-      "description": "A 19-year-old Anthony Bourdain spends a chaotic summer in a Provincetown kitchen. A sharp, unsentimental coming-of-age story."
-    },
-    {
-      "id": "tt29943172",
-      "type": "movie",
-      "name": "Amsterdamned II",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt29943172/img",
-      "description": "Thirty-seven years later, Amsterdam's canals run red again, and a young detective brings in the retired cop who caught the original killer. A Dutch serial-killer thriller."
-    },
-    {
-      "id": "tt34382912",
-      "type": "movie",
-      "name": "The Gallerist",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34382912/img",
-      "description": "A desperate Miami gallerist tries to pass off a dead body as a sellable artwork at Art Basel. Pitch-black satire where people stay calm while doing something monstrous, and the lie keeps getting harder to hold together."
-    },
-    {
-      "id": "tt34379051",
-      "type": "movie",
-      "name": "By Any Means",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
-      "description": "In 1966 Mississippi, a mafia hitman and a young Black FBI agent team up to hunt whoever is killing civil rights leaders. A period crime thriller about an uneasy alliance, with stakes that keep rising."
-    },
-    {
       "id": "tt35866986",
       "type": "movie",
       "name": "How to Rob a Bank",
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
       "description": "A crew of bank robbers posts its heists on social media while the police try to catch up. A slick, nasty crime caper about performing crime for an audience."
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "En nombre de otro",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+      "description": "A new Spanish-language thriller whose title, 'In Someone Else's Name', promises a story of stolen identity."
+    },
+    {
+      "id": "tt32357218",
+      "type": "movie",
+      "name": "Shelter",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt32357218/img",
+      "description": "A reclusive former assassin is forced to defend a stranded girl from his old handler's execution squads. Lean, siege-style thriller."
+    },
+    {
+      "id": "tt28083456",
+      "type": "movie",
+      "name": "Is This Thing On?",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt28083456/img",
+      "description": "As his marriage collapses, a man stumbles into New York's stand-up scene and starts performing his own life. Bradley Cooper's raw comedy-drama."
+    },
+    {
+      "id": "tt36834996",
+      "type": "movie",
+      "name": "All of a Sudden",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36834996/img",
+      "description": "Ryusuke Hamaguchi follows a care-home director fighting her own staff to protect the residents' dignity. Precise, quietly tense drama."
+    },
+    {
+      "id": "tt14371256",
+      "type": "movie",
+      "name": "Klara and the Sun",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt14371256/img",
+      "description": "An android companion slowly realizes what a grieving family really wants her for. A quietly unsettling film about being made to play a role."
+    },
+    {
+      "id": "tt39370926",
+      "type": "movie",
+      "name": "Never Surrender",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt39370926/img",
+      "description": "An ex-soldier and his grandchildren hold off ruthless criminals in a remote village. A tense survival thriller."
+    },
+    {
+      "id": "tt37593192",
+      "type": "movie",
+      "name": "Bad Day",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
+      "description": "A single mother tries to keep one small promise to her daughter on the worst day of her life. An action comedy where everything keeps going wrong."
+    },
+    {
+      "id": "tt34384661",
+      "type": "movie",
+      "name": "Godzilla Minus Zero",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34384661/img",
+      "description": "The direct sequel to Godzilla Minus One, a monster film made with real dread and real people at its center."
+    },
+    {
+      "id": "tt36413910",
+      "type": "movie",
+      "name": "The Mosquito Bowl",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36413910/img",
+      "description": "Star college footballers turned Marines play one last game before the invasion of Okinawa. A war drama with death waiting at the end."
     }
   ]
 }

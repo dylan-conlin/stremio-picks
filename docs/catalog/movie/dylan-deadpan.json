@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt0342492",
-      "type": "movie",
-      "name": "The Green Butchers",
-      "releaseInfo": "2003",
-      "poster": "https://images.metahub.space/poster/medium/tt0342492/img",
-      "description": "Two failing butchers accidentally sell human meat, and it becomes the town's favorite. Danish black comedy delivered with a straight face."
-    },
-    {
-      "id": "tt0040746",
-      "type": "movie",
-      "name": "Rope",
-      "releaseInfo": "1948",
-      "poster": "https://images.metahub.space/poster/medium/tt0040746/img",
-      "description": "Two young men strangle a classmate for the intellectual thrill and then host a dinner party with the body in the chest. Hitchcock's real-time exercise in calm, smug evil."
-    },
-    {
-      "id": "tt1980209",
-      "type": "movie",
-      "name": "Pain & Gain",
-      "releaseInfo": "2013",
-      "poster": "https://images.metahub.space/poster/medium/tt1980209/img",
-      "description": "The true story of Miami bodybuilders who kidnap and torture a rich man to get rich themselves. A satire of idiots doing horrible things with complete confidence."
-    },
-    {
-      "id": "tt0120885",
-      "type": "movie",
-      "name": "Wag the Dog",
-      "releaseInfo": "1998",
-      "poster": "https://images.metahub.space/poster/medium/tt0120885/img",
-      "description": "A spin doctor and a Hollywood producer stage a fake war to bury a presidential scandal. A satire of performance swallowing reality."
-    },
-    {
-      "id": "tt5580036",
-      "type": "movie",
-      "name": "I, Tonya",
-      "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/medium/tt5580036/img",
-      "description": "The Tonya Harding story told as a deadpan mockumentary in which everyone's version of the attack contradicts the others. Grim and funny."
-    },
-    {
-      "id": "tt1226774",
-      "type": "movie",
-      "name": "In the Loop",
-      "releaseInfo": "2009",
-      "poster": "https://images.metahub.space/poster/medium/tt1226774/img",
-      "description": "British and American officials stumble into a war through careerism and cowardice. Brutal satire played with a straight face."
-    },
-    {
-      "id": "tt0250081",
-      "type": "movie",
-      "name": "Storytelling",
-      "releaseInfo": "2001",
-      "poster": "https://images.metahub.space/poster/medium/tt0250081/img",
-      "description": "Todd Solondz's two-part satire of a writing workshop and a suburban family documentary that crosses lines nobody admits to."
-    },
-    {
-      "id": "tt0418455",
-      "type": "movie",
-      "name": "Adam's Apples",
-      "releaseInfo": "2005",
-      "poster": "https://images.metahub.space/poster/medium/tt0418455/img",
-      "description": "A neo-Nazi paroled to a country church meets a priest whose optimism no amount of suffering can dent. Pitch-black Danish deadpan."
-    },
-    {
-      "id": "tt3726704",
-      "type": "movie",
-      "name": "Experimenter",
-      "releaseInfo": "2015",
-      "poster": "https://images.metahub.space/poster/medium/tt3726704/img",
-      "description": "Stanley Milgram's obedience experiments, in which ordinary volunteers calmly deliver 'lethal' shocks because they were told to. Dry and unsettling."
-    },
-    {
       "id": "tt1019452",
       "type": "movie",
       "name": "A Serious Man",
       "releaseInfo": "2009",
       "poster": "https://images.metahub.space/poster/medium/tt1019452/img",
       "description": "The Coens heap one bleak calamity after another on a mild physics professor, and everyone around him shrugs. A bone-dry, merciless comedy with a famously ominous last shot."
+    },
+    {
+      "id": "tt0097123",
+      "type": "movie",
+      "name": "Crimes and Misdemeanors",
+      "releaseInfo": "1989",
+      "poster": "https://images.metahub.space/poster/medium/tt0097123/img",
+      "description": "A respected ophthalmologist has his mistress killed and has to learn to live with it. Woody Allen's coldest film, played straight with no reckoning, which is the point."
+    },
+    {
+      "id": "tt1130080",
+      "type": "movie",
+      "name": "The Informant!",
+      "releaseInfo": "2009",
+      "poster": "https://images.metahub.space/poster/medium/tt1130080/img",
+      "description": "A chipper agribusiness executive turns FBI informant while running his own embezzlement scheme. A deadpan satire of a liar who believes every word."
+    },
+    {
+      "id": "tt0101410",
+      "type": "movie",
+      "name": "Barton Fink",
+      "releaseInfo": "1991",
+      "poster": "https://images.metahub.space/poster/medium/tt0101410/img",
+      "description": "A self-serious playwright takes a Hollywood job and his friendly hotel neighbor turns out to be something else. The Coens at their bleakest and driest."
+    },
+    {
+      "id": "tt0120601",
+      "type": "movie",
+      "name": "Being John Malkovich",
+      "releaseInfo": "1999",
+      "poster": "https://images.metahub.space/poster/medium/tt0120601/img",
+      "description": "A puppeteer finds a portal into an actor's head and starts renting it out. A deadpan, increasingly sinister film about wearing someone else's life."
+    },
+    {
+      "id": "tt4276820",
+      "type": "movie",
+      "name": "The Founder",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/medium/tt4276820/img",
+      "description": "A struggling salesman calmly takes McDonald's away from the brothers who created it. Ruthlessness played as an upbeat success story."
+    },
+    {
+      "id": "tt21113540",
+      "type": "movie",
+      "name": "El Conde",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/medium/tt21113540/img",
+      "description": "Pinochet is a 250-year-old vampire, and his greedy family circles his fortune. Pablo Larraín's black-and-white satire, delivered with a perfectly straight face."
+    },
+    {
+      "id": "tt2132285",
+      "type": "movie",
+      "name": "The Bling Ring",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/medium/tt2132285/img",
+      "description": "Bored LA teens casually burgle celebrity homes and post about it. Sofia Coppola watches without comment while they go along with it."
+    },
+    {
+      "id": "tt1587707",
+      "type": "movie",
+      "name": "Exit Through the Gift Shop",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/medium/tt1587707/img",
+      "description": "A documentary about street art that becomes a documentary about a fraud, and may itself be a prank. Dry, funny, and still argued over."
+    },
+    {
+      "id": "tt1540133",
+      "type": "movie",
+      "name": "The Guard",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1540133/img",
+      "description": "A rude Irish village cop and a straitlaced FBI agent take on drug smugglers. Bone-dry gallows humor from John Michael McDonagh."
     }
   ]
 }
