@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt35866986",
-      "type": "movie",
-      "name": "How to Rob a Bank",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-      "description": "A crew of bank robbers posts its heists on social media while the police try to catch up. A slick, nasty crime caper about performing crime for an audience."
-    },
-    {
       "id": "tt38973703",
       "type": "movie",
       "name": "En nombre de otro",
@@ -79,6 +71,14 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt36413910/img",
       "description": "Star college footballers turned Marines play one last game before the invasion of Okinawa. A war drama with death waiting at the end."
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
+      "description": "James Gray's crime drama about two brothers chasing the American Dream who get pulled into a Russian mob scheme that comes after their family. It is a slow, tense story in which loyalty breaks down and betrayal becomes a real possibility."
     }
   ]
 }

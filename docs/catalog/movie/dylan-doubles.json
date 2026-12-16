@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt2764784",
+      "id": "tt0383028",
       "type": "movie",
-      "name": "Phoenix",
-      "releaseInfo": "2014",
-      "poster": "https://images.metahub.space/poster/medium/tt2764784/img",
-      "description": "A camp survivor with a reconstructed face finds her husband, who doesn't recognize her and coaches her to impersonate his 'dead' wife for money. A slow build to one of the great final scenes, and it is worth staying for."
+      "name": "Synecdoche, New York",
+      "releaseInfo": "2009",
+      "poster": "https://images.metahub.space/poster/medium/tt0383028/img",
+      "description": "A theater director stages his own life in a warehouse and hires actors to play him, and then actors to play them. Performance swallows reality in a puzzle film that keeps paying off when you think about it afterward."
     },
     {
-      "id": "tt0389557",
+      "id": "tt1869716",
       "type": "movie",
-      "name": "Black Book",
-      "releaseInfo": "2007",
-      "poster": "https://images.metahub.space/poster/medium/tt0389557/img",
-      "description": "A Jewish singer goes undercover in the Dutch resistance, seducing a Nazi officer and living a false identity at every moment. Verhoeven's tense, twisting thriller where no one is who they claim."
-    },
-    {
-      "id": "tt2406252",
-      "type": "movie",
-      "name": "Venus in Fur",
+      "name": "The East",
       "releaseInfo": "2013",
-      "poster": "https://images.metahub.space/poster/medium/tt2406252/img",
-      "description": "An actress shows up late to an audition, and the play she is reading starts to take over the director. Polanski's two-hander keeps shifting who is playing whom until the roles turn real."
+      "poster": "https://images.metahub.space/poster/medium/tt1869716/img",
+      "description": "A private-intelligence operative goes undercover in an eco-anarchist cell, and the role she plays starts to become who she is. A taut infiltration thriller from Brit Marling and Zal Batmanglij."
     },
     {
-      "id": "tt0083806",
+      "id": "tt1549572",
       "type": "movie",
-      "name": "Deathtrap",
-      "releaseInfo": "1982",
-      "poster": "https://images.metahub.space/poster/medium/tt0083806/img",
-      "description": "A washed-up playwright plots to steal a student's brilliant murder play, and the script starts playing out in his house. Lumet's game of double-crosses keeps turning stage tricks into real ones."
+      "name": "Another Earth",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1549572/img",
+      "description": "A mirror Earth appears in the sky, with a double of every person on it, just as a young woman tries to make up for a fatal crash. A quiet, haunting sci-fi drama with a final shot that keeps people arguing."
     },
     {
-      "id": "tt1352824",
+      "id": "tt0390384",
       "type": "movie",
-      "name": "Chloe",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt1352824/img",
-      "description": "A suspicious wife hires an escort to seduce her husband and report back, and the act gets out of control. Atom Egoyan's erotic thriller about someone paid to play a role who refuses to stop."
+      "name": "Primer",
+      "releaseInfo": "2005",
+      "poster": "https://images.metahub.space/poster/medium/tt0390384/img",
+      "description": "Two engineers build a time machine and end up with doubles of themselves, set against each other. A tightly made puzzle that rewards rewatching."
     },
     {
-      "id": "tt0074991",
+      "id": "tt0099776",
       "type": "movie",
-      "name": "Obsession",
-      "releaseInfo": "1976",
-      "poster": "https://images.metahub.space/poster/medium/tt0074991/img",
-      "description": "Years after his wife and daughter die in a botched kidnapping, a businessman meets a woman who looks exactly like his wife. De Palma's lush, unsettling doppelgänger mystery."
+      "name": "Europa Europa",
+      "releaseInfo": "1990",
+      "poster": "https://images.metahub.space/poster/medium/tt0099776/img",
+      "description": "The true story of a Jewish teenager who survived the Nazi era by posing as an Aryan, eventually inside the Hitler Youth. An impostor drama where one slip means death."
     },
     {
-      "id": "tt0280665",
+      "id": "tt8649186",
       "type": "movie",
-      "name": "Femme Fatale",
-      "releaseInfo": "2002",
-      "poster": "https://images.metahub.space/poster/medium/tt0280665/img",
-      "description": "A jewel thief steps into the life of a woman who looks exactly like her, and years later the past catches up. De Palma at his most playful, built around a double and a dreamlike trick."
+      "name": "Corpus Christi",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/medium/tt8649186/img",
+      "description": "A young offender let out of juvenile detention passes himself off as a priest in a grieving Polish village, and his performance starts to change the town. Tense, dark and gripping."
     },
     {
-      "id": "tt0100234",
+      "id": "tt4595882",
       "type": "movie",
-      "name": "Close-Up",
+      "name": "Can You Ever Forgive Me?",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/medium/tt4595882/img",
+      "description": "A broke biographer starts forging letters from dead literary celebrities and gets frighteningly good at writing as other people. A dry, sharp true story about fraud as a craft."
+    },
+    {
+      "id": "tt0073580",
+      "type": "movie",
+      "name": "The Passenger",
+      "releaseInfo": "1975",
+      "poster": "https://images.metahub.space/poster/medium/tt0073580/img",
+      "description": "A burned-out reporter swaps identities with a dead man in a desert hotel and steps into a life that turns out to be dangerous. Antonioni's slow-burn thriller ends on a famous, unforgettable final shot."
+    },
+    {
+      "id": "tt2452254",
+      "type": "movie",
+      "name": "Clouds of Sils Maria",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/medium/tt2452254/img",
+      "description": "An aging actress rehearses a play about an older woman's obsession with a younger one, while running lines with her assistant, until the script and their real relationship blur. A teasing puzzle with a disappearance at its center."
+    },
+    {
+      "id": "tt0101765",
+      "type": "movie",
+      "name": "The Double Life of Véronique",
       "releaseInfo": "1991",
-      "poster": "https://images.metahub.space/poster/medium/tt0100234/img",
-      "description": "A poor man posed as a famous filmmaker to a Tehran family, and the real people reenact the con for the camera. Real life and performance fold into each other."
-    },
-    {
-      "id": "tt1584016",
-      "type": "movie",
-      "name": "Catfish",
-      "releaseInfo": "2010",
-      "poster": "https://images.metahub.space/poster/medium/tt1584016/img",
-      "description": "A young photographer's online romance leads him to a rural house and a person who is not who they claimed. The documentary that named a whole kind of deception."
-    },
-    {
-      "id": "tt0361862",
-      "type": "movie",
-      "name": "The Machinist",
-      "releaseInfo": "2004",
-      "poster": "https://images.metahub.space/poster/medium/tt0361862/img",
-      "description": "An emaciated, sleepless factory worker is shadowed by a coworker no one else admits exists. A paranoid puzzle with a payoff that recasts everything before it."
+      "poster": "https://images.metahub.space/poster/medium/tt0101765/img",
+      "description": "Two identical women, one in Poland and one in France, never meet but feel each other's lives. Kieślowski's dreamlike story of doubles, with a puppeteer who turns out to be sinister."
     }
   ]
 }

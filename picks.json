@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -65,12 +65,6 @@
   ],
   "new": [
     {
-      "id": "tt35866986",
-      "name": "How to Rob a Bank",
-      "year": "2026",
-      "why": "A crew of bank robbers posts its heists on social media while the police try to catch up. A slick, nasty crime caper about performing crime for an audience."
-    },
-    {
       "id": "tt38973703",
       "name": "En nombre de otro",
       "year": "2026",
@@ -123,6 +117,12 @@
       "name": "The Mosquito Bowl",
       "year": "2026",
       "why": "Star college footballers turned Marines play one last game before the invasion of Okinawa. A war drama with death waiting at the end."
+    },
+    {
+      "id": "tt34385689",
+      "name": "Paper Tiger",
+      "year": "2026",
+      "why": "James Gray's crime drama about two brothers chasing the American Dream who get pulled into a Russian mob scheme that comes after their family. It is a slow, tense story in which loyalty breaks down and betrayal becomes a real possibility."
     }
   ],
   "dread": [
@@ -189,12 +189,6 @@
   ],
   "deadpan": [
     {
-      "id": "tt1019452",
-      "name": "A Serious Man",
-      "year": "2009",
-      "why": "The Coens heap one bleak calamity after another on a mild physics professor, and everyone around him shrugs. A bone-dry, merciless comedy with a famously ominous last shot."
-    },
-    {
       "id": "tt0097123",
       "name": "Crimes and Misdemeanors",
       "year": "1989",
@@ -247,15 +241,15 @@
       "name": "The Guard",
       "year": "2011",
       "why": "A rude Irish village cop and a straitlaced FBI agent take on drug smugglers. Bone-dry gallows humor from John Michael McDonagh."
+    },
+    {
+      "id": "tt8368406",
+      "name": "Vivarium",
+      "year": "2020",
+      "why": "A young couple touring a show home in an endless, identical suburb find they can't leave, and they are handed a baby to raise. A deadpan satire of suburban life that tightens like a trap all the way to a cruel last act."
     }
   ],
   "deepcuts": [
-    {
-      "id": "tt1748207",
-      "name": "Sound of My Voice",
-      "year": "2011",
-      "why": "Two journalists infiltrate a basement cult whose leader claims to be from the future. Small, gripping, and the final beat leaves a puzzle."
-    },
     {
       "id": "tt0075612",
       "name": "3 Women",
@@ -309,68 +303,74 @@
       "name": "Session 9",
       "year": "2001",
       "why": "An asbestos crew cleaning out an abandoned asylum starts to come apart. Slow, growing menace with an ending that makes it all click."
+    },
+    {
+      "id": "tt1360860",
+      "name": "About Elly",
+      "year": "2009",
+      "why": "On a seaside weekend, a young woman disappears, and her friends' small lies to protect themselves turn into something ugly. Farhadi's breakout thriller keeps tightening right to the end."
     }
   ],
   "doubles": [
     {
-      "id": "tt2764784",
-      "name": "Phoenix",
-      "year": "2014",
-      "why": "A camp survivor with a reconstructed face finds her husband, who doesn't recognize her and coaches her to impersonate his 'dead' wife for money. A slow build to one of the great final scenes, and it is worth staying for."
+      "id": "tt0383028",
+      "name": "Synecdoche, New York",
+      "year": "2009",
+      "why": "A theater director stages his own life in a warehouse and hires actors to play him, and then actors to play them. Performance swallows reality in a puzzle film that keeps paying off when you think about it afterward."
     },
     {
-      "id": "tt0389557",
-      "name": "Black Book",
-      "year": "2007",
-      "why": "A Jewish singer goes undercover in the Dutch resistance, seducing a Nazi officer and living a false identity at every moment. Verhoeven's tense, twisting thriller where no one is who they claim."
-    },
-    {
-      "id": "tt2406252",
-      "name": "Venus in Fur",
+      "id": "tt1869716",
+      "name": "The East",
       "year": "2013",
-      "why": "An actress shows up late to an audition, and the play she is reading starts to take over the director. Polanski's two-hander keeps shifting who is playing whom until the roles turn real."
+      "why": "A private-intelligence operative goes undercover in an eco-anarchist cell, and the role she plays starts to become who she is. A taut infiltration thriller from Brit Marling and Zal Batmanglij."
     },
     {
-      "id": "tt0083806",
-      "name": "Deathtrap",
-      "year": "1982",
-      "why": "A washed-up playwright plots to steal a student's brilliant murder play, and the script starts playing out in his house. Lumet's game of double-crosses keeps turning stage tricks into real ones."
+      "id": "tt1549572",
+      "name": "Another Earth",
+      "year": "2011",
+      "why": "A mirror Earth appears in the sky, with a double of every person on it, just as a young woman tries to make up for a fatal crash. A quiet, haunting sci-fi drama with a final shot that keeps people arguing."
     },
     {
-      "id": "tt1352824",
-      "name": "Chloe",
-      "year": "2025",
-      "why": "A suspicious wife hires an escort to seduce her husband and report back, and the act gets out of control. Atom Egoyan's erotic thriller about someone paid to play a role who refuses to stop."
+      "id": "tt0390384",
+      "name": "Primer",
+      "year": "2005",
+      "why": "Two engineers build a time machine and end up with doubles of themselves, set against each other. A tightly made puzzle that rewards rewatching."
     },
     {
-      "id": "tt0074991",
-      "name": "Obsession",
-      "year": "1976",
-      "why": "Years after his wife and daughter die in a botched kidnapping, a businessman meets a woman who looks exactly like his wife. De Palma's lush, unsettling doppelgänger mystery."
+      "id": "tt0099776",
+      "name": "Europa Europa",
+      "year": "1990",
+      "why": "The true story of a Jewish teenager who survived the Nazi era by posing as an Aryan, eventually inside the Hitler Youth. An impostor drama where one slip means death."
     },
     {
-      "id": "tt0280665",
-      "name": "Femme Fatale",
-      "year": "2002",
-      "why": "A jewel thief steps into the life of a woman who looks exactly like her, and years later the past catches up. De Palma at his most playful, built around a double and a dreamlike trick."
+      "id": "tt8649186",
+      "name": "Corpus Christi",
+      "year": "2020",
+      "why": "A young offender let out of juvenile detention passes himself off as a priest in a grieving Polish village, and his performance starts to change the town. Tense, dark and gripping."
     },
     {
-      "id": "tt0100234",
-      "name": "Close-Up",
+      "id": "tt4595882",
+      "name": "Can You Ever Forgive Me?",
+      "year": "2018",
+      "why": "A broke biographer starts forging letters from dead literary celebrities and gets frighteningly good at writing as other people. A dry, sharp true story about fraud as a craft."
+    },
+    {
+      "id": "tt0073580",
+      "name": "The Passenger",
+      "year": "1975",
+      "why": "A burned-out reporter swaps identities with a dead man in a desert hotel and steps into a life that turns out to be dangerous. Antonioni's slow-burn thriller ends on a famous, unforgettable final shot."
+    },
+    {
+      "id": "tt2452254",
+      "name": "Clouds of Sils Maria",
+      "year": "2014",
+      "why": "An aging actress rehearses a play about an older woman's obsession with a younger one, while running lines with her assistant, until the script and their real relationship blur. A teasing puzzle with a disappearance at its center."
+    },
+    {
+      "id": "tt0101765",
+      "name": "The Double Life of Véronique",
       "year": "1991",
-      "why": "A poor man posed as a famous filmmaker to a Tehran family, and the real people reenact the con for the camera. Real life and performance fold into each other."
-    },
-    {
-      "id": "tt1584016",
-      "name": "Catfish",
-      "year": "2010",
-      "why": "A young photographer's online romance leads him to a rural house and a person who is not who they claimed. The documentary that named a whole kind of deception."
-    },
-    {
-      "id": "tt0361862",
-      "name": "The Machinist",
-      "year": "2004",
-      "why": "An emaciated, sleepless factory worker is shadowed by a coworker no one else admits exists. A paranoid puzzle with a payoff that recasts everything before it."
+      "why": "Two identical women, one in Poland and one in France, never meet but feel each other's lives. Kieślowski's dreamlike story of doubles, with a puppeteer who turns out to be sinister."
     }
   ],
   "series": [
