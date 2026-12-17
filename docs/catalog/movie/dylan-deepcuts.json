@@ -57,14 +57,6 @@
       "description": "A frustrated academic gets rid of his apartment block's dogs, one by one. Bong Joon-ho's deadpan debut about ordinary people being petty and cruel."
     },
     {
-      "id": "tt0105217",
-      "type": "movie",
-      "name": "Raising Cain",
-      "releaseInfo": "1992",
-      "poster": "https://images.metahub.space/poster/medium/tt0105217/img",
-      "description": "A child psychologist starts kidnapping kids, and his twin may be to blame. De Palma's split-personality thriller, full of doubles."
-    },
-    {
       "id": "tt0261983",
       "type": "movie",
       "name": "Session 9",
@@ -79,6 +71,14 @@
       "releaseInfo": "2009",
       "poster": "https://images.metahub.space/poster/medium/tt1360860/img",
       "description": "On a seaside weekend, a young woman disappears, and her friends' small lies to protect themselves turn into something ugly. Farhadi's breakout thriller keeps tightening right to the end."
+    },
+    {
+      "id": "tt3286052",
+      "type": "movie",
+      "name": "The Blackcoat's Daughter",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/medium/tt3286052/img",
+      "description": "Two girls are stranded at a snowbound Catholic boarding school over winter break while a third stranger hitchhikes toward them. It's a cold, slow-tightening horror film, and the ending is worth staying for because it rearranges everything that came before."
     }
   ]
 }
