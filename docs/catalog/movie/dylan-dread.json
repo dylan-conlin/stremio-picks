@@ -9,14 +9,6 @@
       "description": "Two detectives track a killer who stages each murder as one of the seven deadly sins. Fincher at full control, with one of the most brutal endings in the genre."
     },
     {
-      "id": "tt0046911",
-      "type": "movie",
-      "name": "Diabolique",
-      "releaseInfo": "1955",
-      "poster": "https://images.metahub.space/poster/medium/tt0046911/img",
-      "description": "A wife and a mistress plot to drown the cruel headmaster they share, and then his body vanishes. Clouzot's airtight suspense with a famous last-act sting."
-    },
-    {
       "id": "tt0464141",
       "type": "movie",
       "name": "The Orphanage",
@@ -79,6 +71,14 @@
       "releaseInfo": "2008",
       "poster": "https://images.metahub.space/poster/medium/tt1020530/img",
       "description": "A couple's lakeside weekend turns into a hunt when they confront a gang of local teens. Nasty British survival horror whose ending lands like a punch."
+    },
+    {
+      "id": "tt5362988",
+      "type": "movie",
+      "name": "Wind River",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/medium/tt5362988/img",
+      "description": "A tracker and an FBI agent investigate a young woman's death on a frozen Wyoming reservation. It's a slow burn that tightens into one devastating, very controlled outburst of violence."
     }
   ]
 }

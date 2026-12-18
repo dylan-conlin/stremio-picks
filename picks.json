@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -119,10 +119,10 @@
       "why": "Star college footballers turned Marines play one last game before the invasion of Okinawa. A war drama with death waiting at the end."
     },
     {
-      "id": "tt34385689",
-      "name": "Paper Tiger",
+      "id": "tt34374553",
+      "name": "Victorian Psycho",
       "year": "2026",
-      "why": "James Gray's crime drama about two brothers chasing the American Dream who get pulled into a Russian mob scheme that comes after their family. It is a slow, tense story in which loyalty breaks down and betrayal becomes a real possibility."
+      "why": "In 1858 a strange young governess arrives at a remote gothic manor, and soon the staff start vanishing one by one. A wicked, controlled horror-thriller that lets the audience in on the killer's calm while the household slowly catches on."
     }
   ],
   "dread": [
@@ -131,12 +131,6 @@
       "name": "Seven",
       "year": "1995",
       "why": "Two detectives track a killer who stages each murder as one of the seven deadly sins. Fincher at full control, with one of the most brutal endings in the genre."
-    },
-    {
-      "id": "tt0046911",
-      "name": "Diabolique",
-      "year": "1955",
-      "why": "A wife and a mistress plot to drown the cruel headmaster they share, and then his body vanishes. Clouzot's airtight suspense with a famous last-act sting."
     },
     {
       "id": "tt0464141",
@@ -185,6 +179,12 @@
       "name": "Eden Lake",
       "year": "2008",
       "why": "A couple's lakeside weekend turns into a hunt when they confront a gang of local teens. Nasty British survival horror whose ending lands like a punch."
+    },
+    {
+      "id": "tt5362988",
+      "name": "Wind River",
+      "year": "2017",
+      "why": "A tracker and an FBI agent investigate a young woman's death on a frozen Wyoming reservation. It's a slow burn that tightens into one devastating, very controlled outburst of violence."
     }
   ],
   "deadpan": [
@@ -381,12 +381,6 @@
       "why": "A real heir suspected of three killings agrees to be interviewed, then keeps talking. A true-crime series that ends on one of TV's great reveals."
     },
     {
-      "id": "tt5875444",
-      "name": "Slow Horses",
-      "year": "2022–",
-      "why": "Disgraced MI5 agents sent to a dead-end office keep getting caught up in real conspiracies. Dry, darkly funny, and each season tightens like a thriller."
-    },
-    {
       "id": "tt29457135",
       "name": "The Monster of Florence",
       "year": "2025",
@@ -421,6 +415,12 @@
       "name": "The Trials of Karen Read",
       "year": "2026–2026",
       "why": "Accident, fight or police cover-up? A true-crime series on the trials that set off viral conspiracy theories."
+    },
+    {
+      "id": "tt32132630",
+      "name": "Down Cemetery Road",
+      "year": "2025–",
+      "why": "After an explosion, a woman searches obsessively for a missing neighbor girl and, with a sardonic PI, uncovers a conspiracy where the supposedly dead are alive. A twisty thriller from the author of Slow Horses with strong cliffhangers."
     }
   ]
 }
