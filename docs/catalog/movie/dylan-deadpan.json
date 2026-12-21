@@ -57,14 +57,6 @@
       "description": "Bored LA teens casually burgle celebrity homes and post about it. Sofia Coppola watches without comment while they go along with it."
     },
     {
-      "id": "tt1587707",
-      "type": "movie",
-      "name": "Exit Through the Gift Shop",
-      "releaseInfo": "2010",
-      "poster": "https://images.metahub.space/poster/medium/tt1587707/img",
-      "description": "A documentary about street art that becomes a documentary about a fraud, and may itself be a prank. Dry, funny, and still argued over."
-    },
-    {
       "id": "tt1540133",
       "type": "movie",
       "name": "The Guard",
@@ -79,6 +71,14 @@
       "releaseInfo": "2020",
       "poster": "https://images.metahub.space/poster/medium/tt8368406/img",
       "description": "A young couple touring a show home in an endless, identical suburb find they can't leave, and they are handed a baby to raise. A deadpan satire of suburban life that tightens like a trap all the way to a cruel last act."
+    },
+    {
+      "id": "tt1197628",
+      "type": "movie",
+      "name": "Observe and Report",
+      "releaseInfo": "2009",
+      "poster": "https://images.metahub.space/poster/medium/tt1197628/img",
+      "description": "Seth Rogen plays a bipolar mall security guard who is sure he's a born hero and treats a flasher case as his calling. It's an abrasive, surprisingly dark comedy about the gap between a man's confidence and the reality around him."
     }
   ]
 }

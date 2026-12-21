@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -231,12 +231,6 @@
       "why": "Bored LA teens casually burgle celebrity homes and post about it. Sofia Coppola watches without comment while they go along with it."
     },
     {
-      "id": "tt1587707",
-      "name": "Exit Through the Gift Shop",
-      "year": "2010",
-      "why": "A documentary about street art that becomes a documentary about a fraud, and may itself be a prank. Dry, funny, and still argued over."
-    },
-    {
       "id": "tt1540133",
       "name": "The Guard",
       "year": "2011",
@@ -247,6 +241,12 @@
       "name": "Vivarium",
       "year": "2020",
       "why": "A young couple touring a show home in an endless, identical suburb find they can't leave, and they are handed a baby to raise. A deadpan satire of suburban life that tightens like a trap all the way to a cruel last act."
+    },
+    {
+      "id": "tt1197628",
+      "name": "Observe and Report",
+      "year": "2009",
+      "why": "Seth Rogen plays a bipolar mall security guard who is sure he's a born hero and treats a flasher case as his calling. It's an abrasive, surprisingly dark comedy about the gap between a man's confidence and the reality around him."
     }
   ],
   "deepcuts": [
@@ -375,12 +375,6 @@
   ],
   "series": [
     {
-      "id": "tt4299972",
-      "name": "The Jinx: The Life and Deaths of Robert Durst",
-      "year": "2015–2024",
-      "why": "A real heir suspected of three killings agrees to be interviewed, then keeps talking. A true-crime series that ends on one of TV's great reveals."
-    },
-    {
       "id": "tt29457135",
       "name": "The Monster of Florence",
       "year": "2025",
@@ -421,6 +415,12 @@
       "name": "Down Cemetery Road",
       "year": "2025–",
       "why": "After an explosion, a woman searches obsessively for a missing neighbor girl and, with a sardonic PI, uncovers a conspiracy where the supposedly dead are alive. A twisty thriller from the author of Slow Horses with strong cliffhangers."
+    },
+    {
+      "id": "tt4301160",
+      "name": "Black Bird",
+      "year": "2022",
+      "why": "A charming convicted drug dealer is offered freedom if he can befriend a suspected serial killer in a maximum-security prison and get him to confess. Taron Egerton and Paul Walter Hauser make it a tense true story about playing a role to survive, and the dread builds steadily across six episodes."
     }
   ]
 }

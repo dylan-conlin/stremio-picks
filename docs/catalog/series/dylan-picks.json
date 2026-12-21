@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt4299972",
-      "type": "series",
-      "name": "The Jinx: The Life and Deaths of Robert Durst",
-      "releaseInfo": "2015–2024",
-      "poster": "https://images.metahub.space/poster/medium/tt4299972/img",
-      "description": "A real heir suspected of three killings agrees to be interviewed, then keeps talking. A true-crime series that ends on one of TV's great reveals."
-    },
-    {
       "id": "tt29457135",
       "type": "series",
       "name": "The Monster of Florence",
@@ -63,6 +55,14 @@
       "releaseInfo": "2025–",
       "poster": "https://images.metahub.space/poster/medium/tt32132630/img",
       "description": "After an explosion, a woman searches obsessively for a missing neighbor girl and, with a sardonic PI, uncovers a conspiracy where the supposedly dead are alive. A twisty thriller from the author of Slow Horses with strong cliffhangers."
+    },
+    {
+      "id": "tt4301160",
+      "type": "series",
+      "name": "Black Bird",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
+      "description": "A charming convicted drug dealer is offered freedom if he can befriend a suspected serial killer in a maximum-security prison and get him to confess. Taron Egerton and Paul Walter Hauser make it a tense true story about playing a role to survive, and the dread builds steadily across six episodes."
     }
   ]
 }
