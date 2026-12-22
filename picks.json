@@ -1,241 +1,193 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
-      "id": "tt20215968",
-      "name": "Hit Man",
+      "id": "tt1704619",
+      "name": "Tabloid",
+      "year": "2025",
+      "why": "Errol Morris lets a former beauty queen tell her own version of a kidnapping scandal involving a Mormon missionary. It gets funnier and stranger as her certainty drifts from everyone else's account."
+    },
+    {
+      "id": "tt22207786",
+      "name": "Red Rooms",
       "year": "2024",
-      "why": "A mild professor poses as a hitman for police stings and starts living the role for real. A wry, twisty film about performance taking over a life."
+      "why": "A model becomes fixated on the trial of an accused killer, and her motives stay hidden. Icy, exact and frightening without showing the violence."
     },
     {
-      "id": "tt10944760",
-      "name": "Titane",
-      "year": "2021",
-      "why": "A woman on the run from a killing spree passes herself off as a fireman's long-missing son. A ferocious, controlled impostor story that keeps escalating."
+      "id": "tt0200849",
+      "name": "My Best Fiend",
+      "year": "1999",
+      "why": "Werner Herzog looks back at Klaus Kinski, the raging actor he both loved and plotted against. A personal, funny and tender portrait of an impossible man."
     },
     {
-      "id": "tt0054189",
-      "name": "Purple Noon",
-      "year": "1960",
-      "why": "A sun-drenched French take on a con man who murders his rich friend and steps into his life. Cool, cruel, and it ends with a sting."
+      "id": "tt13651794",
+      "name": "May December",
+      "year": "2023",
+      "why": "An actress moves in on the couple behind an old tabloid scandal to study for a role. Performance and real life blur in a sly, uncomfortable drama with a wicked sense of humor."
     },
     {
-      "id": "tt20215234",
-      "name": "Conclave",
+      "id": "tt5278506",
+      "name": "Tickled",
+      "year": "2016",
+      "why": "A New Zealand reporter looks into competitive tickling videos and gets legal threats back. A silly premise steadily turns into a sinister investigation."
+    },
+    {
+      "id": "tt0189998",
+      "name": "Shadow of the Vampire",
+      "year": "2001",
+      "why": "The director of a silent vampire film hires a leading man who may not be acting. A darkly funny story about a performance that is far too real."
+    },
+    {
+      "id": "tt7160372",
+      "name": "The Zone of Interest",
       "year": "2024",
-      "why": "Cardinals scheme and smear each other while electing a pope behind locked doors. The tension tightens precisely and builds to a late reveal."
+      "why": "A commandant's family tends its garden beside the wall of Auschwitz. The horror stays in the sound design while ordinary domestic life goes calmly on."
     },
     {
-      "id": "tt14444726",
-      "name": "Tár",
-      "year": "2022",
-      "why": "A celebrated conductor's control over everyone around her slowly comes apart. Long and exacting, full of ambiguity to decode afterward."
+      "id": "tt2366450",
+      "name": "Stories We Tell",
+      "year": "2013",
+      "why": "Sarah Polley questions her own family about her late mother and a long-held secret. A generous, searching documentary that keeps revising what seems true."
     },
     {
-      "id": "tt0399146",
-      "name": "A History of Violence",
-      "year": "2005",
-      "why": "A small-town diner owner kills two robbers, and strangers arrive insisting he's someone else. Cronenberg's lean thriller about a man who may be living a role."
-    },
-    {
-      "id": "tt7349662",
-      "name": "BlacKkKlansman",
-      "year": "2018",
-      "why": "A Black detective and his Jewish partner share one identity to infiltrate the Klan. An undercover-performance story with real stakes and an ending that hits."
-    },
-    {
-      "id": "tt2428170",
-      "name": "Creep",
-      "year": "2015",
-      "why": "A videographer answers an odd Craigslist ad from a man who wants his day filmed. Tiny and deadpan, with menace that keeps creeping up."
-    },
-    {
-      "id": "tt7153766",
-      "name": "Unsane",
-      "year": "2018",
-      "why": "A woman is involuntarily committed and becomes convinced her stalker works at the hospital. Soderbergh's tight, nasty, iPhone-shot paranoia thriller."
-    },
-    {
-      "id": "tt8633478",
-      "name": "Run",
+      "id": "tt8338762",
+      "name": "The Nest",
       "year": "2020",
-      "why": "A homeschooled teen starts to suspect her devoted mother is hiding something terrible. A lean, escalating domestic thriller."
+      "why": "A smooth-talking trader moves his family into an English mansion he can't afford. A marriage drama shot like a haunted-house film, with a superb Jude Law and Carrie Coon."
+    },
+    {
+      "id": "tt7738450",
+      "name": "Thunder Road",
+      "year": "2018",
+      "why": "A small-town cop insists he's fine while coming apart in public, beginning with his mother's funeral. Excruciating and very funny, often in the same take."
     }
   ],
   "new": [
-    {
-      "id": "tt38973703",
-      "name": "En nombre de otro",
-      "year": "2026",
-      "why": "A new Spanish-language thriller whose title, 'In Someone Else's Name', promises a story of stolen identity."
-    },
-    {
-      "id": "tt32357218",
-      "name": "Shelter",
-      "year": "2026",
-      "why": "A reclusive former assassin is forced to defend a stranded girl from his old handler's execution squads. Lean, siege-style thriller."
-    },
-    {
-      "id": "tt28083456",
-      "name": "Is This Thing On?",
-      "year": "2025",
-      "why": "As his marriage collapses, a man stumbles into New York's stand-up scene and starts performing his own life. Bradley Cooper's raw comedy-drama."
-    },
-    {
-      "id": "tt36834996",
-      "name": "All of a Sudden",
-      "year": "2026",
-      "why": "Ryusuke Hamaguchi follows a care-home director fighting her own staff to protect the residents' dignity. Precise, quietly tense drama."
-    },
-    {
-      "id": "tt14371256",
-      "name": "Klara and the Sun",
-      "year": "2026",
-      "why": "An android companion slowly realizes what a grieving family really wants her for. A quietly unsettling film about being made to play a role."
-    },
-    {
-      "id": "tt39370926",
-      "name": "Never Surrender",
-      "year": "2026",
-      "why": "An ex-soldier and his grandchildren hold off ruthless criminals in a remote village. A tense survival thriller."
-    },
-    {
-      "id": "tt37593192",
-      "name": "Bad Day",
-      "year": "2026",
-      "why": "A single mother tries to keep one small promise to her daughter on the worst day of her life. An action comedy where everything keeps going wrong."
-    },
-    {
-      "id": "tt34384661",
-      "name": "Godzilla Minus Zero",
-      "year": "2026",
-      "why": "The direct sequel to Godzilla Minus One, a monster film made with real dread and real people at its center."
-    },
-    {
-      "id": "tt36413910",
-      "name": "The Mosquito Bowl",
-      "year": "2026",
-      "why": "Star college footballers turned Marines play one last game before the invasion of Okinawa. A war drama with death waiting at the end."
-    },
     {
       "id": "tt34374553",
       "name": "Victorian Psycho",
       "year": "2026",
       "why": "In 1858 a strange young governess arrives at a remote gothic manor, and soon the staff start vanishing one by one. A wicked, controlled horror-thriller that lets the audience in on the killer's calm while the household slowly catches on."
+    },
+    {
+      "id": "tt1527793",
+      "name": "No Other Choice",
+      "year": "2026",
+      "why": "Park Chan-wook follows a laid-off paper expert who decides to eliminate the competition for his next job. Precise, brutal comedy about a family man talking himself into murder."
+    },
+    {
+      "id": "tt32298494",
+      "name": "Late Fame",
+      "year": "2026",
+      "why": "A forgotten New York poet is rediscovered by a group of young admirers. A wry look at flattery, artistic poses and the appeal of a better version of yourself."
+    },
+    {
+      "id": "tt32141377",
+      "name": "28 Years Later: The Bone Temple",
+      "year": "2026",
+      "why": "Survivors fall into the hands of a grinning cult leader while a doctor tests what is left of the infected. Savage, strange horror in which people are the worst threat."
+    },
+    {
+      "id": "tt36482679",
+      "name": "The Only Living Pickpocket in New York",
+      "year": "2026",
+      "why": "A veteran thief lifts the wrong item and has to chase it across the city. A compact crime story with a clear objective and rising trouble."
+    },
+    {
+      "id": "tt38058097",
+      "name": "Club Kid",
+      "year": "2026",
+      "why": "A hard-partying promoter meets the ten-year-old son he never knew he had. Nightlife comedy about a man whose self-image abruptly stops working."
+    },
+    {
+      "id": "tt11995650",
+      "name": "I Play Rocky",
+      "year": "2026",
+      "why": "A struggling actor writes a boxing script and refuses to sell it unless he can star. The making-of story turns on self-belief that looks delusional until it isn't."
+    },
+    {
+      "id": "tt10794054",
+      "name": "The Weight",
+      "year": "2020",
+      "why": "A Depression-era father joins a dangerous job smuggling gold through a hundred miles of wilderness. Physical, high-stakes suspense with desperation behind every choice."
+    },
+    {
+      "id": "tt37803364",
+      "name": "Possible Love",
+      "year": "2026",
+      "why": "Chance encounters entangle four people and strain the relationships they already have. Lee Chang-dong brings patience and quiet unease to emotional fault lines."
+    },
+    {
+      "id": "tt36956674",
+      "name": "I'm Chevy Chase and You're Not",
+      "year": "2026",
+      "why": "A documentary portrait of a comedy star whose talent and reputation have always been in conflict. Its interest lies in the gap between the public persona and the person."
     }
   ],
   "dread": [
-    {
-      "id": "tt0114369",
-      "name": "Seven",
-      "year": "1995",
-      "why": "Two detectives track a killer who stages each murder as one of the seven deadly sins. Fincher at full control, with one of the most brutal endings in the genre."
-    },
-    {
-      "id": "tt0464141",
-      "name": "The Orphanage",
-      "year": "2008",
-      "why": "A woman's son disappears in the old orphanage she has turned into a home. Precise Spanish horror whose ending lands like a blow."
-    },
-    {
-      "id": "tt2438644",
-      "name": "Department Q: The Keeper of Lost Causes",
-      "year": "2016",
-      "why": "A demoted Copenhagen detective reopens a politician's five-year-old disappearance. A cold Nordic procedural with a truly cruel secret at its center."
-    },
-    {
-      "id": "tt8508734",
-      "name": "His House",
-      "year": "2020",
-      "why": "A refugee couple placed in a rotting English house find something followed them from the crossing. Real fear that turns on guilt."
-    },
-    {
-      "id": "tt9072352",
-      "name": "Relic",
-      "year": "2020",
-      "why": "A daughter and granddaughter search for an elderly woman who vanished and came back changed. Slow, tightening dread with a devastating finale."
-    },
-    {
-      "id": "tt2321549",
-      "name": "The Babadook",
-      "year": "2014",
-      "why": "An exhausted widow and her difficult son are stalked by a presence from a pop-up book. Controlled psychological horror about a mother at her worst."
-    },
-    {
-      "id": "tt3235888",
-      "name": "It Follows",
-      "year": "2015",
-      "why": "After a hookup, a young woman is pursued by something that walks slowly and never stops. Rigorous, escalating dread."
-    },
-    {
-      "id": "tt5109784",
-      "name": "Mother!",
-      "year": "2017",
-      "why": "A couple's country house fills with uninvited guests until hospitality becomes atrocity. Aronofsky escalates without mercy into an allegory to decode."
-    },
-    {
-      "id": "tt1020530",
-      "name": "Eden Lake",
-      "year": "2008",
-      "why": "A couple's lakeside weekend turns into a hunt when they confront a gang of local teens. Nasty British survival horror whose ending lands like a punch."
-    },
     {
       "id": "tt5362988",
       "name": "Wind River",
       "year": "2017",
       "why": "A tracker and an FBI agent investigate a young woman's death on a frozen Wyoming reservation. It's a slow burn that tightens into one devastating, very controlled outburst of violence."
+    },
+    {
+      "id": "tt1437358",
+      "name": "Sleep Tight",
+      "year": "2011",
+      "why": "A Barcelona concierge quietly sets out to destroy a cheerful tenant's happiness. Calm, intimate cruelty with a truly nasty payoff."
+    },
+    {
+      "id": "tt16304446",
+      "name": "Fair Play",
+      "year": "2023",
+      "why": "A promotion poisons a secret engagement at a cutthroat hedge fund. The relationship tightens into psychological warfare and a fierce last scene."
+    },
+    {
+      "id": "tt7347846",
+      "name": "The Lodge",
+      "year": "2020",
+      "why": "Two children are snowed in at Christmas with their father's new partner, the survivor of a cult. Cold, controlled horror about cruelty with terrible consequences."
+    },
+    {
+      "id": "tt12004038",
+      "name": "Watcher",
+      "year": "2022",
+      "why": "An American in Bucharest becomes certain that the man across the street is following her. Clean, patient suspense that delivers a sharp ending."
+    },
+    {
+      "id": "tt13694628",
+      "name": "Nitram",
+      "year": "2021",
+      "why": "The lonely, volatile years before an Australian mass shooting, led by Caleb Landry Jones. Dread builds from ordinary scenes, and the violence stays offscreen."
+    },
+    {
+      "id": "tt5742374",
+      "name": "You Were Never Really Here",
+      "year": "2018",
+      "why": "A traumatized man who rescues trafficked girls takes a job that goes badly wrong. Lynne Ramsay strips the thriller down to nerves, fragments and sudden force."
+    },
+    {
+      "id": "tt26470109",
+      "name": "Oddity",
+      "year": "2024",
+      "why": "A blind medium brings a wooden figure to the house where her twin was murdered. Meticulous scares serve a satisfying revenge story."
+    },
+    {
+      "id": "tt5112578",
+      "name": "Super Dark Times",
+      "year": "2017",
+      "why": "An accident among teenage friends turns into a secret none of them can handle. Natural performances make the slide into paranoia painfully believable."
+    },
+    {
+      "id": "tt11540726",
+      "name": "Resurrection",
+      "year": "2022",
+      "why": "Rebecca Hall plays an executive whose controlled life cracks when a man from her past returns. Mounting psychological terror with an audacious ending to argue over."
     }
   ],
   "deadpan": [
-    {
-      "id": "tt0097123",
-      "name": "Crimes and Misdemeanors",
-      "year": "1989",
-      "why": "A respected ophthalmologist has his mistress killed and has to learn to live with it. Woody Allen's coldest film, played straight with no reckoning, which is the point."
-    },
-    {
-      "id": "tt1130080",
-      "name": "The Informant!",
-      "year": "2009",
-      "why": "A chipper agribusiness executive turns FBI informant while running his own embezzlement scheme. A deadpan satire of a liar who believes every word."
-    },
-    {
-      "id": "tt0101410",
-      "name": "Barton Fink",
-      "year": "1991",
-      "why": "A self-serious playwright takes a Hollywood job and his friendly hotel neighbor turns out to be something else. The Coens at their bleakest and driest."
-    },
-    {
-      "id": "tt0120601",
-      "name": "Being John Malkovich",
-      "year": "1999",
-      "why": "A puppeteer finds a portal into an actor's head and starts renting it out. A deadpan, increasingly sinister film about wearing someone else's life."
-    },
-    {
-      "id": "tt4276820",
-      "name": "The Founder",
-      "year": "2017",
-      "why": "A struggling salesman calmly takes McDonald's away from the brothers who created it. Ruthlessness played as an upbeat success story."
-    },
-    {
-      "id": "tt21113540",
-      "name": "El Conde",
-      "year": "2023",
-      "why": "Pinochet is a 250-year-old vampire, and his greedy family circles his fortune. Pablo Larraín's black-and-white satire, delivered with a perfectly straight face."
-    },
-    {
-      "id": "tt2132285",
-      "name": "The Bling Ring",
-      "year": "2013",
-      "why": "Bored LA teens casually burgle celebrity homes and post about it. Sofia Coppola watches without comment while they go along with it."
-    },
-    {
-      "id": "tt1540133",
-      "name": "The Guard",
-      "year": "2011",
-      "why": "A rude Irish village cop and a straitlaced FBI agent take on drug smugglers. Bone-dry gallows humor from John Michael McDonagh."
-    },
     {
       "id": "tt8368406",
       "name": "Vivarium",
@@ -247,57 +199,57 @@
       "name": "Observe and Report",
       "year": "2009",
       "why": "Seth Rogen plays a bipolar mall security guard who is sure he's a born hero and treats a flasher case as his calling. It's an abrasive, surprisingly dark comedy about the gap between a man's confidence and the reality around him."
+    },
+    {
+      "id": "tt1859446",
+      "name": "Alps",
+      "year": "2011",
+      "why": "A small company hires itself out to impersonate the dead for grieving families. A chilly, bizarre story about role-playing that overtakes real life."
+    },
+    {
+      "id": "tt0113613",
+      "name": "The Last Supper",
+      "year": "1996",
+      "why": "Polite graduate students begin poisoning dinner guests whose opinions they find dangerous. Murder becomes a house routine, complete with a tidy justification."
+    },
+    {
+      "id": "tt1954315",
+      "name": "Borgman",
+      "year": "2013",
+      "why": "A vagrant talks his way into a wealthy household and calmly takes it apart. Sinister, unexplained and funny in the coldest way."
+    },
+    {
+      "id": "tt5083738",
+      "name": "The Favourite",
+      "year": "2018",
+      "why": "Two cousins compete for influence over a fragile queen. Exquisite manners, vicious tactics and a final image that stings."
+    },
+    {
+      "id": "tt0088680",
+      "name": "After Hours",
+      "year": "1985",
+      "why": "An office worker's late-night date turns into a series of escalating disasters in SoHo. Martin Scorsese gives comic bad luck the urgency of a nightmare."
+    },
+    {
+      "id": "tt3877674",
+      "name": "Men & Chicken",
+      "year": "2015",
+      "why": "Two brothers seek their biological father and find a grotesque family on a remote island. Mads Mikkelsen plays the deranged material with total seriousness."
+    },
+    {
+      "id": "tt23561236",
+      "name": "American Fiction",
+      "year": "2023",
+      "why": "A frustrated novelist writes an outrageous parody under a fake identity and watches it become a hit. A sharp impostor comedy about having to keep up the act."
+    },
+    {
+      "id": "tt1764234",
+      "name": "Killing Them Softly",
+      "year": "2012",
+      "why": "Two amateurs rob a mob card game, and a weary professional is called in to restore confidence. Murder is treated as bad middle management."
     }
   ],
   "deepcuts": [
-    {
-      "id": "tt0075612",
-      "name": "3 Women",
-      "year": "1977",
-      "why": "A naive nurse's aide worships her coworker until their identities start to merge. Altman's dreamlike doubles film."
-    },
-    {
-      "id": "tt0063633",
-      "name": "The Cremator",
-      "year": "1969",
-      "why": "A gentle Prague crematorium director slides calmly into Nazi collaboration and murder. Czech black comedy, chilling and controlled."
-    },
-    {
-      "id": "tt0064106",
-      "name": "The Butcher",
-      "year": "1971",
-      "why": "A village schoolteacher falls for the courteous butcher while local women keep turning up dead. Chabrol's quiet, tightening suspense."
-    },
-    {
-      "id": "tt0037865",
-      "name": "Leave Her to Heaven",
-      "year": "1945",
-      "why": "A beautiful newlywed's devotion to her husband turns lethal for anyone near him. A Technicolor noir with a calmly monstrous woman at its center."
-    },
-    {
-      "id": "tt0274117",
-      "name": "Read My Lips",
-      "year": "2002",
-      "why": "A half-deaf office worker and an ex-con use each other in a heist where lip-reading becomes a weapon. Audiard's tense, twisty character thriller."
-    },
-    {
-      "id": "tt3108158",
-      "name": "The World of Kanako",
-      "year": "2014",
-      "why": "A violent ex-cop hunting his missing daughter learns who she really was. Nakashima's ferocious, stylized descent."
-    },
-    {
-      "id": "tt0269743",
-      "name": "Barking Dogs Never Bite",
-      "year": "2000",
-      "why": "A frustrated academic gets rid of his apartment block's dogs, one by one. Bong Joon-ho's deadpan debut about ordinary people being petty and cruel."
-    },
-    {
-      "id": "tt0261983",
-      "name": "Session 9",
-      "year": "2001",
-      "why": "An asbestos crew cleaning out an abandoned asylum starts to come apart. Slow, growing menace with an ending that makes it all click."
-    },
     {
       "id": "tt1360860",
       "name": "About Elly",
@@ -309,6 +261,54 @@
       "name": "The Blackcoat's Daughter",
       "year": "2017",
       "why": "Two girls are stranded at a snowbound Catholic boarding school over winter break while a third stranger hitchhikes toward them. It's a cold, slow-tightening horror film, and the ending is worth staying for because it rearranges everything that came before."
+    },
+    {
+      "id": "tt0279065",
+      "name": "Time Out",
+      "year": "2001",
+      "why": "A fired consultant hides it from his family and invents an important new job. A quiet French thriller about a lie that becomes a full-time occupation."
+    },
+    {
+      "id": "tt1937149",
+      "name": "The Body",
+      "year": "2012",
+      "why": "A woman's corpse vanishes from a morgue, and her husband is questioned through the night. A tightly plotted Spanish mystery with a fully earned final turn."
+    },
+    {
+      "id": "tt1772250",
+      "name": "The Hidden Face",
+      "year": "2014",
+      "why": "A conductor's girlfriend disappears, and his new partner hears noises in the house. A Colombian-Spanish thriller that improves once its cruel situation becomes clear."
+    },
+    {
+      "id": "tt2616810",
+      "name": "Blind",
+      "year": "2015",
+      "why": "A woman who has lost her sight stays home and imagines the lives of others. Her inventions begin rewriting the film in a playful, unsettling Norwegian puzzle."
+    },
+    {
+      "id": "tt2334896",
+      "name": "The Dirties",
+      "year": "2014",
+      "why": "Two bullied students make a movie about revenge, and one may no longer be acting. Funny, natural and increasingly frightening as performance becomes intention."
+    },
+    {
+      "id": "tt0074916",
+      "name": "Mr. Klein",
+      "year": "1976",
+      "why": "An art dealer profiting from occupied Paris learns that a Jewish man shares his name. His hunt for this double becomes a trap; the ending is worth the measured pace."
+    },
+    {
+      "id": "tt1833844",
+      "name": "Berberian Sound Studio",
+      "year": "2012",
+      "why": "A timid English sound engineer works on a vicious Italian horror film and starts losing his place in reality. Precise, eerie and wonderfully strange."
+    },
+    {
+      "id": "tt0220580",
+      "name": "Intacto",
+      "year": "2001",
+      "why": "Survivors gamble with luck itself in secret, increasingly dangerous contests. An inventive Spanish thriller with a strong puzzle and lethal stakes."
     }
   ],
   "doubles": [
@@ -375,42 +375,6 @@
   ],
   "series": [
     {
-      "id": "tt29457135",
-      "name": "The Monster of Florence",
-      "year": "2025",
-      "why": "Stefano Sollima retraces Italy's unsolved lovers'-lane killings, starting from a 1968 murder. A grim, controlled true-crime drama."
-    },
-    {
-      "id": "tt26598805",
-      "name": "Nocturne",
-      "year": "2026–",
-      "why": "A caged serial killer reaches out to threaten the family of the ex-soldier who caught him. Built on Lars Kepler's cat-and-mouse novels."
-    },
-    {
-      "id": "tt33550045",
-      "name": "As You Stood By",
-      "year": "2025–",
-      "why": "Two women pushed to the edge decide murder is the only way out. A tense Korean thriller about ordinary people doing something terrible."
-    },
-    {
-      "id": "tt36832679",
-      "name": "The Final Problem",
-      "year": "2026",
-      "why": "When a tourist dies in a storm-bound Mallorca hotel, a retired actor who once played Sherlock Holmes starts investigating for real. A whodunit where the role bleeds into life."
-    },
-    {
-      "id": "tt30051064",
-      "name": "American Hostage",
-      "year": "2026–",
-      "why": "A man holds a shotgun to a mortgage banker's head and demands to go live on the radio. True-story suspense from the 1977 Indianapolis hostage crisis."
-    },
-    {
-      "id": "tt33004920",
-      "name": "The Trials of Karen Read",
-      "year": "2026–2026",
-      "why": "Accident, fight or police cover-up? A true-crime series on the trials that set off viral conspiracy theories."
-    },
-    {
       "id": "tt32132630",
       "name": "Down Cemetery Road",
       "year": "2025–",
@@ -421,6 +385,42 @@
       "name": "Black Bird",
       "year": "2022",
       "why": "A charming convicted drug dealer is offered freedom if he can befriend a suspected serial killer in a maximum-security prison and get him to confess. Taron Egerton and Paul Walter Hauser make it a tense true story about playing a role to survive, and the dread builds steadily across six episodes."
+    },
+    {
+      "id": "tt2297757",
+      "name": "Nathan for You",
+      "year": "2013–2017",
+      "why": "Nathan Fielder offers struggling businesses elaborate, terrible advice with total composure. The stunts grow into something revealing, capped by an extraordinary feature-length finale."
+    },
+    {
+      "id": "tt31121364",
+      "name": "Death by Lightning",
+      "year": "2025",
+      "why": "The unlikely rise of President Garfield runs alongside the delusions of the admirer who shot him. A brisk historical miniseries about a man convinced of his own importance."
+    },
+    {
+      "id": "tt7768848",
+      "name": "Wild Wild Country",
+      "year": "2018",
+      "why": "A guru's followers build a city in rural Oregon and go to war with their neighbors. Every episode of this documentary escalates, and sympathies keep moving."
+    },
+    {
+      "id": "tt10166622",
+      "name": "The Dropout",
+      "year": "2022",
+      "why": "Amanda Seyfried plays Elizabeth Holmes as she builds a company on a machine that doesn't work. A propulsive study of invented identity and collective denial."
+    },
+    {
+      "id": "tt10801534",
+      "name": "How to with John Wilson",
+      "year": "2020–2023",
+      "why": "Simple tutorials about New York wander into other people's strange private worlds. Funny, curious documentary filmmaking with sudden moments of tenderness."
+    },
+    {
+      "id": "tt7985576",
+      "name": "The Serpent",
+      "year": "2021",
+      "why": "A charming gem dealer preys on travelers in 1970s Asia while a junior diplomat closes in. False identities and near escapes give this true story real momentum."
     }
   ]
 }

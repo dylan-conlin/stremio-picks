@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt0114369",
-      "type": "movie",
-      "name": "Seven",
-      "releaseInfo": "1995",
-      "poster": "https://images.metahub.space/poster/medium/tt0114369/img",
-      "description": "Two detectives track a killer who stages each murder as one of the seven deadly sins. Fincher at full control, with one of the most brutal endings in the genre."
-    },
-    {
-      "id": "tt0464141",
-      "type": "movie",
-      "name": "The Orphanage",
-      "releaseInfo": "2008",
-      "poster": "https://images.metahub.space/poster/medium/tt0464141/img",
-      "description": "A woman's son disappears in the old orphanage she has turned into a home. Precise Spanish horror whose ending lands like a blow."
-    },
-    {
-      "id": "tt2438644",
-      "type": "movie",
-      "name": "Department Q: The Keeper of Lost Causes",
-      "releaseInfo": "2016",
-      "poster": "https://images.metahub.space/poster/medium/tt2438644/img",
-      "description": "A demoted Copenhagen detective reopens a politician's five-year-old disappearance. A cold Nordic procedural with a truly cruel secret at its center."
-    },
-    {
-      "id": "tt8508734",
-      "type": "movie",
-      "name": "His House",
-      "releaseInfo": "2020",
-      "poster": "https://images.metahub.space/poster/medium/tt8508734/img",
-      "description": "A refugee couple placed in a rotting English house find something followed them from the crossing. Real fear that turns on guilt."
-    },
-    {
-      "id": "tt9072352",
-      "type": "movie",
-      "name": "Relic",
-      "releaseInfo": "2020",
-      "poster": "https://images.metahub.space/poster/medium/tt9072352/img",
-      "description": "A daughter and granddaughter search for an elderly woman who vanished and came back changed. Slow, tightening dread with a devastating finale."
-    },
-    {
-      "id": "tt2321549",
-      "type": "movie",
-      "name": "The Babadook",
-      "releaseInfo": "2014",
-      "poster": "https://images.metahub.space/poster/medium/tt2321549/img",
-      "description": "An exhausted widow and her difficult son are stalked by a presence from a pop-up book. Controlled psychological horror about a mother at her worst."
-    },
-    {
-      "id": "tt3235888",
-      "type": "movie",
-      "name": "It Follows",
-      "releaseInfo": "2015",
-      "poster": "https://images.metahub.space/poster/medium/tt3235888/img",
-      "description": "After a hookup, a young woman is pursued by something that walks slowly and never stops. Rigorous, escalating dread."
-    },
-    {
-      "id": "tt5109784",
-      "type": "movie",
-      "name": "Mother!",
-      "releaseInfo": "2017",
-      "poster": "https://images.metahub.space/poster/medium/tt5109784/img",
-      "description": "A couple's country house fills with uninvited guests until hospitality becomes atrocity. Aronofsky escalates without mercy into an allegory to decode."
-    },
-    {
-      "id": "tt1020530",
-      "type": "movie",
-      "name": "Eden Lake",
-      "releaseInfo": "2008",
-      "poster": "https://images.metahub.space/poster/medium/tt1020530/img",
-      "description": "A couple's lakeside weekend turns into a hunt when they confront a gang of local teens. Nasty British survival horror whose ending lands like a punch."
-    },
-    {
       "id": "tt5362988",
       "type": "movie",
       "name": "Wind River",
       "releaseInfo": "2017",
       "poster": "https://images.metahub.space/poster/medium/tt5362988/img",
       "description": "A tracker and an FBI agent investigate a young woman's death on a frozen Wyoming reservation. It's a slow burn that tightens into one devastating, very controlled outburst of violence."
+    },
+    {
+      "id": "tt1437358",
+      "type": "movie",
+      "name": "Sleep Tight",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1437358/img",
+      "description": "A Barcelona concierge quietly sets out to destroy a cheerful tenant's happiness. Calm, intimate cruelty with a truly nasty payoff."
+    },
+    {
+      "id": "tt16304446",
+      "type": "movie",
+      "name": "Fair Play",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/medium/tt16304446/img",
+      "description": "A promotion poisons a secret engagement at a cutthroat hedge fund. The relationship tightens into psychological warfare and a fierce last scene."
+    },
+    {
+      "id": "tt7347846",
+      "type": "movie",
+      "name": "The Lodge",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/medium/tt7347846/img",
+      "description": "Two children are snowed in at Christmas with their father's new partner, the survivor of a cult. Cold, controlled horror about cruelty with terrible consequences."
+    },
+    {
+      "id": "tt12004038",
+      "type": "movie",
+      "name": "Watcher",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/medium/tt12004038/img",
+      "description": "An American in Bucharest becomes certain that the man across the street is following her. Clean, patient suspense that delivers a sharp ending."
+    },
+    {
+      "id": "tt13694628",
+      "type": "movie",
+      "name": "Nitram",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/medium/tt13694628/img",
+      "description": "The lonely, volatile years before an Australian mass shooting, led by Caleb Landry Jones. Dread builds from ordinary scenes, and the violence stays offscreen."
+    },
+    {
+      "id": "tt5742374",
+      "type": "movie",
+      "name": "You Were Never Really Here",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/medium/tt5742374/img",
+      "description": "A traumatized man who rescues trafficked girls takes a job that goes badly wrong. Lynne Ramsay strips the thriller down to nerves, fragments and sudden force."
+    },
+    {
+      "id": "tt26470109",
+      "type": "movie",
+      "name": "Oddity",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/medium/tt26470109/img",
+      "description": "A blind medium brings a wooden figure to the house where her twin was murdered. Meticulous scares serve a satisfying revenge story."
+    },
+    {
+      "id": "tt5112578",
+      "type": "movie",
+      "name": "Super Dark Times",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/medium/tt5112578/img",
+      "description": "An accident among teenage friends turns into a secret none of them can handle. Natural performances make the slide into paranoia painfully believable."
+    },
+    {
+      "id": "tt11540726",
+      "type": "movie",
+      "name": "Resurrection",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/medium/tt11540726/img",
+      "description": "Rebecca Hall plays an executive whose controlled life cracks when a man from her past returns. Mounting psychological terror with an audacious ending to argue over."
     }
   ]
 }

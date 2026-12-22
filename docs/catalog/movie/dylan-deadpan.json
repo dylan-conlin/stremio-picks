@@ -1,70 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0097123",
-      "type": "movie",
-      "name": "Crimes and Misdemeanors",
-      "releaseInfo": "1989",
-      "poster": "https://images.metahub.space/poster/medium/tt0097123/img",
-      "description": "A respected ophthalmologist has his mistress killed and has to learn to live with it. Woody Allen's coldest film, played straight with no reckoning, which is the point."
-    },
-    {
-      "id": "tt1130080",
-      "type": "movie",
-      "name": "The Informant!",
-      "releaseInfo": "2009",
-      "poster": "https://images.metahub.space/poster/medium/tt1130080/img",
-      "description": "A chipper agribusiness executive turns FBI informant while running his own embezzlement scheme. A deadpan satire of a liar who believes every word."
-    },
-    {
-      "id": "tt0101410",
-      "type": "movie",
-      "name": "Barton Fink",
-      "releaseInfo": "1991",
-      "poster": "https://images.metahub.space/poster/medium/tt0101410/img",
-      "description": "A self-serious playwright takes a Hollywood job and his friendly hotel neighbor turns out to be something else. The Coens at their bleakest and driest."
-    },
-    {
-      "id": "tt0120601",
-      "type": "movie",
-      "name": "Being John Malkovich",
-      "releaseInfo": "1999",
-      "poster": "https://images.metahub.space/poster/medium/tt0120601/img",
-      "description": "A puppeteer finds a portal into an actor's head and starts renting it out. A deadpan, increasingly sinister film about wearing someone else's life."
-    },
-    {
-      "id": "tt4276820",
-      "type": "movie",
-      "name": "The Founder",
-      "releaseInfo": "2017",
-      "poster": "https://images.metahub.space/poster/medium/tt4276820/img",
-      "description": "A struggling salesman calmly takes McDonald's away from the brothers who created it. Ruthlessness played as an upbeat success story."
-    },
-    {
-      "id": "tt21113540",
-      "type": "movie",
-      "name": "El Conde",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/medium/tt21113540/img",
-      "description": "Pinochet is a 250-year-old vampire, and his greedy family circles his fortune. Pablo Larraín's black-and-white satire, delivered with a perfectly straight face."
-    },
-    {
-      "id": "tt2132285",
-      "type": "movie",
-      "name": "The Bling Ring",
-      "releaseInfo": "2013",
-      "poster": "https://images.metahub.space/poster/medium/tt2132285/img",
-      "description": "Bored LA teens casually burgle celebrity homes and post about it. Sofia Coppola watches without comment while they go along with it."
-    },
-    {
-      "id": "tt1540133",
-      "type": "movie",
-      "name": "The Guard",
-      "releaseInfo": "2011",
-      "poster": "https://images.metahub.space/poster/medium/tt1540133/img",
-      "description": "A rude Irish village cop and a straitlaced FBI agent take on drug smugglers. Bone-dry gallows humor from John Michael McDonagh."
-    },
-    {
       "id": "tt8368406",
       "type": "movie",
       "name": "Vivarium",
@@ -79,6 +15,70 @@
       "releaseInfo": "2009",
       "poster": "https://images.metahub.space/poster/medium/tt1197628/img",
       "description": "Seth Rogen plays a bipolar mall security guard who is sure he's a born hero and treats a flasher case as his calling. It's an abrasive, surprisingly dark comedy about the gap between a man's confidence and the reality around him."
+    },
+    {
+      "id": "tt1859446",
+      "type": "movie",
+      "name": "Alps",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1859446/img",
+      "description": "A small company hires itself out to impersonate the dead for grieving families. A chilly, bizarre story about role-playing that overtakes real life."
+    },
+    {
+      "id": "tt0113613",
+      "type": "movie",
+      "name": "The Last Supper",
+      "releaseInfo": "1996",
+      "poster": "https://images.metahub.space/poster/medium/tt0113613/img",
+      "description": "Polite graduate students begin poisoning dinner guests whose opinions they find dangerous. Murder becomes a house routine, complete with a tidy justification."
+    },
+    {
+      "id": "tt1954315",
+      "type": "movie",
+      "name": "Borgman",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/medium/tt1954315/img",
+      "description": "A vagrant talks his way into a wealthy household and calmly takes it apart. Sinister, unexplained and funny in the coldest way."
+    },
+    {
+      "id": "tt5083738",
+      "type": "movie",
+      "name": "The Favourite",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/medium/tt5083738/img",
+      "description": "Two cousins compete for influence over a fragile queen. Exquisite manners, vicious tactics and a final image that stings."
+    },
+    {
+      "id": "tt0088680",
+      "type": "movie",
+      "name": "After Hours",
+      "releaseInfo": "1985",
+      "poster": "https://images.metahub.space/poster/medium/tt0088680/img",
+      "description": "An office worker's late-night date turns into a series of escalating disasters in SoHo. Martin Scorsese gives comic bad luck the urgency of a nightmare."
+    },
+    {
+      "id": "tt3877674",
+      "type": "movie",
+      "name": "Men & Chicken",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/medium/tt3877674/img",
+      "description": "Two brothers seek their biological father and find a grotesque family on a remote island. Mads Mikkelsen plays the deranged material with total seriousness."
+    },
+    {
+      "id": "tt23561236",
+      "type": "movie",
+      "name": "American Fiction",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/medium/tt23561236/img",
+      "description": "A frustrated novelist writes an outrageous parody under a fake identity and watches it become a hit. A sharp impostor comedy about having to keep up the act."
+    },
+    {
+      "id": "tt1764234",
+      "type": "movie",
+      "name": "Killing Them Softly",
+      "releaseInfo": "2012",
+      "poster": "https://images.metahub.space/poster/medium/tt1764234/img",
+      "description": "Two amateurs rob a mob card game, and a weary professional is called in to restore confidence. Murder is treated as bad middle management."
     }
   ]
 }

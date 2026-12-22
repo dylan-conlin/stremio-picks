@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt20215968",
+      "id": "tt1704619",
       "type": "movie",
-      "name": "Hit Man",
+      "name": "Tabloid",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt1704619/img",
+      "description": "Errol Morris lets a former beauty queen tell her own version of a kidnapping scandal involving a Mormon missionary. It gets funnier and stranger as her certainty drifts from everyone else's account."
+    },
+    {
+      "id": "tt22207786",
+      "type": "movie",
+      "name": "Red Rooms",
       "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/medium/tt20215968/img",
-      "description": "A mild professor poses as a hitman for police stings and starts living the role for real. A wry, twisty film about performance taking over a life."
+      "poster": "https://images.metahub.space/poster/medium/tt22207786/img",
+      "description": "A model becomes fixated on the trial of an accused killer, and her motives stay hidden. Icy, exact and frightening without showing the violence."
     },
     {
-      "id": "tt10944760",
+      "id": "tt0200849",
       "type": "movie",
-      "name": "Titane",
-      "releaseInfo": "2021",
-      "poster": "https://images.metahub.space/poster/medium/tt10944760/img",
-      "description": "A woman on the run from a killing spree passes herself off as a fireman's long-missing son. A ferocious, controlled impostor story that keeps escalating."
+      "name": "My Best Fiend",
+      "releaseInfo": "1999",
+      "poster": "https://images.metahub.space/poster/medium/tt0200849/img",
+      "description": "Werner Herzog looks back at Klaus Kinski, the raging actor he both loved and plotted against. A personal, funny and tender portrait of an impossible man."
     },
     {
-      "id": "tt0054189",
+      "id": "tt13651794",
       "type": "movie",
-      "name": "Purple Noon",
-      "releaseInfo": "1960",
-      "poster": "https://images.metahub.space/poster/medium/tt0054189/img",
-      "description": "A sun-drenched French take on a con man who murders his rich friend and steps into his life. Cool, cruel, and it ends with a sting."
+      "name": "May December",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/medium/tt13651794/img",
+      "description": "An actress moves in on the couple behind an old tabloid scandal to study for a role. Performance and real life blur in a sly, uncomfortable drama with a wicked sense of humor."
     },
     {
-      "id": "tt20215234",
+      "id": "tt5278506",
       "type": "movie",
-      "name": "Conclave",
+      "name": "Tickled",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/medium/tt5278506/img",
+      "description": "A New Zealand reporter looks into competitive tickling videos and gets legal threats back. A silly premise steadily turns into a sinister investigation."
+    },
+    {
+      "id": "tt0189998",
+      "type": "movie",
+      "name": "Shadow of the Vampire",
+      "releaseInfo": "2001",
+      "poster": "https://images.metahub.space/poster/medium/tt0189998/img",
+      "description": "The director of a silent vampire film hires a leading man who may not be acting. A darkly funny story about a performance that is far too real."
+    },
+    {
+      "id": "tt7160372",
+      "type": "movie",
+      "name": "The Zone of Interest",
       "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/medium/tt20215234/img",
-      "description": "Cardinals scheme and smear each other while electing a pope behind locked doors. The tension tightens precisely and builds to a late reveal."
+      "poster": "https://images.metahub.space/poster/medium/tt7160372/img",
+      "description": "A commandant's family tends its garden beside the wall of Auschwitz. The horror stays in the sound design while ordinary domestic life goes calmly on."
     },
     {
-      "id": "tt14444726",
+      "id": "tt2366450",
       "type": "movie",
-      "name": "Tár",
-      "releaseInfo": "2022",
-      "poster": "https://images.metahub.space/poster/medium/tt14444726/img",
-      "description": "A celebrated conductor's control over everyone around her slowly comes apart. Long and exacting, full of ambiguity to decode afterward."
+      "name": "Stories We Tell",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/medium/tt2366450/img",
+      "description": "Sarah Polley questions her own family about her late mother and a long-held secret. A generous, searching documentary that keeps revising what seems true."
     },
     {
-      "id": "tt0399146",
+      "id": "tt8338762",
       "type": "movie",
-      "name": "A History of Violence",
-      "releaseInfo": "2005",
-      "poster": "https://images.metahub.space/poster/medium/tt0399146/img",
-      "description": "A small-town diner owner kills two robbers, and strangers arrive insisting he's someone else. Cronenberg's lean thriller about a man who may be living a role."
-    },
-    {
-      "id": "tt7349662",
-      "type": "movie",
-      "name": "BlacKkKlansman",
-      "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/medium/tt7349662/img",
-      "description": "A Black detective and his Jewish partner share one identity to infiltrate the Klan. An undercover-performance story with real stakes and an ending that hits."
-    },
-    {
-      "id": "tt2428170",
-      "type": "movie",
-      "name": "Creep",
-      "releaseInfo": "2015",
-      "poster": "https://images.metahub.space/poster/medium/tt2428170/img",
-      "description": "A videographer answers an odd Craigslist ad from a man who wants his day filmed. Tiny and deadpan, with menace that keeps creeping up."
-    },
-    {
-      "id": "tt7153766",
-      "type": "movie",
-      "name": "Unsane",
-      "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/medium/tt7153766/img",
-      "description": "A woman is involuntarily committed and becomes convinced her stalker works at the hospital. Soderbergh's tight, nasty, iPhone-shot paranoia thriller."
-    },
-    {
-      "id": "tt8633478",
-      "type": "movie",
-      "name": "Run",
+      "name": "The Nest",
       "releaseInfo": "2020",
-      "poster": "https://images.metahub.space/poster/medium/tt8633478/img",
-      "description": "A homeschooled teen starts to suspect her devoted mother is hiding something terrible. A lean, escalating domestic thriller."
+      "poster": "https://images.metahub.space/poster/medium/tt8338762/img",
+      "description": "A smooth-talking trader moves his family into an English mansion he can't afford. A marriage drama shot like a haunted-house film, with a superb Jude Law and Carrie Coon."
+    },
+    {
+      "id": "tt7738450",
+      "type": "movie",
+      "name": "Thunder Road",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/medium/tt7738450/img",
+      "description": "A small-town cop insists he's fine while coming apart in public, beginning with his mother's funeral. Excruciating and very funny, often in the same take."
     }
   ]
 }

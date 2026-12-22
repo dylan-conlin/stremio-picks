@@ -1,54 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt29457135",
-      "type": "series",
-      "name": "The Monster of Florence",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt29457135/img",
-      "description": "Stefano Sollima retraces Italy's unsolved lovers'-lane killings, starting from a 1968 murder. A grim, controlled true-crime drama."
-    },
-    {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "releaseInfo": "2026–",
-      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-      "description": "A caged serial killer reaches out to threaten the family of the ex-soldier who caught him. Built on Lars Kepler's cat-and-mouse novels."
-    },
-    {
-      "id": "tt33550045",
-      "type": "series",
-      "name": "As You Stood By",
-      "releaseInfo": "2025–",
-      "poster": "https://images.metahub.space/poster/medium/tt33550045/img",
-      "description": "Two women pushed to the edge decide murder is the only way out. A tense Korean thriller about ordinary people doing something terrible."
-    },
-    {
-      "id": "tt36832679",
-      "type": "series",
-      "name": "The Final Problem",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36832679/img",
-      "description": "When a tourist dies in a storm-bound Mallorca hotel, a retired actor who once played Sherlock Holmes starts investigating for real. A whodunit where the role bleeds into life."
-    },
-    {
-      "id": "tt30051064",
-      "type": "series",
-      "name": "American Hostage",
-      "releaseInfo": "2026–",
-      "poster": "https://images.metahub.space/poster/medium/tt30051064/img",
-      "description": "A man holds a shotgun to a mortgage banker's head and demands to go live on the radio. True-story suspense from the 1977 Indianapolis hostage crisis."
-    },
-    {
-      "id": "tt33004920",
-      "type": "series",
-      "name": "The Trials of Karen Read",
-      "releaseInfo": "2026–2026",
-      "poster": "https://images.metahub.space/poster/medium/tt33004920/img",
-      "description": "Accident, fight or police cover-up? A true-crime series on the trials that set off viral conspiracy theories."
-    },
-    {
       "id": "tt32132630",
       "type": "series",
       "name": "Down Cemetery Road",
@@ -63,6 +15,54 @@
       "releaseInfo": "2022",
       "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
       "description": "A charming convicted drug dealer is offered freedom if he can befriend a suspected serial killer in a maximum-security prison and get him to confess. Taron Egerton and Paul Walter Hauser make it a tense true story about playing a role to survive, and the dread builds steadily across six episodes."
+    },
+    {
+      "id": "tt2297757",
+      "type": "series",
+      "name": "Nathan for You",
+      "releaseInfo": "2013–2017",
+      "poster": "https://images.metahub.space/poster/medium/tt2297757/img",
+      "description": "Nathan Fielder offers struggling businesses elaborate, terrible advice with total composure. The stunts grow into something revealing, capped by an extraordinary feature-length finale."
+    },
+    {
+      "id": "tt31121364",
+      "type": "series",
+      "name": "Death by Lightning",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt31121364/img",
+      "description": "The unlikely rise of President Garfield runs alongside the delusions of the admirer who shot him. A brisk historical miniseries about a man convinced of his own importance."
+    },
+    {
+      "id": "tt7768848",
+      "type": "series",
+      "name": "Wild Wild Country",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/medium/tt7768848/img",
+      "description": "A guru's followers build a city in rural Oregon and go to war with their neighbors. Every episode of this documentary escalates, and sympathies keep moving."
+    },
+    {
+      "id": "tt10166622",
+      "type": "series",
+      "name": "The Dropout",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/medium/tt10166622/img",
+      "description": "Amanda Seyfried plays Elizabeth Holmes as she builds a company on a machine that doesn't work. A propulsive study of invented identity and collective denial."
+    },
+    {
+      "id": "tt10801534",
+      "type": "series",
+      "name": "How to with John Wilson",
+      "releaseInfo": "2020–2023",
+      "poster": "https://images.metahub.space/poster/medium/tt10801534/img",
+      "description": "Simple tutorials about New York wander into other people's strange private worlds. Funny, curious documentary filmmaking with sudden moments of tenderness."
+    },
+    {
+      "id": "tt7985576",
+      "type": "series",
+      "name": "The Serpent",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/medium/tt7985576/img",
+      "description": "A charming gem dealer preys on travelers in 1970s Asia while a junior diplomat closes in. False identities and near escapes give this true story real momentum."
     }
   ]
 }
