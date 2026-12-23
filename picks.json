@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -189,12 +189,6 @@
   ],
   "deadpan": [
     {
-      "id": "tt8368406",
-      "name": "Vivarium",
-      "year": "2020",
-      "why": "A young couple touring a show home in an endless, identical suburb find they can't leave, and they are handed a baby to raise. A deadpan satire of suburban life that tightens like a trap all the way to a cruel last act."
-    },
-    {
       "id": "tt1197628",
       "name": "Observe and Report",
       "year": "2009",
@@ -247,15 +241,15 @@
       "name": "Killing Them Softly",
       "year": "2012",
       "why": "Two amateurs rob a mob card game, and a weary professional is called in to restore confidence. Murder is treated as bad middle management."
+    },
+    {
+      "id": "tt0057643",
+      "name": "The Executioner",
+      "year": "1963",
+      "why": "An undertaker's assistant takes over his father-in-law's job as state executioner to keep an apartment, praying he'll never have to do it. A Spanish black comedy about saying yes one small step at a time."
     }
   ],
   "deepcuts": [
-    {
-      "id": "tt1360860",
-      "name": "About Elly",
-      "year": "2009",
-      "why": "On a seaside weekend, a young woman disappears, and her friends' small lies to protect themselves turn into something ugly. Farhadi's breakout thriller keeps tightening right to the end."
-    },
     {
       "id": "tt3286052",
       "name": "The Blackcoat's Daughter",
@@ -309,68 +303,74 @@
       "name": "Intacto",
       "year": "2001",
       "why": "Survivors gamble with luck itself in secret, increasingly dangerous contests. An inventive Spanish thriller with a strong puzzle and lethal stakes."
+    },
+    {
+      "id": "tt1964624",
+      "name": "In the House",
+      "year": "2012",
+      "why": "A teacher gets hooked on a student's essays about slipping into a classmate's home and starts steering the story. François Ozon lets fiction bleed into life until it is hard to say what really happened."
     }
   ],
   "doubles": [
     {
-      "id": "tt0383028",
-      "name": "Synecdoche, New York",
-      "year": "2009",
-      "why": "A theater director stages his own life in a warehouse and hires actors to play him, and then actors to play them. Performance swallows reality in a puzzle film that keeps paying off when you think about it afterward."
+      "id": "tt21097228",
+      "name": "A Different Man",
+      "year": "2024",
+      "why": "An actor sheds his facial disfigurement for a new face and identity, then watches a charismatic stranger take the stage role based on his old life. Darkly funny, uneasy and full of doubles."
     },
     {
-      "id": "tt1869716",
-      "name": "The East",
-      "year": "2013",
-      "why": "A private-intelligence operative goes undercover in an eco-anarchist cell, and the role she plays starts to become who she is. A taut infiltration thriller from Brit Marling and Zal Batmanglij."
-    },
-    {
-      "id": "tt1549572",
-      "name": "Another Earth",
-      "year": "2011",
-      "why": "A mirror Earth appears in the sky, with a double of every person on it, just as a young woman tries to make up for a fatal crash. A quiet, haunting sci-fi drama with a final shot that keeps people arguing."
-    },
-    {
-      "id": "tt0390384",
-      "name": "Primer",
-      "year": "2005",
-      "why": "Two engineers build a time machine and end up with doubles of themselves, set against each other. A tightly made puzzle that rewards rewatching."
-    },
-    {
-      "id": "tt0099776",
-      "name": "Europa Europa",
-      "year": "1990",
-      "why": "The true story of a Jewish teenager who survived the Nazi era by posing as an Aryan, eventually inside the Hitler Youth. An impostor drama where one slip means death."
-    },
-    {
-      "id": "tt8649186",
-      "name": "Corpus Christi",
-      "year": "2020",
-      "why": "A young offender let out of juvenile detention passes himself off as a priest in a grieving Polish village, and his performance starts to change the town. Tense, dark and gripping."
-    },
-    {
-      "id": "tt4595882",
-      "name": "Can You Ever Forgive Me?",
+      "id": "tt6763252",
+      "name": "The Captain",
       "year": "2018",
-      "why": "A broke biographer starts forging letters from dead literary celebrities and gets frighteningly good at writing as other people. A dry, sharp true story about fraud as a craft."
+      "why": "In the last weeks of World War II, a German deserter finds a Nazi captain's uniform and puts it on. The role takes over with horrifying speed, and everyone around him plays along."
     },
     {
-      "id": "tt0073580",
-      "name": "The Passenger",
-      "year": "1975",
-      "why": "A burned-out reporter swaps identities with a dead man in a desert hotel and steps into a life that turns out to be dangerous. Antonioni's slow-burn thriller ends on a famous, unforgettable final shot."
+      "id": "tt0337876",
+      "name": "Birth",
+      "year": "2004",
+      "why": "A ten-year-old boy calmly tells a widow he is her dead husband, and she begins to believe him. Jonathan Glazer keeps the dread hushed and precise."
     },
     {
-      "id": "tt2452254",
-      "name": "Clouds of Sils Maria",
+      "id": "tt0234837",
+      "name": "Suzhou River",
+      "year": "2000",
+      "why": "A Shanghai courier comes out of prison convinced that a nightclub mermaid is the girl he lost. A moody, compact mystery about lookalikes and unreliable stories."
+    },
+    {
+      "id": "tt0075675",
+      "name": "The American Friend",
+      "year": "1977",
+      "why": "Tom Ripley nudges a sick picture framer into becoming a hired killer. Wim Wenders turns Patricia Highsmith's novel into a tense story of an ordinary man playing an assassin."
+    },
+    {
+      "id": "tt0265651",
+      "name": "Ripley's Game",
+      "year": "2003",
+      "why": "John Malkovich plays an older, wealthy Ripley who corrupts a neighbor over a petty insult. Cold, elegant and drily funny, with a con man who has perfected his role."
+    },
+    {
+      "id": "tt1270262",
+      "name": "The Devil's Double",
+      "year": "2011",
+      "why": "An Iraqi soldier is forced to become the body double of Saddam Hussein's sadistic son. Dominic Cooper plays both men in a violent thriller based on a disputed real-life account."
+    },
+    {
+      "id": "tt2980592",
+      "name": "The Guest",
       "year": "2014",
-      "why": "An aging actress rehearses a play about an older woman's obsession with a younger one, while running lines with her assistant, until the script and their real relationship blur. A teasing puzzle with a disappearance at its center."
+      "why": "A charming soldier arrives at a grieving family's door claiming to be their dead son's friend. His perfect manners start to look like a performance, and the bodies pile up."
     },
     {
-      "id": "tt0101765",
-      "name": "The Double Life of Véronique",
-      "year": "1991",
-      "why": "Two identical women, one in Poland and one in France, never meet but feel each other's lives. Kieślowski's dreamlike story of doubles, with a puppeteer who turns out to be sinister."
+      "id": "tt0092563",
+      "name": "Angel Heart",
+      "year": "1987",
+      "why": "A shabby private eye is hired to find a missing singer, and everyone he questions ends up dead. A sweaty occult noir about hidden identity, with an ending that recasts the whole film."
+    },
+    {
+      "id": "tt0072962",
+      "name": "F for Fake",
+      "year": "1975",
+      "why": "Orson Welles profiles an art forger and the biographer who turned out to be a hoaxer himself. A playful documentary about fakery that is running a trick of its own."
     }
   ],
   "series": [
