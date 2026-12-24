@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -251,12 +251,6 @@
   ],
   "deepcuts": [
     {
-      "id": "tt3286052",
-      "name": "The Blackcoat's Daughter",
-      "year": "2017",
-      "why": "Two girls are stranded at a snowbound Catholic boarding school over winter break while a third stranger hitchhikes toward them. It's a cold, slow-tightening horror film, and the ending is worth staying for because it rearranges everything that came before."
-    },
-    {
       "id": "tt0279065",
       "name": "Time Out",
       "year": "2001",
@@ -309,6 +303,12 @@
       "name": "In the House",
       "year": "2012",
       "why": "A teacher gets hooked on a student's essays about slipping into a classmate's home and starts steering the story. François Ozon lets fiction bleed into life until it is hard to say what really happened."
+    },
+    {
+      "id": "tt6952960",
+      "name": "The Kindergarten Teacher",
+      "year": "2018",
+      "why": "Maggie Gyllenhaal plays a teacher who decides a five-year-old in her class is a poetic genius only she can protect. Each small, calm overstep is worse than the last, and the final line lands hard."
     }
   ],
   "doubles": [

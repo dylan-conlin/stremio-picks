@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt3286052",
-      "type": "movie",
-      "name": "The Blackcoat's Daughter",
-      "releaseInfo": "2017",
-      "poster": "https://images.metahub.space/poster/medium/tt3286052/img",
-      "description": "Two girls are stranded at a snowbound Catholic boarding school over winter break while a third stranger hitchhikes toward them. It's a cold, slow-tightening horror film, and the ending is worth staying for because it rearranges everything that came before."
-    },
-    {
       "id": "tt0279065",
       "type": "movie",
       "name": "Time Out",
@@ -79,6 +71,14 @@
       "releaseInfo": "2012",
       "poster": "https://images.metahub.space/poster/medium/tt1964624/img",
       "description": "A teacher gets hooked on a student's essays about slipping into a classmate's home and starts steering the story. François Ozon lets fiction bleed into life until it is hard to say what really happened."
+    },
+    {
+      "id": "tt6952960",
+      "type": "movie",
+      "name": "The Kindergarten Teacher",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/medium/tt6952960/img",
+      "description": "Maggie Gyllenhaal plays a teacher who decides a five-year-old in her class is a poetic genius only she can protect. Each small, calm overstep is worse than the last, and the final line lands hard."
     }
   ]
 }
