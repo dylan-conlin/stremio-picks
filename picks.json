@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -65,12 +65,6 @@
   ],
   "new": [
     {
-      "id": "tt34374553",
-      "name": "Victorian Psycho",
-      "year": "2026",
-      "why": "In 1858 a strange young governess arrives at a remote gothic manor, and soon the staff start vanishing one by one. A wicked, controlled horror-thriller that lets the audience in on the killer's calm while the household slowly catches on."
-    },
-    {
       "id": "tt1527793",
       "name": "No Other Choice",
       "year": "2026",
@@ -123,15 +117,15 @@
       "name": "I'm Chevy Chase and You're Not",
       "year": "2026",
       "why": "A documentary portrait of a comedy star whose talent and reputation have always been in conflict. Its interest lies in the gap between the public persona and the person."
+    },
+    {
+      "id": "tt31378509",
+      "name": "Dune: Part Three",
+      "year": "2026",
+      "why": "Paul Atreides is emperor, and a holy war is raging in his name while plots close in around him. A dark, large-scale story about a man trapped inside his own myth."
     }
   ],
   "dread": [
-    {
-      "id": "tt5362988",
-      "name": "Wind River",
-      "year": "2017",
-      "why": "A tracker and an FBI agent investigate a young woman's death on a frozen Wyoming reservation. It's a slow burn that tightens into one devastating, very controlled outburst of violence."
-    },
     {
       "id": "tt1437358",
       "name": "Sleep Tight",
@@ -185,6 +179,12 @@
       "name": "Resurrection",
       "year": "2022",
       "why": "Rebecca Hall plays an executive whose controlled life cracks when a man from her past returns. Mounting psychological terror with an audacious ending to argue over."
+    },
+    {
+      "id": "tt0765443",
+      "name": "Eastern Promises",
+      "year": "2007",
+      "why": "A London midwife's search for a dead girl's family leads her to the Russian mob and its watchful driver. David Cronenberg keeps it cold and exact, with sudden violence and a man whose real allegiance stays hard to read."
     }
   ],
   "deadpan": [
@@ -375,12 +375,6 @@
   ],
   "series": [
     {
-      "id": "tt32132630",
-      "name": "Down Cemetery Road",
-      "year": "2025–",
-      "why": "After an explosion, a woman searches obsessively for a missing neighbor girl and, with a sardonic PI, uncovers a conspiracy where the supposedly dead are alive. A twisty thriller from the author of Slow Horses with strong cliffhangers."
-    },
-    {
       "id": "tt4301160",
       "name": "Black Bird",
       "year": "2022",
@@ -421,6 +415,12 @@
       "name": "The Serpent",
       "year": "2021",
       "why": "A charming gem dealer preys on travelers in 1970s Asia while a junior diplomat closes in. False identities and near escapes give this true story real momentum."
+    },
+    {
+      "id": "tt11823076",
+      "name": "Tiger King",
+      "year": "2020–2021",
+      "why": "A flamboyant big-cat zoo owner's feud with an animal rights activist spirals into a murder-for-hire case. A documentary full of people starring in their own legends, stranger with every episode."
     }
   ]
 }

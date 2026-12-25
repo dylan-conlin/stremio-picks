@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt34374553",
-      "type": "movie",
-      "name": "Victorian Psycho",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt34374553/img",
-      "description": "In 1858 a strange young governess arrives at a remote gothic manor, and soon the staff start vanishing one by one. A wicked, controlled horror-thriller that lets the audience in on the killer's calm while the household slowly catches on."
-    },
-    {
       "id": "tt1527793",
       "type": "movie",
       "name": "No Other Choice",
@@ -79,6 +71,14 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt36956674/img",
       "description": "A documentary portrait of a comedy star whose talent and reputation have always been in conflict. Its interest lies in the gap between the public persona and the person."
+    },
+    {
+      "id": "tt31378509",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
+      "description": "Paul Atreides is emperor, and a holy war is raging in his name while plots close in around him. A dark, large-scale story about a man trapped inside his own myth."
     }
   ]
 }
