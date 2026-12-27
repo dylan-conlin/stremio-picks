@@ -1,6 +1,6 @@
 {
   "id": "com.dylanconlin.picks",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "name": "Dylan's Picks",
   "description": "Movies and series picked for Dylan from his Stremio history, refreshed daily.",
   "resources": [
@@ -43,6 +43,16 @@
       "type": "movie",
       "id": "dylan-doubles",
       "name": "Doubles & Impostors"
+    },
+    {
+      "type": "movie",
+      "id": "dylan-crime",
+      "name": "True Crime"
+    },
+    {
+      "type": "series",
+      "id": "dylan-crime",
+      "name": "True Crime"
     },
     {
       "type": "series",

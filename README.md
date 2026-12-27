@@ -4,7 +4,7 @@ A static Stremio add-on that shows a "Picks for Dylan" row. Each pick uses its I
 Torrentio still adds Real-Debrid (RD+) streams.
 
 - `rows.py`: the rows (Picks for Dylan, New for Dylan, Controlled Dread, Dark & Deadpan, Deep Cuts,
-  series), each with a size and a brief for the picker. Edit it to add, drop or reorder rows.
+  Doubles & Impostors, True Crime movies, True Crime series and general series), each with a size and a brief for the picker. Edit it to add, drop or reorder rows.
 - `picks.json`: the current picks, one key per row, each with a reason.
 - `refresh_picks.py`: rebuilds the rows daily at 5:00 (`com.dylanconlin.picks-refresh.plist`).
   It reads Stremio watch history (finished = liked, stopped under 15% = not for Dylan), drops

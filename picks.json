@@ -373,6 +373,58 @@
       "why": "Orson Welles profiles an art forger and the biographer who turned out to be a hoaxer himself. A playful documentary about fakery that is running a trick of its own."
     }
   ],
+  "crime_movies": [
+    {
+      "id": "tt36856538",
+      "name": "Trainwreck: P.I. Moms",
+      "year": "2025",
+      "why": "A reality show about private investigators who double as suburban moms gets tangled up in a drug scandal. Available on Netflix."
+    },
+    {
+      "id": "tt37674426",
+      "name": "Unknown Number: The High School Catfish",
+      "year": "2025",
+      "why": "A teenager and her boyfriend start getting vicious anonymous texts. The hunt for the sender turns their small town inside out."
+    },
+    {
+      "id": "tt17660740",
+      "name": "The Pez Outlaw",
+      "year": "2022",
+      "why": "A Michigan collector builds a gray market in rare candy dispensers and makes an enemy of the people who manufacture them."
+    },
+    {
+      "id": "tt15479902",
+      "name": "Trust No One: The Hunt for the Crypto King",
+      "year": "2022",
+      "why": "A crypto exchange founder dies, customers lose access to their money and a group of amateur detectives starts questioning everything."
+    }
+  ],
+  "crime_series": [
+    {
+      "id": "tt34682275",
+      "name": "The Kings of Tupelo: A Southern Crime Saga",
+      "year": "2024",
+      "why": "An Elvis impersonator and a karate instructor get into a feud that somehow becomes a presidential assassination case."
+    },
+    {
+      "id": "tt28498129",
+      "name": "Telemarketers",
+      "year": "2023",
+      "why": "Two former call center employees take their old office footage on the road to investigate the charity fundraising business."
+    },
+    {
+      "id": "tt33022767",
+      "name": "Scamanda",
+      "year": "2025",
+      "why": "A mother blogs about her cancer treatment and draws a devoted following. An anonymous tip sends a reporter digging through the story."
+    },
+    {
+      "id": "tt22797582",
+      "name": "American Nightmare",
+      "year": "2024",
+      "why": "After a couple reports a home invasion and kidnapping, police turn their suspicions on the couple themselves."
+    }
+  ],
   "series": [
     {
       "id": "tt4301160",

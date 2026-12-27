@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "id": "tt36856538",
+      "type": "movie",
+      "name": "Trainwreck: P.I. Moms",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt36856538/img",
+      "description": "A reality show about private investigators who double as suburban moms gets tangled up in a drug scandal. Available on Netflix."
+    },
+    {
+      "id": "tt37674426",
+      "type": "movie",
+      "name": "Unknown Number: The High School Catfish",
+      "releaseInfo": "2025",
+      "poster": "https://images.metahub.space/poster/medium/tt37674426/img",
+      "description": "A teenager and her boyfriend start getting vicious anonymous texts. The hunt for the sender turns their small town inside out."
+    },
+    {
+      "id": "tt17660740",
+      "type": "movie",
+      "name": "The Pez Outlaw",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/medium/tt17660740/img",
+      "description": "A Michigan collector builds a gray market in rare candy dispensers and makes an enemy of the people who manufacture them."
+    },
+    {
+      "id": "tt15479902",
+      "type": "movie",
+      "name": "Trust No One: The Hunt for the Crypto King",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/medium/tt15479902/img",
+      "description": "A crypto exchange founder dies, customers lose access to their money and a group of amateur detectives starts questioning everything."
+    }
+  ]
+}

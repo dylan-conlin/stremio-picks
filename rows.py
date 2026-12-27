@@ -23,6 +23,12 @@ ROWS = [
      "brief": "Doppelgangers, identical twins, impostors, stolen or swapped identities, and actors or "
               "con artists playing a role in real life. Any year or country, thriller or dark drama "
               "first. Strong candidates: Holy Motors (2012), The Double (2013), Persona (1966)."},
+    {"key": "crime_movies", "type": "movie", "catalog": "dylan-crime", "name": "True Crime", "size": 4,
+     "brief": "Standalone true-crime documentaries with an immediate hook and surprising turns. "
+              "Favor scams, catfishing, outrageous heists and bizarre feuds. No scripted films."},
+    {"key": "crime_series", "type": "series", "catalog": "dylan-crime", "name": "True Crime", "size": 4,
+     "brief": "Bingeable true-crime docuseries, preferably 2-6 episodes. Look for eccentric characters, "
+              "audacious cons, scandals and mysteries that escalate quickly. No scripted dramas."},
     {"key": "series", "type": "series", "catalog": "dylan-picks", "name": "Picks for Dylan", "size": 8,
      "brief": "Series he'll want to binge: same taste, with momentum from episode to episode."},
 ]
