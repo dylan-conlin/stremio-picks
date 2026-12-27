@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -101,12 +101,6 @@
       "why": "A struggling actor writes a boxing script and refuses to sell it unless he can star. The making-of story turns on self-belief that looks delusional until it isn't."
     },
     {
-      "id": "tt10794054",
-      "name": "The Weight",
-      "year": "2020",
-      "why": "A Depression-era father joins a dangerous job smuggling gold through a hundred miles of wilderness. Physical, high-stakes suspense with desperation behind every choice."
-    },
-    {
       "id": "tt37803364",
       "name": "Possible Love",
       "year": "2026",
@@ -119,10 +113,16 @@
       "why": "A documentary portrait of a comedy star whose talent and reputation have always been in conflict. Its interest lies in the gap between the public persona and the person."
     },
     {
-      "id": "tt31378509",
-      "name": "Dune: Part Three",
+      "id": "tt36834010",
+      "name": "Gail Daughtry and the Celebrity Sex Pass",
       "year": "2026",
-      "why": "Paul Atreides is emperor, and a holy war is raging in his name while plots close in around him. A dark, large-scale story about a man trapped inside his own myth."
+      "why": "After her fiancé actually uses his celebrity pass, a Midwestern bride heads to Hollywood to even the score. An absurd comedy built on a very recognizable relationship joke."
+    },
+    {
+      "id": "tt18270542",
+      "name": "Ray Gunn",
+      "year": "2026",
+      "why": "A private eye in a gigantic retro-future city is pulled into a case of murder, aliens and a multimedia star. Animated noir that pairs a mystery with color and spectacle."
     }
   ],
   "dread": [
@@ -137,12 +137,6 @@
       "name": "Fair Play",
       "year": "2023",
       "why": "A promotion poisons a secret engagement at a cutthroat hedge fund. The relationship tightens into psychological warfare and a fierce last scene."
-    },
-    {
-      "id": "tt7347846",
-      "name": "The Lodge",
-      "year": "2020",
-      "why": "Two children are snowed in at Christmas with their father's new partner, the survivor of a cult. Cold, controlled horror about cruelty with terrible consequences."
     },
     {
       "id": "tt12004038",
@@ -185,6 +179,12 @@
       "name": "Eastern Promises",
       "year": "2007",
       "why": "A London midwife's search for a dead girl's family leads her to the Russian mob and its watchful driver. David Cronenberg keeps it cold and exact, with sudden violence and a man whose real allegiance stays hard to read."
+    },
+    {
+      "id": "tt0470752",
+      "name": "Ex Machina",
+      "year": "2015",
+      "why": "A young programmer is invited to a reclusive tech boss's remote home to test a humanlike machine. A cool, tightly controlled game of manipulation with a chilling payoff."
     }
   ],
   "deadpan": [
@@ -387,25 +387,19 @@
       "why": "A teenager and her boyfriend start getting vicious anonymous texts. The hunt for the sender turns their small town inside out."
     },
     {
-      "id": "tt17660740",
-      "name": "The Pez Outlaw",
-      "year": "2022",
-      "why": "A Michigan collector builds a gray market in rare candy dispensers and makes an enemy of the people who manufacture them."
-    },
-    {
       "id": "tt15479902",
       "name": "Trust No One: The Hunt for the Crypto King",
       "year": "2022",
       "why": "A crypto exchange founder dies, customers lose access to their money and a group of amateur detectives starts questioning everything."
+    },
+    {
+      "id": "tt6333060",
+      "name": "Icarus",
+      "year": "2017",
+      "why": "A filmmaker's experiment with doping leads him to the scientist at the center of a vast Russian sports scandal. What starts as a stunt becomes a real-life thriller."
     }
   ],
   "crime_series": [
-    {
-      "id": "tt34682275",
-      "name": "The Kings of Tupelo: A Southern Crime Saga",
-      "year": "2024",
-      "why": "An Elvis impersonator and a karate instructor get into a feud that somehow becomes a presidential assassination case."
-    },
     {
       "id": "tt28498129",
       "name": "Telemarketers",
@@ -423,6 +417,12 @@
       "name": "American Nightmare",
       "year": "2024",
       "why": "After a couple reports a home invasion and kidnapping, police turn their suspicions on the couple themselves."
+    },
+    {
+      "id": "tt5275892",
+      "name": "O.J.: Made in America",
+      "year": "2016–2016",
+      "why": "Five parts follow a football star's fame, murder trial and later downfall. A gripping portrait of celebrity, race and a carefully built public image coming apart."
     }
   ],
   "series": [

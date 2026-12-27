@@ -49,14 +49,6 @@
       "description": "A struggling actor writes a boxing script and refuses to sell it unless he can star. The making-of story turns on self-belief that looks delusional until it isn't."
     },
     {
-      "id": "tt10794054",
-      "type": "movie",
-      "name": "The Weight",
-      "releaseInfo": "2020",
-      "poster": "https://images.metahub.space/poster/medium/tt10794054/img",
-      "description": "A Depression-era father joins a dangerous job smuggling gold through a hundred miles of wilderness. Physical, high-stakes suspense with desperation behind every choice."
-    },
-    {
       "id": "tt37803364",
       "type": "movie",
       "name": "Possible Love",
@@ -73,12 +65,20 @@
       "description": "A documentary portrait of a comedy star whose talent and reputation have always been in conflict. Its interest lies in the gap between the public persona and the person."
     },
     {
-      "id": "tt31378509",
+      "id": "tt36834010",
       "type": "movie",
-      "name": "Dune: Part Three",
+      "name": "Gail Daughtry and the Celebrity Sex Pass",
       "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-      "description": "Paul Atreides is emperor, and a holy war is raging in his name while plots close in around him. A dark, large-scale story about a man trapped inside his own myth."
+      "poster": "https://images.metahub.space/poster/medium/tt36834010/img",
+      "description": "After her fiancé actually uses his celebrity pass, a Midwestern bride heads to Hollywood to even the score. An absurd comedy built on a very recognizable relationship joke."
+    },
+    {
+      "id": "tt18270542",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+      "description": "A private eye in a gigantic retro-future city is pulled into a case of murder, aliens and a multimedia star. Animated noir that pairs a mystery with color and spectacle."
     }
   ]
 }

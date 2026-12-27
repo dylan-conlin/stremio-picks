@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt34682275",
-      "type": "series",
-      "name": "The Kings of Tupelo: A Southern Crime Saga",
-      "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/medium/tt34682275/img",
-      "description": "An Elvis impersonator and a karate instructor get into a feud that somehow becomes a presidential assassination case."
-    },
-    {
       "id": "tt28498129",
       "type": "series",
       "name": "Telemarketers",
@@ -31,6 +23,14 @@
       "releaseInfo": "2024",
       "poster": "https://images.metahub.space/poster/medium/tt22797582/img",
       "description": "After a couple reports a home invasion and kidnapping, police turn their suspicions on the couple themselves."
+    },
+    {
+      "id": "tt5275892",
+      "type": "series",
+      "name": "O.J.: Made in America",
+      "releaseInfo": "2016–2016",
+      "poster": "https://images.metahub.space/poster/medium/tt5275892/img",
+      "description": "Five parts follow a football star's fame, murder trial and later downfall. A gripping portrait of celebrity, race and a carefully built public image coming apart."
     }
   ]
 }

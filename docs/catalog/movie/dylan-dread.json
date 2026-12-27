@@ -17,14 +17,6 @@
       "description": "A promotion poisons a secret engagement at a cutthroat hedge fund. The relationship tightens into psychological warfare and a fierce last scene."
     },
     {
-      "id": "tt7347846",
-      "type": "movie",
-      "name": "The Lodge",
-      "releaseInfo": "2020",
-      "poster": "https://images.metahub.space/poster/medium/tt7347846/img",
-      "description": "Two children are snowed in at Christmas with their father's new partner, the survivor of a cult. Cold, controlled horror about cruelty with terrible consequences."
-    },
-    {
       "id": "tt12004038",
       "type": "movie",
       "name": "Watcher",
@@ -79,6 +71,14 @@
       "releaseInfo": "2007",
       "poster": "https://images.metahub.space/poster/medium/tt0765443/img",
       "description": "A London midwife's search for a dead girl's family leads her to the Russian mob and its watchful driver. David Cronenberg keeps it cold and exact, with sudden violence and a man whose real allegiance stays hard to read."
+    },
+    {
+      "id": "tt0470752",
+      "type": "movie",
+      "name": "Ex Machina",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/medium/tt0470752/img",
+      "description": "A young programmer is invited to a reclusive tech boss's remote home to test a humanlike machine. A cool, tightly controlled game of manipulation with a chilling payoff."
     }
   ]
 }

@@ -17,20 +17,20 @@
       "description": "A teenager and her boyfriend start getting vicious anonymous texts. The hunt for the sender turns their small town inside out."
     },
     {
-      "id": "tt17660740",
-      "type": "movie",
-      "name": "The Pez Outlaw",
-      "releaseInfo": "2022",
-      "poster": "https://images.metahub.space/poster/medium/tt17660740/img",
-      "description": "A Michigan collector builds a gray market in rare candy dispensers and makes an enemy of the people who manufacture them."
-    },
-    {
       "id": "tt15479902",
       "type": "movie",
       "name": "Trust No One: The Hunt for the Crypto King",
       "releaseInfo": "2022",
       "poster": "https://images.metahub.space/poster/medium/tt15479902/img",
       "description": "A crypto exchange founder dies, customers lose access to their money and a group of amateur detectives starts questioning everything."
+    },
+    {
+      "id": "tt6333060",
+      "type": "movie",
+      "name": "Icarus",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/medium/tt6333060/img",
+      "description": "A filmmaker's experiment with doping leads him to the scientist at the center of a vast Russian sports scandal. What starts as a stunt becomes a real-life thriller."
     }
   ]
 }
