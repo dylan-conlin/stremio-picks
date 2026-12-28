@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt4301160",
-      "type": "series",
-      "name": "Black Bird",
-      "releaseInfo": "2022",
-      "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
-      "description": "A charming convicted drug dealer is offered freedom if he can befriend a suspected serial killer in a maximum-security prison and get him to confess. Taron Egerton and Paul Walter Hauser make it a tense true story about playing a role to survive, and the dread builds steadily across six episodes."
-    },
-    {
       "id": "tt2297757",
       "type": "series",
       "name": "Nathan for You",
@@ -63,6 +55,14 @@
       "releaseInfo": "2020–2021",
       "poster": "https://images.metahub.space/poster/medium/tt11823076/img",
       "description": "A flamboyant big-cat zoo owner's feud with an animal rights activist spirals into a murder-for-hire case. A documentary full of people starring in their own legends, stranger with every episode."
+    },
+    {
+      "id": "tt15469618",
+      "type": "series",
+      "name": "Bad Sisters",
+      "releaseInfo": "2022–",
+      "poster": "https://images.metahub.space/poster/medium/tt15469618/img",
+      "description": "Four sisters decide their fifth sister's monstrous husband has to die, and keep failing to kill him. The story runs between the botched attempts and the insurance investigation, so each episode adds another piece."
     }
   ]
 }

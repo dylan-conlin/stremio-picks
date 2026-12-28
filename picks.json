@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "note": "Built by refresh_picks.py from Stremio history and taste.org. Rows: rows.py.",
   "picks": [
     {
@@ -163,12 +163,6 @@
       "why": "A blind medium brings a wooden figure to the house where her twin was murdered. Meticulous scares serve a satisfying revenge story."
     },
     {
-      "id": "tt5112578",
-      "name": "Super Dark Times",
-      "year": "2017",
-      "why": "An accident among teenage friends turns into a secret none of them can handle. Natural performances make the slide into paranoia painfully believable."
-    },
-    {
       "id": "tt11540726",
       "name": "Resurrection",
       "year": "2022",
@@ -185,15 +179,15 @@
       "name": "Ex Machina",
       "year": "2015",
       "why": "A young programmer is invited to a reclusive tech boss's remote home to test a humanlike machine. A cool, tightly controlled game of manipulation with a chilling payoff."
+    },
+    {
+      "id": "tt22375054",
+      "name": "Strange Darling",
+      "year": "2024",
+      "why": "A one-night stand turns into a desperate chase, told in six chapters deliberately shuffled out of order. Each jump changes who seems dangerous, and it tightens right to its final shot."
     }
   ],
   "deadpan": [
-    {
-      "id": "tt1197628",
-      "name": "Observe and Report",
-      "year": "2009",
-      "why": "Seth Rogen plays a bipolar mall security guard who is sure he's a born hero and treats a flasher case as his calling. It's an abrasive, surprisingly dark comedy about the gap between a man's confidence and the reality around him."
-    },
     {
       "id": "tt1859446",
       "name": "Alps",
@@ -247,6 +241,12 @@
       "name": "The Executioner",
       "year": "1963",
       "why": "An undertaker's assistant takes over his father-in-law's job as state executioner to keep an apartment, praying he'll never have to do it. A Spanish black comedy about saying yes one small step at a time."
+    },
+    {
+      "id": "tt0469754",
+      "name": "The Boss of It All",
+      "year": "2006",
+      "why": "A company owner who has always blamed an imaginary boss hires a pretentious actor to play him. Lars von Trier turns the impostor's commitment to his role into bone-dry office comedy."
     }
   ],
   "deepcuts": [
@@ -427,12 +427,6 @@
   ],
   "series": [
     {
-      "id": "tt4301160",
-      "name": "Black Bird",
-      "year": "2022",
-      "why": "A charming convicted drug dealer is offered freedom if he can befriend a suspected serial killer in a maximum-security prison and get him to confess. Taron Egerton and Paul Walter Hauser make it a tense true story about playing a role to survive, and the dread builds steadily across six episodes."
-    },
-    {
       "id": "tt2297757",
       "name": "Nathan for You",
       "year": "2013–2017",
@@ -473,6 +467,12 @@
       "name": "Tiger King",
       "year": "2020–2021",
       "why": "A flamboyant big-cat zoo owner's feud with an animal rights activist spirals into a murder-for-hire case. A documentary full of people starring in their own legends, stranger with every episode."
+    },
+    {
+      "id": "tt15469618",
+      "name": "Bad Sisters",
+      "year": "2022–",
+      "why": "Four sisters decide their fifth sister's monstrous husband has to die, and keep failing to kill him. The story runs between the botched attempts and the insurance investigation, so each episode adds another piece."
     }
   ]
 }

@@ -49,14 +49,6 @@
       "description": "A blind medium brings a wooden figure to the house where her twin was murdered. Meticulous scares serve a satisfying revenge story."
     },
     {
-      "id": "tt5112578",
-      "type": "movie",
-      "name": "Super Dark Times",
-      "releaseInfo": "2017",
-      "poster": "https://images.metahub.space/poster/medium/tt5112578/img",
-      "description": "An accident among teenage friends turns into a secret none of them can handle. Natural performances make the slide into paranoia painfully believable."
-    },
-    {
       "id": "tt11540726",
       "type": "movie",
       "name": "Resurrection",
@@ -79,6 +71,14 @@
       "releaseInfo": "2015",
       "poster": "https://images.metahub.space/poster/medium/tt0470752/img",
       "description": "A young programmer is invited to a reclusive tech boss's remote home to test a humanlike machine. A cool, tightly controlled game of manipulation with a chilling payoff."
+    },
+    {
+      "id": "tt22375054",
+      "type": "movie",
+      "name": "Strange Darling",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/medium/tt22375054/img",
+      "description": "A one-night stand turns into a desperate chase, told in six chapters deliberately shuffled out of order. Each jump changes who seems dangerous, and it tightens right to its final shot."
     }
   ]
 }
