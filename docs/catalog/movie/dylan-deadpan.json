@@ -1,70 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1859446",
-      "type": "movie",
-      "name": "Alps",
-      "releaseInfo": "2011",
-      "poster": "https://images.metahub.space/poster/medium/tt1859446/img",
-      "description": "A small company hires itself out to impersonate the dead for grieving families. A chilly, bizarre story about role-playing that overtakes real life."
-    },
-    {
-      "id": "tt0113613",
-      "type": "movie",
-      "name": "The Last Supper",
-      "releaseInfo": "1996",
-      "poster": "https://images.metahub.space/poster/medium/tt0113613/img",
-      "description": "Polite graduate students begin poisoning dinner guests whose opinions they find dangerous. Murder becomes a house routine, complete with a tidy justification."
-    },
-    {
-      "id": "tt1954315",
-      "type": "movie",
-      "name": "Borgman",
-      "releaseInfo": "2013",
-      "poster": "https://images.metahub.space/poster/medium/tt1954315/img",
-      "description": "A vagrant talks his way into a wealthy household and calmly takes it apart. Sinister, unexplained and funny in the coldest way."
-    },
-    {
-      "id": "tt5083738",
-      "type": "movie",
-      "name": "The Favourite",
-      "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/medium/tt5083738/img",
-      "description": "Two cousins compete for influence over a fragile queen. Exquisite manners, vicious tactics and a final image that stings."
-    },
-    {
-      "id": "tt0088680",
-      "type": "movie",
-      "name": "After Hours",
-      "releaseInfo": "1985",
-      "poster": "https://images.metahub.space/poster/medium/tt0088680/img",
-      "description": "An office worker's late-night date turns into a series of escalating disasters in SoHo. Martin Scorsese gives comic bad luck the urgency of a nightmare."
-    },
-    {
-      "id": "tt3877674",
-      "type": "movie",
-      "name": "Men & Chicken",
-      "releaseInfo": "2015",
-      "poster": "https://images.metahub.space/poster/medium/tt3877674/img",
-      "description": "Two brothers seek their biological father and find a grotesque family on a remote island. Mads Mikkelsen plays the deranged material with total seriousness."
-    },
-    {
-      "id": "tt23561236",
-      "type": "movie",
-      "name": "American Fiction",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/medium/tt23561236/img",
-      "description": "A frustrated novelist writes an outrageous parody under a fake identity and watches it become a hit. A sharp impostor comedy about having to keep up the act."
-    },
-    {
-      "id": "tt1764234",
-      "type": "movie",
-      "name": "Killing Them Softly",
-      "releaseInfo": "2012",
-      "poster": "https://images.metahub.space/poster/medium/tt1764234/img",
-      "description": "Two amateurs rob a mob card game, and a weary professional is called in to restore confidence. Murder is treated as bad middle management."
-    },
-    {
       "id": "tt0057643",
       "type": "movie",
       "name": "The Executioner",
@@ -79,6 +15,70 @@
       "releaseInfo": "2006",
       "poster": "https://images.metahub.space/poster/medium/tt0469754/img",
       "description": "A company owner who has always blamed an imaginary boss hires a pretentious actor to play him. Lars von Trier turns the impostor's commitment to his role into bone-dry office comedy."
+    },
+    {
+      "id": "tt1045772",
+      "type": "movie",
+      "name": "I Love You Phillip Morris",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1045772/img",
+      "description": "A con man keeps inventing careers and escaping prison for the man he loves. An outrageous true story of an impostor who never stops performing."
+    },
+    {
+      "id": "tt0078841",
+      "type": "movie",
+      "name": "Being There",
+      "releaseInfo": "1980",
+      "poster": "https://images.metahub.space/poster/medium/tt0078841/img",
+      "description": "A simple gardener who knows only television is mistaken for a political sage. Peter Sellers never winks, and nobody ever corrects the error."
+    },
+    {
+      "id": "tt0115906",
+      "type": "movie",
+      "name": "Citizen Ruth",
+      "releaseInfo": "1996",
+      "poster": "https://images.metahub.space/poster/medium/tt0115906/img",
+      "description": "A pregnant addict becomes a prize for both sides of the abortion fight. Alexander Payne's fearless satire watches good causes behave terribly."
+    },
+    {
+      "id": "tt8143990",
+      "type": "movie",
+      "name": "Kajillionaire",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/medium/tt8143990/img",
+      "description": "A family of small-time grifters treats its daughter as a business partner. Bone-dry, odd and finally touching."
+    },
+    {
+      "id": "tt0427944",
+      "type": "movie",
+      "name": "Thank You for Smoking",
+      "releaseInfo": "2006",
+      "poster": "https://images.metahub.space/poster/medium/tt0427944/img",
+      "description": "A tobacco lobbyist explains his job to his young son with total ease. A quick, polished satire about talking your way around anything."
+    },
+    {
+      "id": "tt0078913",
+      "type": "movie",
+      "name": "Buffet Froid",
+      "releaseInfo": "1979",
+      "poster": "https://images.metahub.space/poster/medium/tt0078913/img",
+      "description": "An unemployed man, a police inspector and a murderer drift through killings as if nothing much were happening. French absurdism at its coldest and driest."
+    },
+    {
+      "id": "tt0061781",
+      "type": "movie",
+      "name": "The Firemen's Ball",
+      "releaseInfo": "1967",
+      "poster": "https://images.metahub.space/poster/medium/tt0061781/img",
+      "description": "A volunteer fire brigade throws a party and everyone quietly steals the raffle prizes. A short, devastating Czech comedy of petty complicity."
+    },
+    {
+      "id": "tt0399295",
+      "type": "movie",
+      "name": "Lord of War",
+      "releaseInfo": "2005",
+      "poster": "https://images.metahub.space/poster/medium/tt0399295/img",
+      "description": "An arms dealer narrates his rise with a salesman's good cheer. Slick and funny until the cost becomes impossible to ignore."
     }
   ]
 }

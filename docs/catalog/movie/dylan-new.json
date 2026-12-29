@@ -1,70 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1527793",
-      "type": "movie",
-      "name": "No Other Choice",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt1527793/img",
-      "description": "Park Chan-wook follows a laid-off paper expert who decides to eliminate the competition for his next job. Precise, brutal comedy about a family man talking himself into murder."
-    },
-    {
-      "id": "tt32298494",
-      "type": "movie",
-      "name": "Late Fame",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32298494/img",
-      "description": "A forgotten New York poet is rediscovered by a group of young admirers. A wry look at flattery, artistic poses and the appeal of a better version of yourself."
-    },
-    {
-      "id": "tt32141377",
-      "type": "movie",
-      "name": "28 Years Later: The Bone Temple",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt32141377/img",
-      "description": "Survivors fall into the hands of a grinning cult leader while a doctor tests what is left of the infected. Savage, strange horror in which people are the worst threat."
-    },
-    {
-      "id": "tt36482679",
-      "type": "movie",
-      "name": "The Only Living Pickpocket in New York",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
-      "description": "A veteran thief lifts the wrong item and has to chase it across the city. A compact crime story with a clear objective and rising trouble."
-    },
-    {
-      "id": "tt38058097",
-      "type": "movie",
-      "name": "Club Kid",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
-      "description": "A hard-partying promoter meets the ten-year-old son he never knew he had. Nightlife comedy about a man whose self-image abruptly stops working."
-    },
-    {
-      "id": "tt11995650",
-      "type": "movie",
-      "name": "I Play Rocky",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
-      "description": "A struggling actor writes a boxing script and refuses to sell it unless he can star. The making-of story turns on self-belief that looks delusional until it isn't."
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "Possible Love",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt37803364/img",
-      "description": "Chance encounters entangle four people and strain the relationships they already have. Lee Chang-dong brings patience and quiet unease to emotional fault lines."
-    },
-    {
-      "id": "tt36956674",
-      "type": "movie",
-      "name": "I'm Chevy Chase and You're Not",
-      "releaseInfo": "2026",
-      "poster": "https://images.metahub.space/poster/medium/tt36956674/img",
-      "description": "A documentary portrait of a comedy star whose talent and reputation have always been in conflict. Its interest lies in the gap between the public persona and the person."
-    },
-    {
       "id": "tt36834010",
       "type": "movie",
       "name": "Gail Daughtry and the Celebrity Sex Pass",
@@ -79,6 +15,70 @@
       "releaseInfo": "2026",
       "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
       "description": "A private eye in a gigantic retro-future city is pulled into a case of murder, aliens and a multimedia star. Animated noir that pairs a mystery with color and spectacle."
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+      "description": "The most powerful man in the world tries to prove he is humanity's savior from a disaster he caused. A dark comedy about catastrophic self-belief."
+    },
+    {
+      "id": "tt35514120",
+      "type": "movie",
+      "name": "Werwulf",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt35514120/img",
+      "description": "Something stalks the fog of medieval Britain as village folklore turns real. Period horror built on superstition and dread."
+    },
+    {
+      "id": "tt1756855",
+      "type": "movie",
+      "name": "Coyote vs. Acme",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt1756855/img",
+      "description": "Wile E. Coyote hires a personal injury lawyer and sues the company behind all those faulty gadgets. A silly idea played as an underdog courtroom story."
+    },
+    {
+      "id": "tt6262770",
+      "type": "movie",
+      "name": "Tenzing",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt6262770/img",
+      "description": "The story of Tenzing Norgay, who reached the summit of Everest with Edmund Hillary. A mountain epic with a person at its center."
+    },
+    {
+      "id": "tt28014327",
+      "type": "movie",
+      "name": "Mayday",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt28014327/img",
+      "description": "An American pilot crash-lands in Soviet territory and has to survive the wilderness while evading capture. A brisk Cold War adventure with a sense of humor."
+    },
+    {
+      "id": "tt35511966",
+      "type": "movie",
+      "name": "La bola negra",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
+      "description": "Three gay lives in different eras are linked by desire, pain and inheritance. An ambitious Spanish drama whose connections emerge gradually."
+    },
+    {
+      "id": "tt15095848",
+      "type": "movie",
+      "name": "Being Heumann",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt15095848/img",
+      "description": "Judy Heumann leads a 28-day occupation of a San Francisco federal building in 1977. A true standoff story driven by stubborn, vivid people."
+    },
+    {
+      "id": "tt36415529",
+      "type": "movie",
+      "name": "Behemoth!",
+      "releaseInfo": "2026",
+      "poster": "https://images.metahub.space/poster/medium/tt36415529/img",
+      "description": "A musician from a musical family returns to Los Angeles and the world of film scoring. A personal drama about the people behind the sound of movies."
     }
   ]
 }

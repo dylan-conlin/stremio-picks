@@ -1,54 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt2297757",
-      "type": "series",
-      "name": "Nathan for You",
-      "releaseInfo": "2013–2017",
-      "poster": "https://images.metahub.space/poster/medium/tt2297757/img",
-      "description": "Nathan Fielder offers struggling businesses elaborate, terrible advice with total composure. The stunts grow into something revealing, capped by an extraordinary feature-length finale."
-    },
-    {
-      "id": "tt31121364",
-      "type": "series",
-      "name": "Death by Lightning",
-      "releaseInfo": "2025",
-      "poster": "https://images.metahub.space/poster/medium/tt31121364/img",
-      "description": "The unlikely rise of President Garfield runs alongside the delusions of the admirer who shot him. A brisk historical miniseries about a man convinced of his own importance."
-    },
-    {
-      "id": "tt7768848",
-      "type": "series",
-      "name": "Wild Wild Country",
-      "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/medium/tt7768848/img",
-      "description": "A guru's followers build a city in rural Oregon and go to war with their neighbors. Every episode of this documentary escalates, and sympathies keep moving."
-    },
-    {
-      "id": "tt10166622",
-      "type": "series",
-      "name": "The Dropout",
-      "releaseInfo": "2022",
-      "poster": "https://images.metahub.space/poster/medium/tt10166622/img",
-      "description": "Amanda Seyfried plays Elizabeth Holmes as she builds a company on a machine that doesn't work. A propulsive study of invented identity and collective denial."
-    },
-    {
-      "id": "tt10801534",
-      "type": "series",
-      "name": "How to with John Wilson",
-      "releaseInfo": "2020–2023",
-      "poster": "https://images.metahub.space/poster/medium/tt10801534/img",
-      "description": "Simple tutorials about New York wander into other people's strange private worlds. Funny, curious documentary filmmaking with sudden moments of tenderness."
-    },
-    {
-      "id": "tt7985576",
-      "type": "series",
-      "name": "The Serpent",
-      "releaseInfo": "2021",
-      "poster": "https://images.metahub.space/poster/medium/tt7985576/img",
-      "description": "A charming gem dealer preys on travelers in 1970s Asia while a junior diplomat closes in. False identities and near escapes give this true story real momentum."
-    },
-    {
       "id": "tt11823076",
       "type": "series",
       "name": "Tiger King",
@@ -63,6 +15,54 @@
       "releaseInfo": "2022–",
       "poster": "https://images.metahub.space/poster/medium/tt15469618/img",
       "description": "Four sisters decide their fifth sister's monstrous husband has to die, and keep failing to kill him. The story runs between the botched attempts and the insurance investigation, so each episode adds another piece."
+    },
+    {
+      "id": "tt4643084",
+      "type": "series",
+      "name": "Counterpart",
+      "releaseInfo": "2017–2019",
+      "poster": "https://images.metahub.space/poster/medium/tt4643084/img",
+      "description": "A meek Berlin office worker discovers a parallel world and a ruthless version of himself. J.K. Simmons is superb in both roles of this tense spy story about doubles."
+    },
+    {
+      "id": "tt10834220",
+      "type": "series",
+      "name": "The Chestnut Man",
+      "releaseInfo": "2021–",
+      "poster": "https://images.metahub.space/poster/medium/tt10834220/img",
+      "description": "A small chestnut figure is left at each Copenhagen murder scene, tied to a missing child. A dark, fast Danish mystery with strong cliffhangers."
+    },
+    {
+      "id": "tt5189670",
+      "type": "series",
+      "name": "Making a Murderer",
+      "releaseInfo": "2015–2018",
+      "poster": "https://images.metahub.space/poster/medium/tt5189670/img",
+      "description": "A man freed after a wrongful conviction is accused of a new killing. A slow outrage of a documentary in which every episode changes the argument."
+    },
+    {
+      "id": "tt0903747",
+      "type": "series",
+      "name": "Breaking Bad",
+      "releaseInfo": "2008–2013",
+      "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
+      "description": "A chemistry teacher tells himself he is cooking meth for his family. Few series escalate so relentlessly or finish so well."
+    },
+    {
+      "id": "tt27846061",
+      "type": "series",
+      "name": "Ludwig",
+      "releaseInfo": "2024–",
+      "poster": "https://images.metahub.space/poster/medium/tt27846061/img",
+      "description": "A reclusive puzzle maker impersonates his missing twin, a police detective, and turns out to be good at the job. A light, clever mystery with a larger secret running through it."
+    },
+    {
+      "id": "tt6792200",
+      "type": "series",
+      "name": "The Keepers",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/medium/tt6792200/img",
+      "description": "Former students investigate the unsolved murder of a beloved Baltimore nun. A humane, devastating documentary led by people who refuse to let it go."
     }
   ]
 }

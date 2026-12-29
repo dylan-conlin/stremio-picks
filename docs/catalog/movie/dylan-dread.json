@@ -1,62 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1437358",
-      "type": "movie",
-      "name": "Sleep Tight",
-      "releaseInfo": "2011",
-      "poster": "https://images.metahub.space/poster/medium/tt1437358/img",
-      "description": "A Barcelona concierge quietly sets out to destroy a cheerful tenant's happiness. Calm, intimate cruelty with a truly nasty payoff."
-    },
-    {
-      "id": "tt16304446",
-      "type": "movie",
-      "name": "Fair Play",
-      "releaseInfo": "2023",
-      "poster": "https://images.metahub.space/poster/medium/tt16304446/img",
-      "description": "A promotion poisons a secret engagement at a cutthroat hedge fund. The relationship tightens into psychological warfare and a fierce last scene."
-    },
-    {
-      "id": "tt12004038",
-      "type": "movie",
-      "name": "Watcher",
-      "releaseInfo": "2022",
-      "poster": "https://images.metahub.space/poster/medium/tt12004038/img",
-      "description": "An American in Bucharest becomes certain that the man across the street is following her. Clean, patient suspense that delivers a sharp ending."
-    },
-    {
-      "id": "tt13694628",
-      "type": "movie",
-      "name": "Nitram",
-      "releaseInfo": "2021",
-      "poster": "https://images.metahub.space/poster/medium/tt13694628/img",
-      "description": "The lonely, volatile years before an Australian mass shooting, led by Caleb Landry Jones. Dread builds from ordinary scenes, and the violence stays offscreen."
-    },
-    {
-      "id": "tt5742374",
-      "type": "movie",
-      "name": "You Were Never Really Here",
-      "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/medium/tt5742374/img",
-      "description": "A traumatized man who rescues trafficked girls takes a job that goes badly wrong. Lynne Ramsay strips the thriller down to nerves, fragments and sudden force."
-    },
-    {
-      "id": "tt26470109",
-      "type": "movie",
-      "name": "Oddity",
-      "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/medium/tt26470109/img",
-      "description": "A blind medium brings a wooden figure to the house where her twin was murdered. Meticulous scares serve a satisfying revenge story."
-    },
-    {
-      "id": "tt11540726",
-      "type": "movie",
-      "name": "Resurrection",
-      "releaseInfo": "2022",
-      "poster": "https://images.metahub.space/poster/medium/tt11540726/img",
-      "description": "Rebecca Hall plays an executive whose controlled life cracks when a man from her past returns. Mounting psychological terror with an audacious ending to argue over."
-    },
-    {
       "id": "tt0765443",
       "type": "movie",
       "name": "Eastern Promises",
@@ -79,6 +23,62 @@
       "releaseInfo": "2024",
       "poster": "https://images.metahub.space/poster/medium/tt22375054/img",
       "description": "A one-night stand turns into a desperate chase, told in six chapters deliberately shuffled out of order. Each jump changes who seems dangerous, and it tightens right to its final shot."
+    },
+    {
+      "id": "tt0477348",
+      "type": "movie",
+      "name": "No Country for Old Men",
+      "releaseInfo": "2007",
+      "poster": "https://images.metahub.space/poster/medium/tt0477348/img",
+      "description": "A man takes a case of drug money and a calm, implacable killer comes after it. Nearly silent suspense, executed with total control."
+    },
+    {
+      "id": "tt28015403",
+      "type": "movie",
+      "name": "Heretic",
+      "releaseInfo": "2024",
+      "poster": "https://images.metahub.space/poster/medium/tt28015403/img",
+      "description": "Two young missionaries accept an invitation from a charming man who has thought far too much about belief. Hugh Grant makes politeness feel like a trap."
+    },
+    {
+      "id": "tt0230600",
+      "type": "movie",
+      "name": "The Others",
+      "releaseInfo": "2001",
+      "poster": "https://images.metahub.space/poster/medium/tt0230600/img",
+      "description": "A mother keeps her light-sensitive children in a dark house where someone else seems to be moving about. Immaculate, patient dread with a superb ending."
+    },
+    {
+      "id": "tt1568346",
+      "type": "movie",
+      "name": "The Girl with the Dragon Tattoo",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1568346/img",
+      "description": "A disgraced journalist and a damaged hacker dig into a wealthy family's buried crimes. David Fincher at his iciest and most exact."
+    },
+    {
+      "id": "tt4003440",
+      "type": "movie",
+      "name": "The House That Jack Built",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/medium/tt4003440/img",
+      "description": "A serial killer explains his murders as works of art. Vicious and bleakly funny, it keeps testing his self-image until the reckoning arrives. Extremely graphic."
+    },
+    {
+      "id": "tt6214928",
+      "type": "movie",
+      "name": "1922",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/medium/tt6214928/img",
+      "description": "A Nebraska farmer talks his son into helping with a murder, then watches everything rot. An ordinary man's calm crime with a relentless aftermath."
+    },
+    {
+      "id": "tt1316536",
+      "type": "movie",
+      "name": "The Loved Ones",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/medium/tt1316536/img",
+      "description": "A boy turns down a school dance invitation and learns how badly she wanted him to come. A nasty, tightly built Australian horror with a satisfying reckoning."
     }
   ]
 }
