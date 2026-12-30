@@ -1,84 +1,84 @@
 {
   "metas": [
     {
-      "id": "tt21097228",
+      "id": "tt6675244",
       "type": "movie",
-      "name": "A Different Man",
-      "releaseInfo": "2024",
-      "poster": "https://images.metahub.space/poster/medium/tt21097228/img",
-      "description": "An actor sheds his facial disfigurement for a new face and identity, then watches a charismatic stranger take the stage role based on his old life. Darkly funny, uneasy and full of doubles."
-    },
-    {
-      "id": "tt6763252",
-      "type": "movie",
-      "name": "The Captain",
+      "name": "Transit",
       "releaseInfo": "2018",
-      "poster": "https://images.metahub.space/poster/medium/tt6763252/img",
-      "description": "In the last weeks of World War II, a German deserter finds a Nazi captain's uniform and puts it on. The role takes over with horrifying speed, and everyone around him plays along."
+      "poster": "https://images.metahub.space/poster/medium/tt6675244/img",
+      "description": "A refugee in Marseille takes on a dead writer's identity, then meets the writer's wife, who is still looking for him. Christian Petzold turns a stolen name into a haunting trap."
     },
     {
-      "id": "tt0337876",
+      "id": "tt0405296",
       "type": "movie",
-      "name": "Birth",
-      "releaseInfo": "2004",
-      "poster": "https://images.metahub.space/poster/medium/tt0337876/img",
-      "description": "A ten-year-old boy calmly tells a widow he is her dead husband, and she begins to believe him. Jonathan Glazer keeps the dread hushed and precise."
+      "name": "A Scanner Darkly",
+      "releaseInfo": "2006",
+      "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
+      "description": "An undercover officer whose identity is hidden even from his bosses is assigned to spy on himself. Paranoid, darkly funny and sad, with a final reveal that reframes the case."
     },
     {
-      "id": "tt0234837",
+      "id": "tt0268126",
       "type": "movie",
-      "name": "Suzhou River",
-      "releaseInfo": "2000",
-      "poster": "https://images.metahub.space/poster/medium/tt0234837/img",
-      "description": "A Shanghai courier comes out of prison convinced that a nightclub mermaid is the girl he lost. A moody, compact mystery about lookalikes and unreliable stories."
-    },
-    {
-      "id": "tt0075675",
-      "type": "movie",
-      "name": "The American Friend",
-      "releaseInfo": "1977",
-      "poster": "https://images.metahub.space/poster/medium/tt0075675/img",
-      "description": "Tom Ripley nudges a sick picture framer into becoming a hired killer. Wim Wenders turns Patricia Highsmith's novel into a tense story of an ordinary man playing an assassin."
-    },
-    {
-      "id": "tt0265651",
-      "type": "movie",
-      "name": "Ripley's Game",
+      "name": "Adaptation.",
       "releaseInfo": "2003",
-      "poster": "https://images.metahub.space/poster/medium/tt0265651/img",
-      "description": "John Malkovich plays an older, wealthy Ripley who corrupts a neighbor over a petty insult. Cold, elegant and drily funny, with a con man who has perfected his role."
+      "poster": "https://images.metahub.space/poster/medium/tt0268126/img",
+      "description": "A blocked screenwriter struggles with a script while his cheerful identical twin breezes through a trashy thriller. Nicolas Cage plays both, and the movie slowly becomes the one being written."
     },
     {
-      "id": "tt1270262",
+      "id": "tt1020773",
       "type": "movie",
-      "name": "The Devil's Double",
+      "name": "Certified Copy",
       "releaseInfo": "2011",
-      "poster": "https://images.metahub.space/poster/medium/tt1270262/img",
-      "description": "An Iraqi soldier is forced to become the body double of Saddam Hussein's sadistic son. Dominic Cooper plays both men in a violent thriller based on a disputed real-life account."
+      "poster": "https://images.metahub.space/poster/medium/tt1020773/img",
+      "description": "A writer and a gallery owner spend a day in Tuscany, and after a stranger takes them for a couple they begin acting like one. Whether they are pretending now or were before is the mystery."
     },
     {
-      "id": "tt2980592",
+      "id": "tt5563334",
       "type": "movie",
-      "name": "The Guest",
-      "releaseInfo": "2014",
-      "poster": "https://images.metahub.space/poster/medium/tt2980592/img",
-      "description": "A charming soldier arrives at a grieving family's door claiming to be their dead son's friend. His perfect manners start to look like a performance, and the bodies pile up."
+      "name": "The Good Liar",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/medium/tt5563334/img",
+      "description": "An aging con man moves in on a wealthy widow he met online and finds the job more complicated than expected. Ian McKellen and Helen Mirren make a duel of who is performing for whom."
     },
     {
-      "id": "tt0092563",
+      "id": "tt1334553",
       "type": "movie",
-      "name": "Angel Heart",
-      "releaseInfo": "1987",
-      "poster": "https://images.metahub.space/poster/medium/tt0092563/img",
-      "description": "A shabby private eye is hired to find a missing singer, and everyone he questions ends up dead. A sweaty occult noir about hidden identity, with an ending that recasts the whole film."
+      "name": "The Perfect Host",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1334553/img",
+      "description": "A bank robber bluffs his way into a stranger's dinner party by posing as a friend of a friend. His fussy host, played by David Hyde Pierce, turns out to have a stranger act of his own."
     },
     {
-      "id": "tt0072962",
+      "id": "tt0081568",
       "type": "movie",
-      "name": "F for Fake",
-      "releaseInfo": "1975",
-      "poster": "https://images.metahub.space/poster/medium/tt0072962/img",
-      "description": "Orson Welles profiles an art forger and the biographer who turned out to be a hoaxer himself. A playful documentary about fakery that is running a trick of its own."
+      "name": "The Stunt Man",
+      "releaseInfo": "1980",
+      "poster": "https://images.metahub.space/poster/medium/tt0081568/img",
+      "description": "A fugitive hides on a film set by replacing a dead stuntman, under a director who may be willing to kill him for the shot. Movie and reality keep trading places."
+    },
+    {
+      "id": "tt0460829",
+      "type": "movie",
+      "name": "Inland Empire",
+      "releaseInfo": "2007",
+      "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
+      "description": "An actress takes a role in a supposedly cursed film and begins to dissolve into her character. David Lynch's longest and most frightening maze, anchored by an astonishing Laura Dern."
+    },
+    {
+      "id": "tt0069050",
+      "type": "movie",
+      "name": "The Other",
+      "releaseInfo": "1972",
+      "poster": "https://images.metahub.space/poster/medium/tt0069050/img",
+      "description": "Identical twin boys spend a sunny summer on a farm where terrible accidents keep happening. A quiet, wicked piece of rural horror whose dread builds under a golden surface."
+    },
+    {
+      "id": "tt1401152",
+      "type": "movie",
+      "name": "Unknown",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1401152/img",
+      "description": "A scientist wakes from a coma in Berlin to find another man using his name and his wife claiming not to know him. A brisk stolen-identity thriller with a satisfying turn."
     }
   ]
 }

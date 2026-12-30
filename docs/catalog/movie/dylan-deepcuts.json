@@ -1,14 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1964624",
-      "type": "movie",
-      "name": "In the House",
-      "releaseInfo": "2012",
-      "poster": "https://images.metahub.space/poster/medium/tt1964624/img",
-      "description": "A teacher gets hooked on a student's essays about slipping into a classmate's home and starts steering the story. François Ozon lets fiction bleed into life until it is hard to say what really happened."
-    },
-    {
       "id": "tt6952960",
       "type": "movie",
       "name": "The Kindergarten Teacher",
@@ -55,6 +47,38 @@
       "releaseInfo": "2006",
       "poster": "https://images.metahub.space/poster/medium/tt0494271/img",
       "description": "A Ukrainian woman schemes her way into a wealthy Italian family's home for reasons she keeps hidden. A twisting thriller with a cruel past behind it."
+    },
+    {
+      "id": "tt15006566",
+      "type": "movie",
+      "name": "The Beasts",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/medium/tt15006566/img",
+      "description": "A French couple farming in rural Galicia fall into a feud with the brothers next door. The hostility tightens scene by scene, then the film turns somewhere unexpected and earns it."
+    },
+    {
+      "id": "tt0102592",
+      "type": "movie",
+      "name": "One False Move",
+      "releaseInfo": "1992",
+      "poster": "https://images.metahub.space/poster/medium/tt0102592/img",
+      "description": "Three killers head toward a small Arkansas town where an overeager police chief can't wait to play big-time cop. Lean, brutal and full of buried history that surfaces at the end."
+    },
+    {
+      "id": "tt1230385",
+      "type": "movie",
+      "name": "The Yellow Sea",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/medium/tt1230385/img",
+      "description": "A debt-ridden cab driver agrees to kill a stranger in Seoul in exchange for wiping his slate clean, and everything goes wrong. A relentless Korean thriller whose stakes never stop climbing."
+    },
+    {
+      "id": "tt5186714",
+      "type": "movie",
+      "name": "The Salesman",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/medium/tt5186714/img",
+      "description": "After an attack in their new apartment, an actor becomes fixated on finding the man who hurt his wife. Asghar Farhadi builds it to a long, agonizing reckoning over revenge."
     }
   ]
 }
